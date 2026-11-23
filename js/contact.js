@@ -22,16 +22,24 @@ document.addEventListener('DOMContentLoaded', () => {
     const data = Object.fromEntries(formData.entries());
 
     try {
-      // 1. Submit to primary PHP endpoint
-      const response = await fetch('/contact.php', {
+      // 1. Submit to FormSubmit AJAX endpoint
+      const response = await fetch('https://formsubmit.co/ajax/inranktech@gmail.com', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(data)
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify({
+          ...data,
+          _subject: 'New Lead: ' + (data.name || 'Website Inquiry'),
+          _template: 'table',
+          _captcha: 'false'
+        })
       });
 
       const res = await response.json();
 
-      if (response.ok && (res.status === 'success' || res.success)) {
+      if (response.ok && (res.status === 'success' || res.success || res.message)) {
         statusBox.className = 'ct-status success';
         statusBox.innerHTML = `
           <strong>✓ Consultation Request Received!</strong><br>

@@ -1793,6 +1793,24 @@
             `*Budget:* ${selectedBudget}`
           );
 
+          // Background lead delivery to inranktech@gmail.com via FormSubmit
+          fetch('https://formsubmit.co/ajax/inranktech@gmail.com', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify({
+              name,
+              phone,
+              email,
+              locality,
+              service: selectedService,
+              budget: selectedBudget,
+              source: window.location.href,
+              _subject: `New Web Design Lead: ${name} (${selectedService})`,
+              _template: 'table',
+              _captcha: 'false'
+            })
+          }).catch(() => {});
+
           window.open(`https://wa.me/918788823182?text=${message}`, '_blank');
         });
       }

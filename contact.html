@@ -598,8 +598,14 @@
               </div>
             </div>
 
-            <form class="contact-form" action="/contact.php" method="POST" id="inrank-contact-form">
+            <form class="contact-form" action="https://formsubmit.co/inranktech@gmail.com" method="POST" id="inrank-contact-form">
               <span id="consult-form" style="position:relative;top:-120px;visibility:hidden;display:block;"></span>
+              <!-- FormSubmit Configuration Fields -->
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_template" value="table" />
+              <input type="hidden" name="_subject" value="New Inrank Consultation Request from Website" />
+              <input type="hidden" name="_next" value="https://inranktech.com/contact.html?submitted=true#consult-form" />
+              <input type="text" name="_honey" style="display:none;" tabindex="-1" autocomplete="off" />
               <input type="text" name="_hp_company_field" style="display:none;" tabindex="-1" autocomplete="off" />
 
               <div class="form-row">
@@ -914,21 +920,24 @@
           if (vals.name || vals.phone || vals.email) {
             const bgPayload = {
               name: vals.name || 'WhatsApp Prospect',
-              phone: vals.phone,
-              email: vals.email,
-              website: vals.website,
+              phone: vals.phone || 'N/A',
+              email: vals.email || 'N/A',
+              website: vals.website || 'N/A',
               services_needed: vals.service,
               budget_range: vals.budget,
-              message: vals.message,
-              source: window.location.href + ' (Contact Page WhatsApp Button)'
+              message: vals.message || 'Clicked WhatsApp from contact page',
+              source: window.location.href + ' (Contact Page WhatsApp Button)',
+              _subject: 'WhatsApp Lead Click: ' + (vals.name || 'Prospect') + ' (' + vals.service + ')',
+              _template: 'table',
+              _captcha: 'false'
             };
-            const endpoint = (window.location.hostname === 'inranktech.com' || window.location.hostname === 'www.inranktech.com')
-              ? '/contact.php'
-              : 'https://inranktech.com/contact.php';
 
-            fetch(endpoint, {
+            fetch('https://formsubmit.co/ajax/inranktech@gmail.com', {
               method: 'POST',
-              headers: { 'Content-Type': 'application/json' },
+              headers: {
+                'Content-Type': 'application/json',
+                'Accept': 'application/json'
+              },
               body: JSON.stringify(bgPayload)
             }).catch(() => {});
           }
@@ -936,7 +945,7 @@
       }
 
       // Helper with timeout
-      async function fetchWithTimeout(url, options, timeoutMs = 5000) {
+      async function fetchWithTimeout(url, options, timeoutMs = 8000) {
         const controller = new AbortController();
         const timer = setTimeout(() => controller.abort(), timeoutMs);
         try {
@@ -956,7 +965,8 @@
 
           // Honeypot check
           const honeypot = form.querySelector('input[name="_hp_company_field"]');
-          if (honeypot && honeypot.value) {
+          const honey2 = form.querySelector('input[name="_honey"]');
+          if ((honeypot && honeypot.value) || (honey2 && honey2.value)) {
             console.warn('[INRANK] Bot detected via honeypot.');
             return;
           }
@@ -976,56 +986,46 @@
             name: vals.name,
             phone: vals.phone,
             email: vals.email,
-            website: vals.website,
+            website: vals.website || 'N/A',
             services_needed: vals.service,
             budget_range: vals.budget,
-            message: vals.message,
-            source: window.location.href + ' (Inrank 2.0 Consultation Form)'
+            message: vals.message || 'N/A',
+            source: window.location.href + ' (Inrank 2.0 Consultation Form)',
+            _subject: 'New Inrank Lead: ' + vals.name + ' (' + vals.service + ')',
+            _template: 'table',
+            _captcha: 'false'
           };
 
           let delivered = false;
 
-          // Multi-Tier Dispatch Architecture:
-          // 1. If on inranktech.com, use local /contact.php first.
-          // 2. If in dev/staging/localhost, use live https://inranktech.com/contact.php (with CORS) then local /contact.php.
-          const isProd = window.location.hostname === 'inranktech.com' || window.location.hostname === 'www.inranktech.com';
-          const primaryEndpoint = isProd ? '/contact.php' : 'https://inranktech.com/contact.php';
-          const secondaryEndpoint = isProd ? 'https://inranktech.com/contact.php' : '/contact.php';
-
           try {
-            const phpRes = await fetchWithTimeout(primaryEndpoint, {
+            const res = await fetchWithTimeout('https://formsubmit.co/ajax/inranktech@gmail.com', {
               method: 'POST',
-              headers: { 'Content-Type': 'application/json' },
+              headers: {
+                'Content-Type': 'application/json',
+                'Accept': 'application/json'
+              },
               body: JSON.stringify(payload)
-            }, 5000);
-            if (phpRes.ok) {
-              const phpData = await phpRes.json().catch(() => null);
-              if (phpData && (phpData.mailSent === true || phpData.success === true || phpData.status === 'success')) {
+            }, 8000);
+
+            if (res.ok) {
+              const data = await res.json().catch(() => null);
+              if (data && (data.success === 'true' || data.success === true || data.message)) {
                 delivered = true;
-                console.log('[INRANK] Consultation lead delivered via primary endpoint');
+                console.log('[INRANK] Consultation lead delivered via FormSubmit AJAX');
               }
+            } else {
+              console.warn('[INRANK] FormSubmit AJAX returned status:', res.status);
             }
           } catch (err) {
-            console.warn('[INRANK] Primary endpoint dispatch note:', err.message || err);
+            console.warn('[INRANK] FormSubmit AJAX dispatch error:', err.message || err);
           }
 
           if (!delivered) {
-            try {
-              const secRes = await fetchWithTimeout(secondaryEndpoint, {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify(payload)
-              }, 5000);
-              if (secRes.ok) {
-                const secData = await secRes.json().catch(() => null);
-                if (secData && (secData.mailSent === true || secData.success === true || secData.status === 'success')) {
-                  delivered = true;
-                  console.log('[INRANK] Consultation lead delivered via secondary endpoint');
-                }
-              }
-            } catch (err) {
-              console.warn('[INRANK] Secondary endpoint dispatch note:', err.message || err);
-            }
+            // Fallback: If AJAX was blocked or timed out, submit natively via FormSubmit POST
+            console.log('[INRANK] Falling back to standard form POST submission to formsubmit.co');
+            form.submit();
+            return;
           }
 
           // UI Success State
