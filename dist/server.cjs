@@ -69,7 +69,7 @@ async function handleContact(req, res) {
   const email = (body.email || body.leadEmail || '').trim();
   const phone = (body.phone || body.leadPhone || '').trim();
   const website = (body.website || body.websiteUrl || body.url || '').trim();
-  const service = (body.services_needed || body.service || 'General Consultation').trim();
+  const service = (body.services_needed || body.service || body.objective || 'General Consultation').trim();
   const budget = (body.budget_range || body.budget || body.package || 'Not specified').trim();
   const message = (body.message || body.project_details || '').trim();
   const source = (body.source || 'Inrank 2.0 Web Form').trim();

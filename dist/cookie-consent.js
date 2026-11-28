@@ -667,13 +667,13 @@
     setTimeout(showFloatingButton, 250);
   }
 
-  // If user already consented, show floating revisit button directly. Otherwise, show banner after 800ms.
+  // If user already consented, show floating revisit button directly. Otherwise, show banner after 3500ms.
   if (existingConsent) {
     showFloatingButton();
   } else {
     setTimeout(() => {
       banner.classList.add('inrank-visible');
-    }, 800);
+    }, 3500);
   }
 
   // Event Listeners

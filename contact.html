@@ -598,7 +598,7 @@
               </div>
             </div>
 
-            <form class="contact-form" action="https://formsubmit.co/inranktech@gmail.com" method="POST" id="inrank-contact-form">
+            <form class="contact-form" action="/contact.php" method="POST" id="inrank-contact-form">
               <span id="consult-form" style="position:relative;top:-120px;visibility:hidden;display:block;"></span>
               <!-- FormSubmit Configuration Fields -->
               <input type="hidden" name="_captcha" value="false" />
@@ -737,7 +737,7 @@
               <polyline points="7 7 17 7 17 17"></polyline>
             </svg>
           </a>
-          <a href="https://wa.me/918788823182" class="ft-btn ft-btn--ghost" target="_blank" rel="noopener noreferrer">
+          <a href="https://wa.me/918788823182?text=Hello%20Inrank%2C%20I%20would%20like%20to%20discuss%20a%20website%20or%20digital%20marketing%20project%20for%20my%20business." class="ft-btn ft-btn--ghost" target="_blank" rel="noopener noreferrer">
             WhatsApp us
             <svg stroke="currentColor" fill="none" stroke-width="2.2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="14" width="14">
               <line x1="7" y1="17" x2="17" y2="7"></line>
@@ -762,7 +762,7 @@
         <p>Performance-first digital growth engineering, conversion-engineered web platforms, and authoritative search dominance. Built by senior engineers in Baner, Pune since 2018.</p>
         
         <div class="ft-social">
-          <a href="https://wa.me/918788823182" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+          <a href="https://wa.me/918788823182?text=Hello%20Inrank%2C%20I%20would%20like%20to%20discuss%20a%20website%20or%20digital%20marketing%20project%20for%20my%20business." aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
             <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" height="16" width="16"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
           </a>
           <a href="https://www.linkedin.com/company/inrank-technologies/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
@@ -815,7 +815,7 @@
         <address>Office No. 11, Shree Bhagwati Suvarna Complex, Pancard Club Rd, Baner Gaon, Baner, Pune, Maharashtra 411045, India</address>
         <p>
           <a href="tel:+918788823182">Direct: (+91) 87888 23182</a>
-          <a href="https://wa.me/918788823182">WhatsApp: (+91) 87888 23182</a>
+          <a href="https://wa.me/918788823182?text=Hello%20Inrank%2C%20I%20would%20like%20to%20discuss%20a%20website%20or%20digital%20marketing%20project%20for%20my%20business." target="_blank" rel="noopener noreferrer">WhatsApp: (+91) 87888 23182</a>
           <a href="mailto:contact@inranktech.com">contact@inranktech.com</a>
         </p>
         <span class="ft-hq-corridors">Serving Baner · Balewadi · Hinjewadi · Aundh · Kothrud · PCMC Belt</span>
@@ -852,7 +852,7 @@
         <a href="/privacy-policy.html">Privacy Policy</a>
         <a href="/terms-and-conditions.html">Terms of Service</a>
         <a href="/contact.html">Contact Us</a>
-        <a href="https://wa.me/918788823182">Direct WhatsApp</a>
+        <a href="https://wa.me/918788823182?text=Hello%20Inrank%2C%20I%20would%20like%20to%20discuss%20a%20website%20or%20digital%20marketing%20project%20for%20my%20business." target="_blank" rel="noopener noreferrer">Direct WhatsApp</a>
       </nav>
     </div>
 
@@ -916,7 +916,7 @@
 
           waBtn.href = 'https://wa.me/918788823182?text=' + encodeURIComponent(text);
 
-          // Silent background capture if name or contact entered
+          // Lead capture to /contact.php, /api/contact, and FormSubmit
           if (vals.name || vals.phone || vals.email) {
             const bgPayload = {
               name: vals.name || 'WhatsApp Prospect',
@@ -932,6 +932,18 @@
               _captcha: 'false'
             };
 
+            fetch('/contact.php', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(bgPayload)
+            }).catch(() => {
+              fetch('/api/contact', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(bgPayload)
+              }).catch(() => {});
+            });
+
             fetch('https://formsubmit.co/ajax/inranktech@gmail.com', {
               method: 'POST',
               headers: {
@@ -945,7 +957,7 @@
       }
 
       // Helper with timeout
-      async function fetchWithTimeout(url, options, timeoutMs = 8000) {
+      async function fetchWithTimeout(url, options, timeoutMs = 7000) {
         const controller = new AbortController();
         const timer = setTimeout(() => controller.abort(), timeoutMs);
         try {
@@ -998,32 +1010,74 @@
 
           let delivered = false;
 
+          // Tier 1: Local /contact.php (Hostinger LiteSpeed/Apache PHP engine)
           try {
-            const res = await fetchWithTimeout('https://formsubmit.co/ajax/inranktech@gmail.com', {
+            const res = await fetchWithTimeout('/contact.php', {
               method: 'POST',
               headers: {
                 'Content-Type': 'application/json',
                 'Accept': 'application/json'
               },
               body: JSON.stringify(payload)
-            }, 8000);
+            }, 6000);
 
             if (res.ok) {
               const data = await res.json().catch(() => null);
-              if (data && (data.success === 'true' || data.success === true || data.message)) {
+              if (data && data.success) {
                 delivered = true;
-                console.log('[INRANK] Consultation lead delivered via FormSubmit AJAX');
+                console.log('[INRANK] Lead recorded via /contact.php');
               }
-            } else {
-              console.warn('[INRANK] FormSubmit AJAX returned status:', res.status);
             }
-          } catch (err) {
-            console.warn('[INRANK] FormSubmit AJAX dispatch error:', err.message || err);
+          } catch (_) {}
+
+          // Tier 2: Node.js /api/contact fallback
+          if (!delivered) {
+            try {
+              const res = await fetchWithTimeout('/api/contact', {
+                method: 'POST',
+                headers: {
+                  'Content-Type': 'application/json',
+                  'Accept': 'application/json'
+                },
+                body: JSON.stringify(payload)
+              }, 6000);
+
+              if (res.ok) {
+                const data = await res.json().catch(() => null);
+                if (data && data.success) {
+                  delivered = true;
+                  console.log('[INRANK] Lead recorded via /api/contact');
+                }
+              }
+            } catch (_) {}
+          }
+
+          // Tier 3: FormSubmit AJAX fallback (for static deployment environments)
+          if (!delivered) {
+            try {
+              const res = await fetchWithTimeout('https://formsubmit.co/ajax/inranktech@gmail.com', {
+                method: 'POST',
+                headers: {
+                  'Content-Type': 'application/json',
+                  'Accept': 'application/json'
+                },
+                body: JSON.stringify(payload)
+              }, 6000);
+
+              if (res.ok) {
+                const data = await res.json().catch(() => null);
+                if (data && (data.success === 'true' || data.success === true || data.message)) {
+                  delivered = true;
+                  console.log('[INRANK] Lead delivered via FormSubmit AJAX');
+                }
+              }
+            } catch (_) {}
           }
 
           if (!delivered) {
-            // Fallback: If AJAX was blocked or timed out, submit natively via FormSubmit POST
-            console.log('[INRANK] Falling back to standard form POST submission to formsubmit.co');
+            // Tier 4: Native browser POST fallback to /contact.php
+            console.log('[INRANK] Falling back to standard form POST submission to /contact.php');
+            form.action = '/contact.php';
             form.submit();
             return;
           }
