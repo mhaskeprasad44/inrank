@@ -3533,8 +3533,8 @@ main {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  padding: 0.9rem 1.1rem;
+  justify-content: flex-start;
+  padding: 1rem 1.15rem;
   min-height: 100%;
   box-sizing: border-box;
   background: rgba(255, 255, 255, 0.85);
@@ -3559,10 +3559,10 @@ main {
   font-size: 0.76rem;
   color: #64748b;
   font-weight: 500;
-  margin-top: 0.25rem;
+  margin-top: 0.35rem;
   line-height: 1.35;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
 }
 
@@ -3974,7 +3974,8 @@ main {
   display: inline-flex !important;
   align-items: center !important;
   gap: 0.65rem !important;
-  padding: 0.45rem 1rem !important;
+  height: 44px !important;
+  padding: 0 1.1rem !important;
   margin-bottom: 0 !important;
   background: #ffffff !important;
   border: 1px solid #e2e8f0 !important;
@@ -3985,6 +3986,7 @@ main {
   text-decoration: none !important;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06) !important;
   transition: all 0.2s ease !important;
+  box-sizing: border-box !important;
 }
 
 .hero-google-pref-pill:hover {
@@ -4112,12 +4114,23 @@ main {
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
-  padding: 8px 14px !important;
-  background: #0b1118 !important;
-  border: 1px solid rgba(255, 255, 255, 0.14) !important;
-  border-radius: 14px !important;
+  height: 44px !important;
+  padding: 4px 6px !important;
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06) !important;
   text-decoration: none !important;
-  transition: transform 0.2s ease, border-color 0.2s ease !important;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease !important;
+  box-sizing: border-box !important;
+}
+
+.image-hero .hero-hostinger-badge-card {
+  height: auto !important;
+  padding: 8px 12px !important;
+  background: #0b1118 !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+  box-shadow: none !important;
 }
 
 .hero-hostinger-badge-card:hover {
@@ -4127,9 +4140,14 @@ main {
 
 .hero-hostinger-badge-img {
   display: block !important;
+  width: 96px !important;
+  height: 36px !important;
+  object-fit: contain !important;
+}
+
+.image-hero .hero-hostinger-badge-img {
   width: 120px !important;
   height: 45px !important;
-  object-fit: contain !important;
 }
 
 
