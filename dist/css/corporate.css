@@ -4094,6 +4094,31 @@ main {
   object-fit: contain !important;
 }
 
+/* Standalone Hero Hostinger Partner Badge Card (Uncluttered Solid Container) */
+.hero-hostinger-badge-card {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 10px 14px !important;
+  background: #0b1118 !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  border-radius: 14px !important;
+  text-decoration: none !important;
+  transition: transform 0.2s ease, border-color 0.2s ease !important;
+}
+
+.hero-hostinger-badge-card:hover {
+  transform: translateY(-2px) !important;
+  border-color: rgba(103, 61, 230, 0.7) !important;
+}
+
+.hero-hostinger-badge-img {
+  display: block !important;
+  width: 120px !important;
+  height: 45px !important;
+  object-fit: contain !important;
+}
+
 
 /* ==========================================================================
    Inrank 2.0 Minimalist Floating Call To Action Widget (Bottom-Right)
