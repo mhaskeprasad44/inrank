@@ -3510,14 +3510,6 @@ main {
   transform: translateY(-2px);
 }
 
-/* Operating Metrics Band (Below Hero) */
-.metrics-band-section {
-  background: #fafbfc;
-  border-top: 1px solid #e2e8f0;
-  border-bottom: 1px solid #e2e8f0;
-  padding: 2.25rem 1.25rem;
-}
-
 /* Proof Metrics Row */
 .hero-hp2-metrics {
   display: grid;
