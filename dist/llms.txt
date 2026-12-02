@@ -46,6 +46,7 @@
 - [Contact Baner Lab](https://inranktech.com/contact.html): Direct consultation scheduling, office directions, and inquiry intake.
 - [Privacy Policy](https://inranktech.com/privacy-policy.html): Data protection, analytics compliance, and privacy governance standards.
 - [Terms and Conditions](https://inranktech.com/terms-and-conditions.html): Commercial terms of service, SLA guarantees, and engagement agreements.
+- [Verified Hostinger Agency Partner](https://inranktech.com/hostinger-partner.html): Official Hostinger Agency Partner cloud hosting, LiteSpeed WordPress, and sub-1.2s web infrastructure by Inrank Technologies.
 
 ## Search Dominance & AI Discovery Services
 - [SEO Company Pune](https://inranktech.com/services/seo-company-pune.html): Hyperlocal Pune search ranking dominance, Core Web Vitals optimization, and organic pipeline growth.
@@ -95,6 +96,9 @@
 - [Dravya Financial Solutions Case Study](https://inranktech.com/case-studies/dravyafinancial.html): Corporate Debt Syndication & Project Financing. Result: ₹45Cr+ transaction inquiries; institutional high-trust credit intake system. ([View Live Portfolio](https://inranktech.com/our-work/dravyafinancial.html))
 
 ## Technical Engineering & Growth Knowledge Base
+- [Hostinger & Inrank Agency Partnership](https://inranktech.com/blog/hostinger-inrank-agency-partnership-pune-cloud-hosting.html): Sub-1.2s NVMe cloud infrastructure, LiteSpeed caching, and 100% client-owned WordPress & web deployments.
+- [Digital Marketing Trends 2027: SEO, AEO & GEO Playbook](https://inranktech.com/blog/digital-marketing-trends-2027-seo-aeo-geo-playbook.html): 2027 search & acquisition strategy covering AI Overviews, AEO answer blocks, GEO citations, and first-party tracking.
+- [How Inrank Generates Revenue & More Customers at Less Cost](https://inranktech.com/blog/how-inrank-generates-revenue-more-customers-less-cost.html): Lowering CAC with sub-1.2s landing pages, 1-tap WhatsApp CRO funnels, 4.8x ROAS Google/Meta Ads, and Local 3-Pack SEO.
 - [Top Digital Marketing & Web Agencies in Pune](https://inranktech.com/blog/top-digital-marketing-web-development-agencies-pune.html): Comprehensive benchmark of Pune's leading digital agencies, capabilities, pricing models, and engineering differences.
 - [Top 10 SEO Companies in Pune](https://inranktech.com/blog/top-10-seo-companies-in-pune.html): Comparative benchmark of top 10 SEO agencies in Pune for 2026 covering pricing, Google 3-Pack, Core Web Vitals, and client ROI.
 - [Autonomous AI Search Agents & Deep Research Citations](https://inranktech.com/blog/autonomous-ai-search-agents-deep-research-optimization.html): How autonomous AI agents crawl, reason, and cite authoritative websites via llms.txt manifests and structured data.

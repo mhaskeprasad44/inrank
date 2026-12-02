@@ -4030,10 +4030,68 @@ main {
     align-items: flex-start !important;
   }
 
+  .ft-hostinger-strip {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+
   .blog-pref-box {
     flex-direction: column !important;
     align-items: flex-start !important;
   }
+}
+
+/* Hostinger Verified Agency Partner Footer Strip (Standalone & Uncluttered) */
+.ft-hostinger-strip {
+  margin-top: 1.25rem !important;
+  margin-bottom: 1.75rem !important;
+  padding: 1.25rem 1.75rem !important;
+  background: #0b1118 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 18px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 1.5rem !important;
+  flex-wrap: wrap !important;
+}
+
+.ft-hostinger-info {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 4px !important;
+}
+
+.ft-hostinger-kicker {
+  font-size: 0.72rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.12em !important;
+  text-transform: uppercase !important;
+  color: #00bf5d !important;
+}
+
+.ft-hostinger-desc {
+  color: #cbd5e1 !important;
+  font-size: 0.86rem !important;
+  line-height: 1.45 !important;
+  margin: 0 !important;
+  max-width: 540px !important;
+}
+
+.ft-hostinger-badge-wrap {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 8px 10px !important;
+  background: #0b1118 !important;
+  flex-shrink: 0 !important;
+}
+
+.ft-hostinger-badge {
+  display: block !important;
+  width: 128px !important;
+  height: 48px !important;
+  object-fit: contain !important;
 }
 
 
