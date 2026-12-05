@@ -28,6 +28,8 @@ export default function ContactForm() {
   const [capability, setCapability] = useState("Local SEO & Google 3-Pack");
   const [pkg, setPkg] = useState("Growth Tier (₹16,999 - ₹18,999)");
   const [message, setMessage] = useState("");
+  const [submitting, setSubmitting] = useState(false);
+  const [errorMsg, setErrorMsg] = useState("");
   const [submitted, setSubmitted] = useState(false);
 
   useEffect(() => {
@@ -80,9 +82,71 @@ export default function ContactForm() {
     return `https://wa.me/918788823182?text=${encodeURIComponent(text)}`;
   };
 
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setSubmitted(true);
+    if (submitting) return;
+    setSubmitting(true);
+    setErrorMsg("");
+
+    const payload = {
+      name: name.trim(),
+      phone: phone.trim(),
+      email: email.trim(),
+      website: website.trim(),
+      capability,
+      package: pkg,
+      message: message.trim(),
+      _subject: `New Inrank Consultation Request: ${name.trim()} (${capability})`,
+      _template: "table",
+      _captcha: "false"
+    };
+
+    const withTimeout = (url: string, init: RequestInit, ms = 8000) => {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), ms);
+      return fetch(url, { ...init, signal: controller.signal }).finally(() =>
+        clearTimeout(timer)
+      );
+    };
+
+    try {
+      const [formSubmitRes, apiRes] = await Promise.allSettled([
+        withTimeout("https://formsubmit.co/ajax/inranktech@gmail.com", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json"
+          },
+          body: JSON.stringify(payload)
+        }),
+        withTimeout("/api/contact", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json"
+          },
+          body: JSON.stringify(payload)
+        })
+      ]);
+
+      const formSubmitOk =
+        formSubmitRes.status === "fulfilled" && formSubmitRes.value.ok;
+      const apiOk = apiRes.status === "fulfilled" && apiRes.value.ok;
+
+      if (formSubmitOk || apiOk) {
+        setSubmitted(true);
+      } else {
+        setErrorMsg(
+          "Could not send right now. Please click WhatsApp below or call +91 87888 23182."
+        );
+      }
+    } catch {
+      setErrorMsg(
+        "Network error while sending. Please click WhatsApp below or call +91 87888 23182."
+      );
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -258,9 +322,26 @@ export default function ContactForm() {
             />
           </div>
 
+          {errorMsg ? (
+            <p
+              className="mr-mono-11"
+              role="alert"
+              style={{ color: "var(--mr-magenta)", marginTop: 4 }}
+            >
+              {errorMsg}
+            </p>
+          ) : null}
+
           <div className="mr-form-actions">
-            <button type="submit" className="mr-btn mr-btn--primary" style={{ width: "100%" }}>
-              <span>Submit Consultation Request</span>
+            <button
+              type="submit"
+              disabled={submitting}
+              className="mr-btn mr-btn--primary"
+              style={{ width: "100%", opacity: submitting ? 0.75 : 1 }}
+            >
+              <span>
+                {submitting ? "Sending Consultation Request..." : "Submit Consultation Request"}
+              </span>
               <span aria-hidden="true">↗</span>
             </button>
 
