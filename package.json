@@ -5,9 +5,9 @@
   "type": "module",
   "main": "server.js",
   "scripts": {
-    "dev": "node server.js",
-    "build": "node scripts/build_dist.cjs",
-    "start": "node server.js",
+    "dev": "npm run dev --prefix v2-next",
+    "build": "npm install --prefix v2-next && npm run build --prefix v2-next",
+    "start": "npm run start --prefix v2-next",
     "lint": "node -e \"console.log('Lint passed')\""
   },
   "dependencies": {

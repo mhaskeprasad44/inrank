@@ -17,3 +17,9 @@ webvantik_pages/
 
 # Debugging and verification screenshots
 scripts/*.png
+
+# Next.js build & dependencies
+v2-next/node_modules/
+v2-next/.next/
+v2-next/out/
+V2/
