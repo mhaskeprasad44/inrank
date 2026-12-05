@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description:
     "Connect directly with Prasad Mhaske and our senior growth engineering pod in Baner, Pune. 15-minute response SLA, 48-hour technical audit, fixed-price sprints from ₹11,999.",
   alternates: {
-    canonical: "https://inranktech.com/contact.html"
+    canonical: "https://inranktech.com/contact"
   }
 };
 

@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description:
     "Meet Prasad Mhaske and the senior engineering team at Inrank Technologies in Baner, Pune. 5-7 day sprints, transparent pricing, zero junior account managers.",
   alternates: {
-    canonical: "https://inranktech.com/about.html"
+    canonical: "https://inranktech.com/about"
   }
 };
 

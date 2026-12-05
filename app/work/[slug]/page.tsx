@@ -32,7 +32,7 @@ export async function generateMetadata({
     title: `${project.brandName}: Work & Results | Inrank Technologies`,
     description: project.roiSummary,
     alternates: {
-      canonical: `https://inranktech.com/our-work/${project.slug}.html`
+      canonical: `https://inranktech.com/work/${project.slug}`
     }
   };
 }

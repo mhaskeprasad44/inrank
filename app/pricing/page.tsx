@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   description:
     "Fixed-price website sprints from ₹11,999 and zero lock-in SEO & social media retainers in Pune. 100% code & domain ownership, free 1st-year NVMe cloud hosting & SSL.",
   alternates: {
-    canonical: "https://inranktech.com/pricing.html"
+    canonical: "https://inranktech.com/pricing"
   }
 };
 

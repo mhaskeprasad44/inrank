@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   description:
     "Explore 10 verified live web deployments delivered by Inrank Technologies in Baner, Pune across Healthcare, Manufacturing, E-Commerce, Finance and Education.",
   alternates: {
-    canonical: "https://inranktech.com/our-work.html"
+    canonical: "https://inranktech.com/work"
   }
 };
 
