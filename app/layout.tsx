@@ -1,7 +1,14 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import RegistrationCursor from "@/components/RegistrationCursor";
 import FloatingContactButtons from "@/components/FloatingContactButtons";
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#141414"
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://inranktech.com"),

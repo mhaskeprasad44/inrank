@@ -2900,3 +2900,82 @@ a {
   --font-plex-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
   --font-inter: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
 }
+
+/* ============================================================
+   MOBILE OPTIMIZATION & TOUCH ERGONOMICS (<= 640px / <= 480px)
+   ============================================================ */
+@media (max-width: 640px) {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: clip;
+  }
+  .mr-table-wrap {
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .mr-nav-drawer {
+    max-height: calc(100dvh - 60px);
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .mr-btn,
+  .mr-nav-burger,
+  .mr-filter-pill,
+  .mr-faq-trigger {
+    min-height: 44px;
+  }
+  .mr-cover-actions,
+  .mr-cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .mr-floating-actions {
+    right: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  }
+  .mr-colophon,
+  .mr-footer {
+    padding-bottom: 108px;
+  }
+}
+
+@media (max-width: 480px) {
+  .mr-board {
+    padding: 14px 12px 36px;
+    gap: 20px;
+  }
+  .mr-sheet,
+  .mr-sheet--dark {
+    padding: 28px 14px;
+    gap: 28px;
+  }
+  .mr-sheet--cover {
+    padding: 16px 14px 18px;
+    gap: 20px;
+  }
+  .mr-h2 {
+    font-size: clamp(34px, 10.5vw, 48px);
+    overflow-wrap: anywhere;
+  }
+  .mr-stat-num {
+    font-size: clamp(46px, 13.5vw, 66px);
+  }
+  .mr-studio-statement {
+    font-size: clamp(22px, 6.2vw, 26px);
+  }
+  .mr-lead,
+  .mr-colophon-lead {
+    font-size: 17px;
+  }
+  .mr-slug-line {
+    font-size: 10px;
+    padding: 0 12px;
+  }
+  .mr-cover-actions .mr-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
