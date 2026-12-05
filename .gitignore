@@ -19,7 +19,8 @@ webvantik_pages/
 scripts/*.png
 
 # Next.js build & dependencies
-v2-next/node_modules/
-v2-next/.next/
-v2-next/out/
+.next/
+out/
+tsconfig.tsbuildinfo
+next-env.d.ts
 V2/
