@@ -135,7 +135,7 @@ export default function BlogPage() {
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Engineering and Growth Intelligence">
           <SlugLine
-            left="INRANK®: PERSPECTIVE & BENCHMARKS"
+            left="INRANK: PERSPECTIVE & BENCHMARKS"
             right="SHEET 01/03: JOURNAL"
             showCenterTarget
           />

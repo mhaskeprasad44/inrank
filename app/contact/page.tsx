@@ -171,7 +171,7 @@ export default function ContactPage() {
             SHEET 01/03: CONTACT COVER
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Contact Inrank Technologies">
-          <SlugLine left="INRANK®: DIRECT SENIOR ARCHITECT ACCESS" right="SHEET 01/03: CONTACT" showCenterTarget />
+          <SlugLine left="INRANK: DIRECT SENIOR ARCHITECT ACCESS" right="SHEET 01/03: CONTACT" showCenterTarget />
 
           <div className="mr-paper-wrap">
             <CropMarks />

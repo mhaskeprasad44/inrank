@@ -295,7 +295,7 @@ export default function GlobalOutsourcingPage() {
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Global Outsourcing and Partnerships">
           <SlugLine
-            left="INRANK®: GLOBAL OUTSOURCING & PARTNERSHIPS"
+            left="INRANK: GLOBAL OUTSOURCING & PARTNERSHIPS"
             right="SHEET 01/04: USA · AUS · UK · INDIA"
             showCenterTarget
           />

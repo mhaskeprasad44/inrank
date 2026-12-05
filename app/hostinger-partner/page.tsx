@@ -151,7 +151,7 @@ export default function HostingerPartnerPage() {
             ============================================================ */}
         <section className="mr-sheet-block" aria-label={HOSTINGER_PARTNER_DATA.h1}>
           <SlugLine
-            left="INRANK® × HOSTINGER AGENCY PARTNER"
+            left="INRANK × HOSTINGER AGENCY PARTNER"
             right="SHEET 01/03: INFRASTRUCTURE"
             showCenterTarget
           />

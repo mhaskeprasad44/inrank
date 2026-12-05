@@ -51,6 +51,15 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://inranktech.com/"
   },
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon.png", type: "image/png" }
+    ],
+    shortcut: "/favicon.ico",
+    apple: "/favicon.png"
+  },
   openGraph: {
     type: "website",
     url: "https://inranktech.com/",

@@ -155,7 +155,7 @@ export default function AboutPage() {
             SHEET 01/04: ABOUT COVER
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="About Inrank Technologies">
-          <SlugLine left="INRANK®: ABOUT LAB" right="SHEET 01/04: STUDIO" showCenterTarget />
+          <SlugLine left="INRANK: ABOUT LAB" right="SHEET 01/04: STUDIO" showCenterTarget />
 
           <div className="mr-paper-wrap">
             <CropMarks />

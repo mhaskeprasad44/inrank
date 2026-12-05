@@ -149,7 +149,7 @@ export default function PricingPage() {
             SHEET 01/05: PRICING COVER
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Transparent Sprint Pricing">
-          <SlugLine left="INRANK®: SPRINT RATE CARD" right="SHEET 01/05: PRICING" showCenterTarget />
+          <SlugLine left="INRANK: SPRINT RATE CARD" right="SHEET 01/05: PRICING" showCenterTarget />
 
           <div className="mr-paper-wrap">
             <CropMarks />

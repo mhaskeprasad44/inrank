@@ -236,7 +236,7 @@ export default function Trends2027BlogPage() {
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Digital Marketing Trends 2027">
           <SlugLine
-            left="INRANK®: 2027 GROWTH STRATEGY"
+            left="INRANK: 2027 GROWTH STRATEGY"
             right="SHEET 01/03: ARTICLE"
             showCenterTarget
           />

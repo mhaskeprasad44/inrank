@@ -242,7 +242,7 @@ export default function HostingerPartnershipBlogPage() {
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Hostinger & Inrank Agency Partnership">
           <SlugLine
-            left="INRANK®: ENGINEERING JOURNAL"
+            left="INRANK: ENGINEERING JOURNAL"
             right="SHEET 01/03: ARTICLE"
             showCenterTarget
           />

@@ -167,7 +167,7 @@ export default function PuneHubTemplate({
             ============================================================ */}
         <section className="mr-sheet-block" aria-label={data.h1}>
           <SlugLine
-            left={`INRANK®: ${kicker}`}
+            left={`INRANK: ${kicker}`}
             right="SHEET 01/03: PUNE & INDIA"
             showCenterTarget
           />

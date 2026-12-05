@@ -201,7 +201,7 @@ export default async function DynamicBlogPage({
             ============================================================ */}
         <section className="mr-sheet-block" aria-label={article.title}>
           <SlugLine
-            left={`INRANK®: ${article.category.toUpperCase()}`}
+            left={`INRANK: ${article.category.toUpperCase()}`}
             right="SHEET 01/03: ARTICLE"
             showCenterTarget
           />

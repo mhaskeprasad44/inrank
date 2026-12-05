@@ -149,7 +149,7 @@ export default function WorkPage() {
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Production Web Deployments">
           <SlugLine
-            left="INRANK®: PRODUCTION WEB DEPLOYMENTS"
+            left="INRANK: PRODUCTION WEB DEPLOYMENTS"
             right="SHEET 01/04: OUR WORK"
             showCenterTarget
           />

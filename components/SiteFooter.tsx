@@ -10,7 +10,7 @@ export default function SiteFooter() {
       <div className="mr-colophon-inner">
         <div className="mr-slug-line">
           <div className="mr-slug-left">
-            <span>Inrank®: Job INR-2612</span>
+            <span>Inrank: Job INR-2612</span>
           </div>
           <RegTarget />
           <span>Last sheet: Colophon</span>

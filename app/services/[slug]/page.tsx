@@ -192,7 +192,7 @@ export default async function IndividualServicePage({
             ============================================================ */}
         <section className="mr-sheet-block" aria-label={srv.h1}>
           <SlugLine
-            left={`INRANK®: ${pillar ? pillar.title.toUpperCase() : "GROWTH CAPABILITY"}`}
+            left={`INRANK: ${pillar ? pillar.title.toUpperCase() : "GROWTH CAPABILITY"}`}
             right="SHEET 01/03: SERVICE SPEC"
             showCenterTarget
           />

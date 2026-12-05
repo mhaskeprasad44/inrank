@@ -160,7 +160,7 @@ export default function HomePage() {
             SHEET 01: COVER (REACT HERO + CMY OVERPRINT + JOB TICKET)
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Cover">
-          <SlugLine left="INRANK®: JOB INR-2612" right="SHEET 01/12: COVER" showCenterTarget />
+          <SlugLine left="INRANK: JOB INR-2612" right="SHEET 01/12: COVER" showCenterTarget />
 
           <div className="mr-paper-wrap">
             <CropMarks />

@@ -234,7 +234,7 @@ export default function HostingerReferralBlogPage() {
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Hostinger 20% Off Referral Guide">
           <SlugLine
-            left="INRANK®: HOSTINGER REFERRAL GUIDE"
+            left="INRANK: HOSTINGER REFERRAL GUIDE"
             right="SHEET 01/03: ARTICLE"
             showCenterTarget
           />

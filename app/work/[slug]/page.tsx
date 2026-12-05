@@ -183,7 +183,7 @@ export default async function IndividualWorkPage({
             ============================================================ */}
         <section className="mr-sheet-block" aria-label={project.brandName}>
           <SlugLine
-            left={`INRANK®: JOB ${project.jobNo}`}
+            left={`INRANK: JOB ${project.jobNo}`}
             right="SHEET 01/04: JOB SHEET"
             showCenterTarget
           />

@@ -186,7 +186,7 @@ export function MakereadyNav({ whatsappUrl }: { whatsappUrl: string }) {
             height={22}
             className="mr-nav-brand-svg"
           />
-          <span className="mr-nav-wordmark">INRANK®</span>
+          <span className="mr-nav-wordmark">INRANK</span>
         </Link>
 
         <div className="mr-nav-links">

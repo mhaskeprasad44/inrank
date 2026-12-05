@@ -124,7 +124,7 @@ export default function PrivacyPolicyPage() {
             ============================================================ */}
         <section className="mr-sheet-block" aria-label={PRIVACY_POLICY_DATA.h1}>
           <SlugLine
-            left="INRANK®: LEGAL & COMPLIANCE"
+            left="INRANK: LEGAL & COMPLIANCE"
             right="SHEET 01/02: PRIVACY POLICY"
             showCenterTarget
           />

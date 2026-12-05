@@ -125,7 +125,7 @@ export default function ServicesPage() {
             SHEET 01/07: SERVICES ARSENAL COVER
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Full-Stack Growth Arsenal">
-          <SlugLine left="INRANK®: FULL ARSENAL" right="SHEET 01/07: 27 SERVICES" showCenterTarget />
+          <SlugLine left="INRANK: FULL ARSENAL" right="SHEET 01/07: 27 SERVICES" showCenterTarget />
 
           <div className="mr-paper-wrap">
             <CropMarks />
