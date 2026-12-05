@@ -2841,3 +2841,62 @@ a {
     display: none;
   }
 }
+
+/* ============================================================
+   FLOATING WHATSAPP & CALL BUTTONS
+   ============================================================ */
+.mr-floating-actions {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 9000;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-end;
+}
+.mr-float-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: 2px solid var(--mr-ink);
+  font-family: var(--font-plex-mono), monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  box-shadow: 4px 4px 0 var(--mr-ink);
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+.mr-float-btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--mr-ink);
+}
+.mr-float-btn--call {
+  background: var(--mr-paper);
+  color: var(--mr-ink);
+}
+.mr-float-btn--whatsapp {
+  background: var(--mr-yellow);
+  color: var(--mr-ink);
+}
+@media (max-width: 640px) {
+  .mr-floating-actions {
+    right: 12px;
+    bottom: 12px;
+    gap: 8px;
+  }
+  .mr-float-btn {
+    padding: 9px 12px;
+    font-size: 11px;
+  }
+}
+
+:root {
+  --font-archivo: "Archivo", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-anton: "Anton", Impact, sans-serif;
+  --font-plex-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-inter: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+}

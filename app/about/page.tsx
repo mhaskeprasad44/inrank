@@ -26,8 +26,8 @@ const aboutJsonLd = {
   "@graph": [
     {
       "@type": "AboutPage",
-      "@id": "https://inranktech.com/about.html#aboutpage",
-      url: "https://inranktech.com/about.html",
+      "@id": "https://inranktech.com/about#aboutpage",
+      url: "https://inranktech.com/about",
       name: "About Inrank Technologies | Baner, Pune Engineering Lab",
       description:
         "Founded by Prasad Mhaske in Baner, Pune, Inrank Technologies replaces sluggish legacy agencies with direct senior engineering accountability.",
@@ -189,7 +189,7 @@ export default function AboutPage() {
                   </p>
 
                   <div className="mr-cover-actions">
-                    <a href="https://inranktech.com/contact.html" className="mr-btn mr-btn--primary">
+                    <a href="https://inranktech.com/contact" className="mr-btn mr-btn--primary">
                       <span>Book Lab Consultation</span>
                       <span aria-hidden="true">↗</span>
                     </a>
@@ -471,7 +471,7 @@ export default function AboutPage() {
                       </p>
                     </div>
                     <a
-                      href="https://inranktech.com/contact.html"
+                      href="https://inranktech.com/contact"
                       className="mr-btn mr-btn--light"
                       style={{ width: "fit-content" }}
                     >

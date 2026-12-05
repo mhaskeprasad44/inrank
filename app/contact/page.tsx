@@ -26,8 +26,8 @@ const contactJsonLd = {
   "@graph": [
     {
       "@type": "ContactPage",
-      "@id": "https://inranktech.com/contact.html#contactpage",
-      url: "https://inranktech.com/contact.html",
+      "@id": "https://inranktech.com/contact#contactpage",
+      url: "https://inranktech.com/contact",
       name: "Contact Inrank Technologies | Baner, Pune",
       description:
         "Direct senior architect access for websites, SEO, GEO and performance marketing in Pune.",

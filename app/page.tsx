@@ -296,7 +296,7 @@ export default function HomePage() {
 
                   <div className="mr-cover-actions">
                     <a
-                      href="https://inranktech.com/contact.html"
+                      href="https://inranktech.com/contact"
                       className="mr-btn mr-btn--primary"
                     >
                       <span>Book Free Consultation</span>
@@ -591,10 +591,10 @@ export default function HomePage() {
                     </p>
                   </div>
                   <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
-                    <a href="https://inranktech.com/services.html" className="mr-btn mr-btn--secondary">
+                    <a href="https://inranktech.com/services" className="mr-btn mr-btn--secondary">
                       Explore All 27 Services
                     </a>
-                    <a href="https://inranktech.com/contact.html" className="mr-btn mr-btn--primary">
+                    <a href="https://inranktech.com/contact" className="mr-btn mr-btn--primary">
                       <span>Request Service Proposal</span>
                       <span aria-hidden="true">↗</span>
                     </a>
@@ -1273,7 +1273,7 @@ export default function HomePage() {
                     <a href="tel:+918788823182" className="mr-btn mr-btn--secondary">
                       <span>+91 87888 23182</span>
                     </a>
-                    <a href="https://inranktech.com/contact.html" className="mr-btn mr-btn--primary">
+                    <a href="https://inranktech.com/contact" className="mr-btn mr-btn--primary">
                       <span>Request Custom Proposal</span>
                       <span aria-hidden="true">↗</span>
                     </a>
@@ -1397,7 +1397,7 @@ export default function HomePage() {
                       </p>
                     </div>
                     <a
-                      href="https://inranktech.com/contact.html"
+                      href="https://inranktech.com/contact"
                       className="mr-btn mr-btn--light"
                       style={{ width: "fit-content" }}
                     >

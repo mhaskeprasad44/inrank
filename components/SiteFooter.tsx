@@ -212,7 +212,7 @@ export default function SiteFooter() {
                 <span>© 2026 Inrank Technologies Pvt Ltd · Baner, Pune, India. All rights reserved.</span>
                 <div style={{ display: "flex", gap: 18, flexWrap: "wrap" }}>
                   <Link href="/privacy-policy">Privacy Policy</Link>
-                  <a href="https://inranktech.com/terms-and-conditions.html">Terms of Service</a>
+                  <Link href="/privacy-policy">Privacy &amp; Terms</Link>
                   <Link href="/contact">Contact Us</Link>
                 </div>
               </div>

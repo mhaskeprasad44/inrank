@@ -27,8 +27,8 @@ const pricingJsonLd = {
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://inranktech.com/pricing.html#pricing",
-      url: "https://inranktech.com/pricing.html",
+      "@id": "https://inranktech.com/pricing#pricing",
+      url: "https://inranktech.com/pricing",
       name: "Transparent Pricing Packages | Inrank Technologies Pune",
       description:
         "Fixed-deliverable website sprints, SEO retainers and social media growth packages with zero lock-in contracts."
@@ -188,7 +188,7 @@ export default function PricingPage() {
                       <span aria-hidden="true">↓</span>
                     </a>
                     <a
-                      href="https://inranktech.com/contact.html"
+                      href="https://inranktech.com/contact"
                       className="mr-btn mr-btn--secondary"
                     >
                       <span>Request Custom Scope</span>
@@ -275,7 +275,7 @@ export default function PricingPage() {
                       <span>+91 87888 23182</span>
                     </a>
                     <a
-                      href="https://inranktech.com/contact.html"
+                      href="https://inranktech.com/contact"
                       className="mr-btn mr-btn--primary"
                     >
                       <span>Request Custom Proposal</span>
@@ -416,7 +416,7 @@ export default function PricingPage() {
                       </p>
                     </div>
                     <a
-                      href="https://inranktech.com/contact.html"
+                      href="https://inranktech.com/contact"
                       className="mr-btn mr-btn--light"
                       style={{ width: "fit-content" }}
                     >

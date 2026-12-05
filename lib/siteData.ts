@@ -459,7 +459,7 @@ export const PRICING_TAB_GROUPS: PricingTabGroup[] = [
           "365 Days of Post-Launch Support"
         ],
         ctaText: "Choose Starter Website",
-        ctaHref: "https://inranktech.com/contact.html?plan=Starter-Website"
+        ctaHref: "https://inranktech.com/contact?plan=Starter-Website"
       },
       {
         kicker: "MOST POPULAR IN PUNE",
@@ -478,7 +478,7 @@ export const PRICING_TAB_GROUPS: PricingTabGroup[] = [
           "365 Days Dedicated Senior Support"
         ],
         ctaText: "Choose Growth Business ↗",
-        ctaHref: "https://inranktech.com/contact.html?plan=Growth-Business"
+        ctaHref: "https://inranktech.com/contact?plan=Growth-Business"
       },
       {
         kicker: "COMMERCIAL SCALE",
@@ -496,7 +496,7 @@ export const PRICING_TAB_GROUPS: PricingTabGroup[] = [
           "365 Days Post-Launch SLA Support"
         ],
         ctaText: "Choose Custom E-Commerce",
-        ctaHref: "https://inranktech.com/contact.html?plan=Custom-Ecommerce"
+        ctaHref: "https://inranktech.com/contact?plan=Custom-Ecommerce"
       }
     ]
   },
@@ -519,7 +519,7 @@ export const PRICING_TAB_GROUPS: PricingTabGroup[] = [
           "Monthly Rankings & Direct Call Report"
         ],
         ctaText: "Start Local SEO",
-        ctaHref: "https://inranktech.com/contact.html?plan=Local-SEO"
+        ctaHref: "https://inranktech.com/contact?plan=Local-SEO"
       },
       {
         kicker: "MOST POPULAR RETAINER",
@@ -538,7 +538,7 @@ export const PRICING_TAB_GROUPS: PricingTabGroup[] = [
           "Bi-weekly ranking reports & strategist check-ins"
         ],
         ctaText: "Start Growth SEO ↗",
-        ctaHref: "https://inranktech.com/contact.html?plan=Growth-SEO"
+        ctaHref: "https://inranktech.com/contact?plan=Growth-SEO"
       },
       {
         kicker: "PAN-INDIA DOMINANCE",
@@ -556,7 +556,7 @@ export const PRICING_TAB_GROUPS: PricingTabGroup[] = [
           "Dedicated Senior Growth Lead & weekly sprints"
         ],
         ctaText: "Start Market Authority",
-        ctaHref: "https://inranktech.com/contact.html?plan=Market-Authority-SEO"
+        ctaHref: "https://inranktech.com/contact?plan=Market-Authority-SEO"
       }
     ]
   },
@@ -578,7 +578,7 @@ export const PRICING_TAB_GROUPS: PricingTabGroup[] = [
           "Monthly Performance & Engagement Report"
         ],
         ctaText: "Start Social Launch",
-        ctaHref: "https://inranktech.com/contact.html?plan=Social-Launch"
+        ctaHref: "https://inranktech.com/contact?plan=Social-Launch"
       },
       {
         kicker: "MOST POPULAR RETAINER",
@@ -596,7 +596,7 @@ export const PRICING_TAB_GROUPS: PricingTabGroup[] = [
           "Bi-weekly content review & performance check-ins"
         ],
         ctaText: "Start Social & Reels ↗",
-        ctaHref: "https://inranktech.com/contact.html?plan=Social-Reels-Growth"
+        ctaHref: "https://inranktech.com/contact?plan=Social-Reels-Growth"
       },
       {
         kicker: "MULTI-CHANNEL DOMINANCE",
@@ -612,7 +612,7 @@ export const PRICING_TAB_GROUPS: PricingTabGroup[] = [
           "Fortnightly Growth & Creative Strategy Call"
         ],
         ctaText: "Start Brand Scale",
-        ctaHref: "https://inranktech.com/contact.html?plan=Brand-Scale"
+        ctaHref: "https://inranktech.com/contact?plan=Brand-Scale"
       }
     ]
   }

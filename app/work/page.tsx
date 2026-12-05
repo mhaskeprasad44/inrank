@@ -27,8 +27,8 @@ const workJsonLd = {
   "@graph": [
     {
       "@type": "CollectionPage",
-      "@id": "https://inranktech.com/our-work.html#work",
-      url: "https://inranktech.com/our-work.html",
+      "@id": "https://inranktech.com/work#work",
+      url: "https://inranktech.com/work",
       name: "Our Work & Production Web Deployments | Inrank Technologies Pune",
       description:
         "10 verified production web deployments engineered for sub-second Core Web Vitals, Google 3-Pack prominence and inbound leads.",
