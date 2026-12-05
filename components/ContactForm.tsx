@@ -97,6 +97,7 @@ export default function ContactForm() {
       package: pkg,
       message: message.trim(),
       _subject: `New Inrank Consultation Request: ${name.trim()} (${capability})`,
+      _cc: "inranktech@gmail.com",
       _template: "table",
       _captcha: "false"
     };
@@ -111,7 +112,7 @@ export default function ContactForm() {
 
     try {
       const [formSubmitRes, apiRes] = await Promise.allSettled([
-        withTimeout("https://formsubmit.co/ajax/inranktech@gmail.com", {
+        withTimeout("https://formsubmit.co/ajax/contact@inranktech.com", {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
