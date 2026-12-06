@@ -1,32 +1,33 @@
 :root {
   --mr-paper: #fcfcfa;
-  --mr-canvas: #e4e4e0;
-  --mr-soft: #f2f2ee;
-  --mr-ink: #0c0c0c;
-  --mr-ink-body: #45453f;
-  --mr-ink-muted: #62625c;
-  --mr-border-subtle: rgba(12, 12, 12, 0.141);
+  --mr-canvas: #eef2f0;
+  --mr-soft: #e8f8f0;
+  --mr-ink: #081424;
+  --mr-ink-body: #334155;
+  --mr-ink-muted: #64748b;
+  --mr-border-subtle: rgba(8, 20, 36, 0.14);
   --mr-border-dark: rgba(252, 252, 250, 0.18);
-  --mr-dark-raised: #1b1b1a;
-  --mr-dark-muted: #a5a59e;
+  --mr-dark-raised: #102138;
+  --mr-dark-muted: #94a3b8;
 
-  --mr-cyan: #00aeef;
-  --mr-magenta: #ec008c;
-  --mr-yellow: #ffed00;
-  --mr-red: #ed1c24;
-  --mr-green: #00a651;
-  --mr-blue: #2e3192;
+  /* Inrank Brand Palette: Emerald Green & Slate Navy */
+  --mr-cyan: #009d49;
+  --mr-magenta: #102138;
+  --mr-yellow: #34d399;
+  --mr-red: #049649;
+  --mr-green: #009d49;
+  --mr-blue: #081424;
 
-  --mr-cyan-50: #7fd6f7;
-  --mr-magenta-50: #f57fc5;
-  --mr-yellow-50: #fff67f;
-  --mr-key-75: #4a4a4a;
-  --mr-key-50: #858585;
-  --mr-key-25: #c2c2c2;
+  --mr-cyan-50: #a7f3d0;
+  --mr-magenta-50: #334155;
+  --mr-yellow-50: #d1fae5;
+  --mr-key-75: #1e293b;
+  --mr-key-50: #64748b;
+  --mr-key-25: #cbd5e1;
 
-  --mr-screen-r: #ff2d3a;
-  --mr-screen-g: #2dff7a;
-  --mr-screen-b: #3d5bff;
+  --mr-screen-r: #009d49;
+  --mr-screen-g: #00b755;
+  --mr-screen-b: #102138;
 }
 
 *,
@@ -2881,8 +2882,8 @@ a {
   color: var(--mr-ink);
 }
 .mr-float-btn--whatsapp {
-  background: var(--mr-yellow);
-  color: var(--mr-ink);
+  background: var(--mr-green);
+  color: var(--mr-paper);
 }
 @media (max-width: 640px) {
   .mr-floating-actions {
