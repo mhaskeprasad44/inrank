@@ -883,8 +883,8 @@ export default function SwarmBuild({
         Object.assign(btn.style, {
           position: "fixed",
           right: "20px",
-          bottom: "calc(20px + env(safe-area-inset-bottom, 0px))",
-          zIndex: "31",
+          bottom: "calc(126px + env(safe-area-inset-bottom, 0px))",
+          zIndex: "9001",
           display: "flex",
           alignItems: "center",
           gap: "8px",

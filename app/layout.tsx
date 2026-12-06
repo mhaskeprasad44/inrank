@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import RegistrationCursor from "@/components/RegistrationCursor";
 import FloatingContactButtons from "@/components/FloatingContactButtons";
+import CookieConsentBanner from "@/components/CookieConsentBanner";
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -134,6 +135,7 @@ export default function RootLayout({
         <RegistrationCursor />
         {children}
         <FloatingContactButtons />
+        <CookieConsentBanner />
       </body>
     </html>
   );
