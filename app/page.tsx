@@ -279,7 +279,7 @@ export default function HomePage() {
                 blend="Print"
                 plateA="#38bdf8"
                 plateB="#4f46e5"
-                plateC="#10b981"
+                plateC="#00bf5d"
                 rest={12}
                 drift={26}
                 intro
