@@ -147,12 +147,12 @@ export default function HostingerPartnerPage() {
 
       <main className="mr-board" id="top">
         {/* ============================================================
-            SHEET 01/03: HOSTINGER PARTNER COVER
+            SECTION 01/03: HOSTINGER PARTNER COVER
             ============================================================ */}
         <section className="mr-sheet-block" aria-label={HOSTINGER_PARTNER_DATA.h1}>
           <SlugLine
             left="INRANK × HOSTINGER AGENCY PARTNER"
-            right="SHEET 01/03: INFRASTRUCTURE"
+            right="SECTION 01/03: INFRASTRUCTURE"
             showCenterTarget
           />
 
@@ -253,11 +253,11 @@ export default function HostingerPartnerPage() {
         </section>
 
         {/* ============================================================
-            SHEET 02/03: BENEFITS, ARCHITECTURE & FAQ
+            SECTION 02/03: BENEFITS, ARCHITECTURE & FAQ
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Hostinger Partner Architecture">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 02/03: Infrastructure" right="Benefits & FAQ" />
+            <SlugLine left="Section 02/03: Infrastructure" right="Benefits & FAQ" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -342,11 +342,11 @@ export default function HostingerPartnerPage() {
         </section>
 
         {/* ============================================================
-            SHEET 03/03: CONSULTATION
+            SECTION 03/03: CONSULTATION
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Migrate or Launch">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 03/03: Next Step" right="Verified Cloud Hosting" />
+            <SlugLine left="Section 03/03: Next Step" right="Verified Cloud Hosting" />
 
             <div className="mr-paper-wrap">
               <CropMarks />

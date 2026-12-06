@@ -160,7 +160,7 @@ export default function HomePage() {
             SHEET 01: COVER (REACT HERO + CMY OVERPRINT + JOB TICKET)
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Cover">
-          <SlugLine left="INRANK: JOB INR-2612" right="SHEET 01/12: COVER" showCenterTarget />
+          <SlugLine left="INRANK: DIGITAL GROWTH AGENCY" right="SECTION 01/12: OVERVIEW" showCenterTarget />
 
           <div className="mr-paper-wrap">
             <CropMarks />
@@ -471,11 +471,11 @@ export default function HomePage() {
         </section>
 
         {/* ============================================================
-            SHEET 02/12: SERVICES & CAPABILITIES (REACT SECTION 3 + PLATES)
+            SECTION 02/12: SERVICES & CAPABILITIES (REACT SECTION 3 + PLATES)
             ============================================================ */}
         <section className="mr-sheet-block" id="services" aria-label="Services">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 02/12: End-to-end execution" right="27 specialized services" />
+            <SlugLine left="Section 02/12: End-to-end execution" right="27 specialized services" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -608,11 +608,11 @@ export default function HomePage() {
         </section>
 
         {/* ============================================================
-            SHEET 03/12: OPERATING PHILOSOPHY / MANIFESTO (DARK SHEET)
+            SECTION 03/12: OPERATING PHILOSOPHY / MANIFESTO (DARK SHEET)
             ============================================================ */}
         <section className="mr-sheet-block" id="studio" aria-label="Operating philosophy">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 03/12: Operating philosophy" right="Direct senior engineering" />
+            <SlugLine left="Section 03/12: Operating philosophy" right="Direct senior engineering" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -701,11 +701,11 @@ export default function HomePage() {
         </section>
 
         {/* ============================================================
-            SHEET 04/12: 4-STAGE OPERATING MODEL + 17-TOOL STACK
+            SECTION 04/12: 4-STAGE OPERATING MODEL + 17-TOOL STACK
             ============================================================ */}
         <section className="mr-sheet-block" id="process" aria-label="4-step engagement">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 04/12: Proven methodology" right="7 to 14 day sprint cycle" />
+            <SlugLine left="Section 04/12: Proven methodology" right="7 to 14 day sprint cycle" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -810,11 +810,11 @@ export default function HomePage() {
         </section>
 
         {/* ============================================================
-            SHEET 05/12: INDUSTRY NICHES & 4 ACCOUNTABLE PILLARS
+            SECTION 05/12: INDUSTRY NICHES & 4 ACCOUNTABLE PILLARS
             ============================================================ */}
         <section className="mr-sheet-block" id="niches" aria-label="Industry expertise">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 05/12: Industry expertise" right="Pune commercial sectors" />
+            <SlugLine left="Section 05/12: Industry expertise" right="Pune commercial sectors" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -902,11 +902,11 @@ export default function HomePage() {
         </section>
 
         {/* ============================================================
-            SHEET 06/12: PROVABLE IMPACT & BIG NUMBERS (DARK SHEET)
+            SECTION 06/12: PROVABLE IMPACT & BIG NUMBERS (DARK SHEET)
             ============================================================ */}
         <section className="mr-sheet-block" id="proof" aria-label="Provable impact">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 06/12: Provable impact" right="Verified commercial metrics" />
+            <SlugLine left="Section 06/12: Provable impact" right="Verified commercial metrics" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -982,11 +982,11 @@ export default function HomePage() {
         </section>
 
         {/* ============================================================
-            SHEET 07/12: WORK SHOWCASE & REAL CASE STUDIES
+            SECTION 07/12: WORK SHOWCASE & REAL CASE STUDIES
             ============================================================ */}
         <section className="mr-sheet-block" id="work" aria-label="Commercial portfolio">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 07/12: Commercial portfolio" right="Real client screenshots" />
+            <SlugLine left="Section 07/12: Commercial portfolio" right="Real client screenshots" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -1053,11 +1053,11 @@ export default function HomePage() {
         </section>
 
         {/* ============================================================
-            SHEET 08/12: COMPARISON MATRIX (INRANK VS LEGACY AGENCIES)
+            SECTION 08/12: COMPARISON MATRIX (INRANK VS LEGACY AGENCIES)
             ============================================================ */}
         <section className="mr-sheet-block" id="comparison" aria-label="Inrank vs legacy agencies">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 08/12: The Inrank difference" right="Specification comparison" />
+            <SlugLine left="Section 08/12: The Inrank difference" right="Specification comparison" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -1113,11 +1113,11 @@ export default function HomePage() {
         </section>
 
         {/* ============================================================
-            SHEET 09/12: PEOPLE, BANER OFFICE & TESTIMONIALS
+            SECTION 09/12: PEOPLE, BANER OFFICE & TESTIMONIALS
             ============================================================ */}
         <section className="mr-sheet-block" id="about" aria-label="People and reviews">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 09/12: Leadership & signed-off proofs" right="Baner Office, Pune" />
+            <SlugLine left="Section 09/12: Leadership & signed-off proofs" right="Baner Office, Pune" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -1228,11 +1228,11 @@ export default function HomePage() {
         </section>
 
         {/* ============================================================
-            SHEET 10/12: TRANSPARENT PRICING (INTERACTIVE 3-TAB RATE CARD)
+            SECTION 10/12: TRANSPARENT PRICING (INTERACTIVE 3-TAB RATE CARD)
             ============================================================ */}
         <section className="mr-sheet-block" id="pricing" aria-label="Pricing architecture">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 10/12: Rate card" right="No hourly creep · Zero lock-in" />
+            <SlugLine left="Section 10/12: Rate card" right="No hourly creep · Zero lock-in" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -1287,11 +1287,11 @@ export default function HomePage() {
         </section>
 
         {/* ============================================================
-            SHEET 11/12: PREFLIGHT FAQ ACCORDION (ALL 6 REACT FAQS)
+            SECTION 11/12: PREFLIGHT FAQ ACCORDION (ALL 6 REACT FAQS)
             ============================================================ */}
         <section className="mr-sheet-block" id="faq" aria-label="Common questions">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 11/12: Preflight checks" right="Common questions (AEO)" />
+            <SlugLine left="Section 11/12: Preflight checks" right="Common questions (AEO)" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -1322,11 +1322,11 @@ export default function HomePage() {
         </section>
 
         {/* ============================================================
-            SHEET 12/12: PRESS ROOM (2027 BLOGS) + DUAL CLOSING CARDS
+            SECTION 12/12: PRESS ROOM (2027 BLOGS) + DUAL CLOSING CARDS
             ============================================================ */}
         <section className="mr-sheet-block" id="journal" aria-label="Press room and closing CTAs">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 12/12: Press room & next step" right="2027 playbooks & call booking" />
+            <SlugLine left="Section 12/12: Press room & next step" right="2027 playbooks & call booking" />
 
             <div className="mr-paper-wrap">
               <CropMarks />

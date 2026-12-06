@@ -120,12 +120,12 @@ export default function PrivacyPolicyPage() {
 
       <main className="mr-board" id="top">
         {/* ============================================================
-            SHEET 01/02: PRIVACY POLICY COVER
+            SECTION 01/02: PRIVACY POLICY COVER
             ============================================================ */}
         <section className="mr-sheet-block" aria-label={PRIVACY_POLICY_DATA.h1}>
           <SlugLine
             left="INRANK: LEGAL & COMPLIANCE"
-            right="SHEET 01/02: PRIVACY POLICY"
+            right="SECTION 01/02: PRIVACY POLICY"
             showCenterTarget
           />
 
@@ -198,11 +198,11 @@ export default function PrivacyPolicyPage() {
         </section>
 
         {/* ============================================================
-            SHEET 02/02: PRIVACY CLAUSES
+            SECTION 02/02: PRIVACY CLAUSES
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Privacy Policy Clauses">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 02/02: Policy Clauses" right="Full Disclosure" />
+            <SlugLine left="Section 02/02: Policy Clauses" right="Full Disclosure" />
 
             <div className="mr-paper-wrap">
               <CropMarks />

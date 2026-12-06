@@ -146,10 +146,10 @@ export default function PricingPage() {
 
       <main className="mr-board" id="top">
         {/* ============================================================
-            SHEET 01/05: PRICING COVER
+            SECTION 01/05: PRICING COVER
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Transparent Sprint Pricing">
-          <SlugLine left="INRANK: SPRINT RATE CARD" right="SHEET 01/05: PRICING" showCenterTarget />
+          <SlugLine left="INRANK: SPRINT RATE CARD" right="SECTION 01/05: PRICING" showCenterTarget />
 
           <div className="mr-paper-wrap">
             <CropMarks />
@@ -230,11 +230,11 @@ export default function PricingPage() {
         </section>
 
         {/* ============================================================
-            SHEET 02/05: PACKAGES & RATE TABS
+            SECTION 02/05: PACKAGES & RATE TABS
             ============================================================ */}
         <section className="mr-sheet-block" id="packages" aria-label="Packages and Pricing">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 02/05: Rate Card" right="Web · SEO · Social" />
+            <SlugLine left="Section 02/05: Rate Card" right="Web · SEO · Social" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -291,11 +291,11 @@ export default function PricingPage() {
         </section>
 
         {/* ============================================================
-            SHEET 03/05: SPRINT GUARANTEES (DARK SHEET)
+            SECTION 03/05: SPRINT GUARANTEES (DARK SHEET)
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Sprint Guarantees">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 03/05: Guarantees" right="Zero hidden fees" />
+            <SlugLine left="Section 03/05: Guarantees" right="Zero hidden fees" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -346,11 +346,11 @@ export default function PricingPage() {
         </section>
 
         {/* ============================================================
-            SHEET 04/05: FREQUENTLY ASKED QUESTIONS
+            SECTION 04/05: FREQUENTLY ASKED QUESTIONS
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Pricing FAQs">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 04/05: Pricing FAQ" right="6 Key Answers" />
+            <SlugLine left="Section 04/05: Pricing FAQ" right="6 Key Answers" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -381,11 +381,11 @@ export default function PricingPage() {
         </section>
 
         {/* ============================================================
-            SHEET 05/05: TAKE THE NEXT STEP
+            SECTION 05/05: TAKE THE NEXT STEP
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Book Consultation">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 05/05: Take the next step" right="Custom growth sprint" />
+            <SlugLine left="Section 05/05: Take the next step" right="Custom growth sprint" />
 
             <div className="mr-paper-wrap">
               <CropMarks />

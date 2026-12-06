@@ -163,12 +163,12 @@ export default function PuneHubTemplate({
 
       <main className="mr-board" id="top">
         {/* ============================================================
-            SHEET 01/03: PUNE LOCAL HUB COVER
+            SECTION 01/03: PUNE LOCAL HUB COVER
             ============================================================ */}
         <section className="mr-sheet-block" aria-label={data.h1}>
           <SlugLine
             left={`INRANK: ${kicker}`}
-            right="SHEET 01/03: PUNE & INDIA"
+            right="SECTION 01/03: PUNE & INDIA"
             showCenterTarget
           />
 
@@ -250,11 +250,11 @@ export default function PuneHubTemplate({
         </section>
 
         {/* ============================================================
-            SHEET 02/03: PUNE EXECUTION, COMPARISON & AEO FAQ
+            SECTION 02/03: PUNE EXECUTION, COMPARISON & AEO FAQ
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Pune Capabilities and FAQ">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 02/03: Local Authority" right="E-E-A-T & AEO Schema" />
+            <SlugLine left="Section 02/03: Local Authority" right="E-E-A-T & AEO Schema" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -368,11 +368,11 @@ export default function PuneHubTemplate({
         </section>
 
         {/* ============================================================
-            SHEET 03/03: CONSULTATION
+            SECTION 03/03: CONSULTATION
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Book Pune Consultation">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 03/03: Next Step" right="Baner Office & Google Meet" />
+            <SlugLine left="Section 03/03: Next Step" right="Baner Office & Google Meet" />
 
             <div className="mr-paper-wrap">
               <CropMarks />

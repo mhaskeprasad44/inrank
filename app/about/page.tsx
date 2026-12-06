@@ -152,10 +152,10 @@ export default function AboutPage() {
 
       <main className="mr-board" id="top">
         {/* ============================================================
-            SHEET 01/04: ABOUT COVER
+            SECTION 01/04: ABOUT COVER
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="About Inrank Technologies">
-          <SlugLine left="INRANK: ABOUT LAB" right="SHEET 01/04: STUDIO" showCenterTarget />
+          <SlugLine left="INRANK: ABOUT LAB" right="SECTION 01/04: STUDIO" showCenterTarget />
 
           <div className="mr-paper-wrap">
             <CropMarks />
@@ -270,11 +270,11 @@ export default function AboutPage() {
         </section>
 
         {/* ============================================================
-            SHEET 02/04: FOUNDER & ENGINEERING LAB (DARK SHEET)
+            SECTION 02/04: FOUNDER & ENGINEERING LAB (DARK SHEET)
             ============================================================ */}
         <section className="mr-sheet-block" id="leadership" aria-label="Founder and Baner Office">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 02/04: Founder & lead architect" right="Baner Road, Pune" />
+            <SlugLine left="Section 02/04: Founder & lead architect" right="Baner Road, Pune" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -380,11 +380,11 @@ export default function AboutPage() {
         </section>
 
         {/* ============================================================
-            SHEET 03/04: THE INRANK STANDARD + CLIENT MARQUEE
+            SECTION 03/04: THE INRANK STANDARD + CLIENT MARQUEE
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="The Inrank Standard">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 03/04: The Inrank standard" right="Engineering commitments" />
+            <SlugLine left="Section 03/04: The Inrank standard" right="Engineering commitments" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -444,11 +444,11 @@ export default function AboutPage() {
         </section>
 
         {/* ============================================================
-            SHEET 04/04: TAKE THE NEXT STEP
+            SECTION 04/04: TAKE THE NEXT STEP
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Contact Inrank Lab">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 04/04: Take the next step" right="Direct consultation" />
+            <SlugLine left="Section 04/04: Take the next step" right="Direct consultation" />
 
             <div className="mr-paper-wrap">
               <CropMarks />

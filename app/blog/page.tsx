@@ -131,12 +131,12 @@ export default function BlogPage() {
 
       <main className="mr-board" id="top">
         {/* ============================================================
-            SHEET 01/03: JOURNAL & PLAYBOOKS COVER
+            SECTION 01/03: JOURNAL & PLAYBOOKS COVER
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Engineering and Growth Intelligence">
           <SlugLine
             left="INRANK: PERSPECTIVE & BENCHMARKS"
-            right="SHEET 01/03: JOURNAL"
+            right="SECTION 01/03: JOURNAL"
             showCenterTarget
           />
 
@@ -215,11 +215,11 @@ export default function BlogPage() {
         </section>
 
         {/* ============================================================
-            SHEET 02/03: PLAYBOOK ARCHIVE & FILTERS
+            SECTION 02/03: PLAYBOOK ARCHIVE & FILTERS
             ============================================================ */}
         <section className="mr-sheet-block" id="playbooks" aria-label="Playbook Archive">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 02/03: Archive" right="8 Growth Disciplines" />
+            <SlugLine left="Section 02/03: Archive" right="8 Growth Disciplines" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -250,11 +250,11 @@ export default function BlogPage() {
         </section>
 
         {/* ============================================================
-            SHEET 03/03: TAKE THE NEXT STEP
+            SECTION 03/03: TAKE THE NEXT STEP
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Apply These Benchmarks">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 03/03: Next Step" right="Free Technical Audit" />
+            <SlugLine left="Section 03/03: Next Step" right="Free Technical Audit" />
 
             <div className="mr-paper-wrap">
               <CropMarks />

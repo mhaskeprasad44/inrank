@@ -232,12 +232,12 @@ export default function Trends2027BlogPage() {
 
       <main className="mr-board" id="top">
         {/* ============================================================
-            SHEET 01/03: ARTICLE COVER
+            SECTION 01/03: ARTICLE COVER
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Digital Marketing Trends 2027">
           <SlugLine
             left="INRANK: 2027 GROWTH STRATEGY"
-            right="SHEET 01/03: ARTICLE"
+            right="SECTION 01/03: ARTICLE"
             showCenterTarget
           />
 
@@ -332,11 +332,11 @@ export default function Trends2027BlogPage() {
         </section>
 
         {/* ============================================================
-            SHEET 02/03: PLAYBOOK BODY, COMPARISON & AEO FAQ
+            SECTION 02/03: PLAYBOOK BODY, COMPARISON & AEO FAQ
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="2027 Strategy Breakdown">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 02/03: Text" right="4 Pillars of 2027 Growth" />
+            <SlugLine left="Section 02/03: Text" right="4 Pillars of 2027 Growth" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -517,11 +517,11 @@ export default function Trends2027BlogPage() {
         </section>
 
         {/* ============================================================
-            SHEET 03/03: KEEP READING
+            SECTION 03/03: KEEP READING
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Keep Reading">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 03/03: Keep reading" right="More Engineering Playbooks" />
+            <SlugLine left="Section 03/03: Keep reading" right="More Engineering Playbooks" />
 
             <div className="mr-paper-wrap">
               <CropMarks />

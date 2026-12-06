@@ -179,12 +179,12 @@ export default async function IndividualWorkPage({
 
       <main className="mr-board" id="top">
         {/* ============================================================
-            SHEET 01/04: JOB SHEET (UNIFIED WORK + CASE STUDY)
+            SECTION 01/04: JOB SHEET (UNIFIED WORK + CASE STUDY)
             ============================================================ */}
         <section className="mr-sheet-block" aria-label={project.brandName}>
           <SlugLine
-            left={`INRANK: JOB ${project.jobNo}`}
-            right="SHEET 01/04: JOB SHEET"
+            left={`INRANK: CASE STUDY ${project.jobNo}`}
+            right="SECTION 01/04: JOB SHEET"
             showCenterTarget
           />
 
@@ -288,11 +288,11 @@ export default async function IndividualWorkPage({
         </section>
 
         {/* ============================================================
-            SHEET 02/04: BRIEF, CASE STUDY & DESIGN SYSTEM
+            SECTION 02/04: BRIEF, CASE STUDY & DESIGN SYSTEM
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Brief, Results and Design System">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 02/04: Brief, ROI & System" right={project.jobNo} />
+            <SlugLine left="Section 02/04: Brief, ROI & System" right={project.jobNo} />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -460,11 +460,11 @@ export default async function IndividualWorkPage({
         </section>
 
         {/* ============================================================
-            SHEET 03/04: EMPIRICAL PROOF & PLATES (DARK SHEET)
+            SECTION 03/04: EMPIRICAL PROOF & PLATES (DARK SHEET)
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Before and After Benchmarks">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 03/04: Empirical Proof & Plates" right="Verified CrUX & GA4" />
+            <SlugLine left="Section 03/04: Empirical Proof & Plates" right="Verified CrUX & GA4" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -560,11 +560,11 @@ export default async function IndividualWorkPage({
         </section>
 
         {/* ============================================================
-            SHEET 04/04: NEXT WORK & LET'S GO TO PRESS
+            SECTION 04/04: NEXT WORK & LET'S GO TO PRESS
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Next Work and Consultation">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 04/04: Next work" right={nextProject.jobNo} />
+            <SlugLine left="Section 04/04: Next work" right={nextProject.jobNo} />
 
             <div className="mr-paper-wrap">
               <CropMarks />

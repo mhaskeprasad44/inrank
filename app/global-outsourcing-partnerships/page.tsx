@@ -291,12 +291,12 @@ export default function GlobalOutsourcingPage() {
 
       <main className="mr-board" id="top">
         {/* ============================================================
-            SHEET 01/04: GLOBAL OUTSOURCING & PARTNERSHIPS COVER
+            SECTION 01/04: GLOBAL OUTSOURCING & PARTNERSHIPS COVER
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Global Outsourcing and Partnerships">
           <SlugLine
             left="INRANK: GLOBAL OUTSOURCING & PARTNERSHIPS"
-            right="SHEET 01/04: USA · AUS · UK · INDIA"
+            right="SECTION 01/04: USA · AUS · UK · INDIA"
             showCenterTarget
           />
 
@@ -384,11 +384,11 @@ export default function GlobalOutsourcingPage() {
         </section>
 
         {/* ============================================================
-            SHEET 02/04: ENGAGEMENT MODELS & COMPARISON
+            SECTION 02/04: ENGAGEMENT MODELS & COMPARISON
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Global Engagement Models">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 02/04: Engagement Models" right="Fixed Sprints & Retainers" />
+            <SlugLine left="Section 02/04: Engagement Models" right="Fixed Sprints & Retainers" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -511,11 +511,11 @@ export default function GlobalOutsourcingPage() {
         </section>
 
         {/* ============================================================
-            SHEET 03/04: DARK SHEET GUARANTEES
+            SECTION 03/04: DARK SHEET GUARANTEES
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Global Delivery Standards">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 03/04: Delivery Standards" right="Zero Friction Collaboration" />
+            <SlugLine left="Section 03/04: Delivery Standards" right="Zero Friction Collaboration" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -568,11 +568,11 @@ export default function GlobalOutsourcingPage() {
         </section>
 
         {/* ============================================================
-            SHEET 04/04: AEO FAQ & CLOSING CTA
+            SECTION 04/04: AEO FAQ & CLOSING CTA
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Global Outsourcing FAQ">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 04/04: FAQ & Next Step" right="Partner With Inrank" />
+            <SlugLine left="Section 04/04: FAQ & Next Step" right="Partner With Inrank" />
 
             <div className="mr-paper-wrap">
               <CropMarks />

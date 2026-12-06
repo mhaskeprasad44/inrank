@@ -188,12 +188,12 @@ export default async function IndividualServicePage({
 
       <main className="mr-board" id="top">
         {/* ============================================================
-            SHEET 01/03: SERVICE SPEC COVER
+            SECTION 01/03: SERVICE SPEC COVER
             ============================================================ */}
         <section className="mr-sheet-block" aria-label={srv.h1}>
           <SlugLine
             left={`INRANK: ${pillar ? pillar.title.toUpperCase() : "GROWTH CAPABILITY"}`}
-            right="SHEET 01/03: SERVICE SPEC"
+            right="SECTION 01/03: SERVICE SPEC"
             showCenterTarget
           />
 
@@ -281,11 +281,11 @@ export default async function IndividualServicePage({
         </section>
 
         {/* ============================================================
-            SHEET 02/03: EXECUTION SCOPE, DELIVERABLES & AEO FAQ
+            SECTION 02/03: EXECUTION SCOPE, DELIVERABLES & AEO FAQ
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Service Execution Scope">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 02/03: Execution Scope" right="Deliverables & FAQ" />
+            <SlugLine left="Section 02/03: Execution Scope" right="Deliverables & FAQ" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -379,11 +379,11 @@ export default async function IndividualServicePage({
         </section>
 
         {/* ============================================================
-            SHEET 03/03: RELATED CAPABILITIES & CONSULTATION
+            SECTION 03/03: RELATED CAPABILITIES & CONSULTATION
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Related Capabilities and Consultation">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 03/03: Next Step" right="Related Services" />
+            <SlugLine left="Section 03/03: Next Step" right="Related Services" />
 
             <div className="mr-paper-wrap">
               <CropMarks />

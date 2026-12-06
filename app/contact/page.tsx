@@ -168,10 +168,10 @@ export default function ContactPage() {
 
       <main className="mr-board" id="top">
         {/* ============================================================
-            SHEET 01/03: CONTACT COVER
+            SECTION 01/03: CONTACT COVER
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Contact Inrank Technologies">
-          <SlugLine left="INRANK: DIRECT SENIOR ARCHITECT ACCESS" right="SHEET 01/03: CONTACT" showCenterTarget />
+          <SlugLine left="INRANK: DIRECT SENIOR ARCHITECT ACCESS" right="SECTION 01/03: CONTACT" showCenterTarget />
 
           <div className="mr-paper-wrap">
             <CropMarks />
@@ -255,11 +255,11 @@ export default function ContactPage() {
         </section>
 
         {/* ============================================================
-            SHEET 02/03: DIRECT CHANNELS & CONSULTATION FORM
+            SECTION 02/03: DIRECT CHANNELS & CONSULTATION FORM
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Direct Channels and Consultation Form">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 02/03: Direct Channels" right="Baner, Pune Lab" />
+            <SlugLine left="Section 02/03: Direct Channels" right="Baner, Pune Lab" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -386,11 +386,11 @@ export default function ContactPage() {
         </section>
 
         {/* ============================================================
-            SHEET 03/03: SLA & LAB GUARANTEES (DARK SHEET)
+            SECTION 03/03: SLA & LAB GUARANTEES (DARK SHEET)
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Service Level Guarantees">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 03/03: SLA & Standards" right="Zero sales fluff" />
+            <SlugLine left="Section 03/03: SLA & Standards" right="Zero sales fluff" />
 
             <div className="mr-paper-wrap">
               <CropMarks />

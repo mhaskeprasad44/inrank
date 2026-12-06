@@ -197,12 +197,12 @@ export default async function DynamicBlogPage({
 
       <main className="mr-board" id="top">
         {/* ============================================================
-            SHEET 01/03: ARTICLE COVER
+            SECTION 01/03: ARTICLE COVER
             ============================================================ */}
         <section className="mr-sheet-block" aria-label={article.title}>
           <SlugLine
             left={`INRANK: ${article.category.toUpperCase()}`}
-            right="SHEET 01/03: ARTICLE"
+            right="SECTION 01/03: ARTICLE"
             showCenterTarget
           />
 
@@ -295,11 +295,11 @@ export default async function DynamicBlogPage({
         </section>
 
         {/* ============================================================
-            SHEET 02/03: DIRECT ANSWER, SECTIONS, TABLE & AEO FAQ
+            SECTION 02/03: DIRECT ANSWER, SECTIONS, TABLE & AEO FAQ
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Playbook Content">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 02/03: Text" right="Executive Summary & Playbook" />
+            <SlugLine left="Section 02/03: Text" right="Executive Summary & Playbook" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -458,11 +458,11 @@ export default async function DynamicBlogPage({
         </section>
 
         {/* ============================================================
-            SHEET 03/03: KEEP READING
+            SECTION 03/03: KEEP READING
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Keep Reading">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 03/03: Keep reading" right="More Engineering Playbooks" />
+            <SlugLine left="Section 03/03: Keep reading" right="More Engineering Playbooks" />
 
             <div className="mr-paper-wrap">
               <CropMarks />

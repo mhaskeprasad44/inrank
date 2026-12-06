@@ -145,12 +145,12 @@ export default function WorkPage() {
 
       <main className="mr-board" id="top">
         {/* ============================================================
-            SHEET 01/04: PRODUCTION WEB DEPLOYMENTS COVER
+            SECTION 01/04: PRODUCTION WEB DEPLOYMENTS COVER
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Production Web Deployments">
           <SlugLine
             left="INRANK: PRODUCTION WEB DEPLOYMENTS"
-            right="SHEET 01/04: OUR WORK"
+            right="SECTION 01/04: OUR WORK"
             showCenterTarget
           />
 
@@ -230,11 +230,11 @@ export default function WorkPage() {
         </section>
 
         {/* ============================================================
-            SHEET 02/04: VERIFIED DEPLOYMENTS & SECTOR FILTER
+            SECTION 02/04: VERIFIED DEPLOYMENTS & SECTOR FILTER
             ============================================================ */}
         <section className="mr-sheet-block" id="deployments" aria-label="Verified Deployments">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 02/04: Verified Deployments" right="5 Industry Sectors" />
+            <SlugLine left="Section 02/04: Verified Deployments" right="5 Industry Sectors" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -265,11 +265,11 @@ export default function WorkPage() {
         </section>
 
         {/* ============================================================
-            SHEET 03/04: OUTCOME HIGHLIGHTS (DARK SHEET)
+            SECTION 03/04: OUTCOME HIGHLIGHTS (DARK SHEET)
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Commercial Outcomes">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 03/04: Outcomes" right="Commercial Impact" />
+            <SlugLine left="Section 03/04: Outcomes" right="Commercial Impact" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -320,11 +320,11 @@ export default function WorkPage() {
         </section>
 
         {/* ============================================================
-            SHEET 04/04: TAKE THE NEXT STEP
+            SECTION 04/04: TAKE THE NEXT STEP
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Start Similar Project">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 04/04: Take the next step" right="Custom growth sprint" />
+            <SlugLine left="Section 04/04: Take the next step" right="Custom growth sprint" />
 
             <div className="mr-paper-wrap">
               <CropMarks />

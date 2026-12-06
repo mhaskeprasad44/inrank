@@ -256,7 +256,7 @@ export function MakereadyNav({ whatsappUrl }: { whatsappUrl: string }) {
         <div className="mr-nav-right">
           <div className="mr-nav-status">
             <PressDot />
-            <span>ON PRESS · BOOKING Q1 2027</span>
+            <span>LIVE · ACCEPTING NEW PROJECTS</span>
           </div>
           <Link href="/contact" className="mr-btn mr-btn--nav">
             <span>Book Consultation</span>
@@ -442,7 +442,7 @@ export function MakereadyNav({ whatsappUrl }: { whatsappUrl: string }) {
 
 /**
  * Interactive Preflight (FAQ) accordion with Framer Motion expand/collapse
- * mirroring Makeready Sheet 08/09.
+ * mirroring Makeready Section 08/09.
  */
 export interface FaqItem {
   q: string;

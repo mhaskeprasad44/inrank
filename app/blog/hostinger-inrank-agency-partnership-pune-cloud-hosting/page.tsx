@@ -238,12 +238,12 @@ export default function HostingerPartnershipBlogPage() {
 
       <main className="mr-board" id="top">
         {/* ============================================================
-            SHEET 01/03: ARTICLE COVER
+            SECTION 01/03: ARTICLE COVER
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Hostinger & Inrank Agency Partnership">
           <SlugLine
             left="INRANK: ENGINEERING JOURNAL"
-            right="SHEET 01/03: ARTICLE"
+            right="SECTION 01/03: ARTICLE"
             showCenterTarget
           />
 
@@ -351,11 +351,11 @@ export default function HostingerPartnershipBlogPage() {
         </section>
 
         {/* ============================================================
-            SHEET 02/03: ARTICLE TEXT, COMPARISON & AEO FAQ
+            SECTION 02/03: ARTICLE TEXT, COMPARISON & AEO FAQ
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Article Body">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 02/03: Text" right="Executive Summary & Architecture" />
+            <SlugLine left="Section 02/03: Text" right="Executive Summary & Architecture" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -556,11 +556,11 @@ export default function HostingerPartnershipBlogPage() {
         </section>
 
         {/* ============================================================
-            SHEET 03/03: KEEP READING
+            SECTION 03/03: KEEP READING
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Keep Reading">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 03/03: Keep reading" right="More Engineering Playbooks" />
+            <SlugLine left="Section 03/03: Keep reading" right="More Engineering Playbooks" />
 
             <div className="mr-paper-wrap">
               <CropMarks />

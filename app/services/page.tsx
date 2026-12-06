@@ -122,10 +122,10 @@ export default function ServicesPage() {
 
       <main className="mr-board" id="top">
         {/* ============================================================
-            SHEET 01/07: SERVICES ARSENAL COVER
+            SECTION 01/07: SERVICES ARSENAL COVER
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Full-Stack Growth Arsenal">
-          <SlugLine left="INRANK: FULL ARSENAL" right="SHEET 01/07: 27 SERVICES" showCenterTarget />
+          <SlugLine left="INRANK: FULL ARSENAL" right="SECTION 01/07: 27 SERVICES" showCenterTarget />
 
           <div className="mr-paper-wrap">
             <CropMarks />
@@ -217,11 +217,11 @@ export default function ServicesPage() {
         </section>
 
         {/* ============================================================
-            SHEET 02/07: 4 ACCOUNTABLE GROWTH PILLARS OVERVIEW
+            SECTION 02/07: 4 ACCOUNTABLE GROWTH PILLARS OVERVIEW
             ============================================================ */}
         <section className="mr-sheet-block" id="pillars-overview" aria-label="4 Growth Pillars">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 02/07: Accountable growth pillars" right="Jump to discipline" />
+            <SlugLine left="Section 02/07: Accountable growth pillars" right="Jump to discipline" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -427,11 +427,11 @@ export default function ServicesPage() {
         })}
 
         {/* ============================================================
-            SHEET 07/07: TAKE THE NEXT STEP
+            SECTION 07/07: TAKE THE NEXT STEP
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Request Custom Proposal">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Sheet 07/07: Take the next step" right="Custom growth sprint" />
+            <SlugLine left="Section 07/07: Take the next step" right="Custom growth sprint" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
