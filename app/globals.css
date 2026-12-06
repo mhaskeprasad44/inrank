@@ -905,15 +905,17 @@ a {
   transition: background-color 0.25s ease;
 }
 .mr-plate-swatch {
-  width: 32px;
+  min-width: 44px;
   height: 32px;
+  padding: 0 6px;
   flex-shrink: 0;
   display: flex;
   align-items: center;
   justify-content: center;
   font-family: var(--font-plex-mono), monospace;
-  font-size: 13px;
+  font-size: 11px;
   font-weight: 700;
+  letter-spacing: 0.04em;
 }
 .mr-plate-title-col {
   width: 380px;

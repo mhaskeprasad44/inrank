@@ -91,7 +91,7 @@ export const CORE_SERVICES_8 = [
 
 export const FOUR_PLATES = [
   {
-    code: "C",
+    code: "SEO",
     bg: "var(--mr-cyan)",
     fg: "var(--mr-ink)",
     title: "Search & AI Discovery",
@@ -108,7 +108,7 @@ export const FOUR_PLATES = [
     ]
   },
   {
-    code: "M",
+    code: "WEB",
     bg: "var(--mr-magenta)",
     fg: "var(--mr-paper)",
     title: "High-Performance Web",
@@ -125,7 +125,7 @@ export const FOUR_PLATES = [
     ]
   },
   {
-    code: "Y",
+    code: "ADS",
     bg: "var(--mr-yellow)",
     fg: "var(--mr-ink)",
     title: "Paid Performance Ads",
@@ -141,7 +141,7 @@ export const FOUR_PLATES = [
     ]
   },
   {
-    code: "K",
+    code: "CRO",
     bg: "var(--mr-ink)",
     fg: "var(--mr-paper)",
     title: "Brand & CRO Systems",
@@ -655,7 +655,7 @@ export interface ServiceDetailCard {
 
 export interface ServicePillarSection {
   id: string;
-  code: "C" | "M" | "Y" | "K";
+  code: "SEO" | "WEB" | "ADS" | "CRO";
   kicker: string;
   statBadge: string;
   countLabel: string;
@@ -670,7 +670,7 @@ export interface ServicePillarSection {
 export const SERVICE_PILLARS_FULL: ServicePillarSection[] = [
   {
     id: "pillar-1",
-    code: "C",
+    code: "SEO",
     kicker: "PILLAR 01",
     statBadge: "+318% Average Organic Traffic Surge",
     countLabel: "7 Specialized Services",
@@ -732,7 +732,7 @@ export const SERVICE_PILLARS_FULL: ServicePillarSection[] = [
   },
   {
     id: "pillar-2",
-    code: "M",
+    code: "WEB",
     kicker: "PILLAR 02",
     statBadge: "< 1.2s Core Web Vitals Speed",
     countLabel: "7 Specialized Services",
@@ -794,7 +794,7 @@ export const SERVICE_PILLARS_FULL: ServicePillarSection[] = [
   },
   {
     id: "pillar-3",
-    code: "Y",
+    code: "ADS",
     kicker: "PILLAR 03",
     statBadge: "4.8x Average Return on Ad Spend",
     countLabel: "6 Specialized Services",
@@ -849,7 +849,7 @@ export const SERVICE_PILLARS_FULL: ServicePillarSection[] = [
   },
   {
     id: "pillar-4",
-    code: "K",
+    code: "CRO",
     kicker: "PILLAR 04",
     statBadge: "+42% Average Conversion Rate Lift",
     countLabel: "7 Specialized Services",

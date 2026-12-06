@@ -213,7 +213,7 @@ export default function ServicesPage() {
             </div>
           </div>
 
-          <ColourBarLine label="Proof 03: C M Y K" />
+          <ColourBarLine label="Inrank: SEO · WEB · ADS · CRO" />
         </section>
 
         {/* ============================================================
@@ -286,7 +286,7 @@ export default function ServicesPage() {
               </div>
             </div>
 
-            <ColourBarLine label="Proof 03: C M Y K" />
+            <ColourBarLine label="Inrank: SEO · WEB · ADS · CRO" />
           </SheetMotion>
         </section>
 
@@ -420,7 +420,7 @@ export default function ServicesPage() {
                   </div>
                 </div>
 
-                <ColourBarLine label={isDark ? "Solid: 100 K" : "Proof 03: C M Y K"} />
+                <ColourBarLine label={isDark ? "Inrank: Engineering Standard" : "Inrank: SEO · WEB · ADS · CRO"} />
               </SheetMotion>
             </section>
           );
@@ -499,7 +499,7 @@ export default function ServicesPage() {
               </div>
             </div>
 
-            <ColourBarLine label="Proof 03: C M Y K" />
+            <ColourBarLine label="Inrank: SEO · WEB · ADS · CRO" />
           </SheetMotion>
         </section>
       </main>

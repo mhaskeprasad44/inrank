@@ -97,28 +97,28 @@ function ColourBarLine({ label }: { label: string }) {
 export default function AboutPage() {
   const standards = [
     {
-      code: "C",
+      code: "01",
       bg: "var(--mr-cyan)",
       fg: "var(--mr-ink)",
       title: "Direct Senior Access",
       desc: "Call or WhatsApp Prasad Mhaske directly at +91 87888 23182."
     },
     {
-      code: "M",
+      code: "02",
       bg: "var(--mr-magenta)",
       fg: "var(--mr-paper)",
       title: "5-7 Day Sprint Delivery",
       desc: "Fast production turnarounds with zero bureaucratic delays."
     },
     {
-      code: "Y",
+      code: "03",
       bg: "var(--mr-yellow)",
       fg: "var(--mr-ink)",
       title: "100% Code Ownership",
       desc: "You own all source files, domains and advertising accounts."
     },
     {
-      code: "K",
+      code: "04",
       bg: "var(--mr-ink)",
       fg: "var(--mr-paper)",
       title: "Baner Office",
@@ -266,7 +266,7 @@ export default function AboutPage() {
             </div>
           </div>
 
-          <ColourBarLine label="Proof 03: C M Y K" />
+          <ColourBarLine label="Inrank: SEO · WEB · ADS · CRO" />
         </section>
 
         {/* ============================================================
@@ -375,7 +375,7 @@ export default function AboutPage() {
               </div>
             </div>
 
-            <ColourBarLine label="Solid: 100 K" />
+            <ColourBarLine label="Inrank: Engineering Standard" />
           </SheetMotion>
         </section>
 
@@ -439,7 +439,7 @@ export default function AboutPage() {
               </div>
             </div>
 
-            <ColourBarLine label="Proof 03: C M Y K" />
+            <ColourBarLine label="Inrank: SEO · WEB · ADS · CRO" />
           </SheetMotion>
         </section>
 
@@ -516,7 +516,7 @@ export default function AboutPage() {
               </div>
             </div>
 
-            <ColourBarLine label="Proof 03: C M Y K" />
+            <ColourBarLine label="Inrank: SEO · WEB · ADS · CRO" />
           </SheetMotion>
         </section>
       </main>

@@ -331,7 +331,7 @@ export default function HostingerReferralBlogPage() {
             </div>
           </div>
 
-          <ColourBarLine label="Proof 01: C M Y K" />
+          <ColourBarLine label="Inrank: SEO · WEB · ADS · CRO" />
         </section>
 
         {/* ============================================================
@@ -514,7 +514,7 @@ export default function HostingerReferralBlogPage() {
               </div>
             </div>
 
-            <ColourBarLine label="Proof 02: C M Y K" />
+            <ColourBarLine label="Inrank: AI SEARCH · GEO · ROI" />
           </SheetMotion>
         </section>
 
@@ -575,7 +575,7 @@ export default function HostingerReferralBlogPage() {
               </div>
             </div>
 
-            <ColourBarLine label="Proof 03: C M Y K" />
+            <ColourBarLine label="Inrank: SEO · WEB · ADS · CRO" />
           </SheetMotion>
         </section>
       </main>

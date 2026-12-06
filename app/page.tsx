@@ -439,7 +439,7 @@ export default function HomePage() {
             </div>
           </div>
 
-          <ColourBarLine label="Proof 03: C M Y K" />
+          <ColourBarLine label="Inrank: SEO · WEB · ADS · CRO" />
         </section>
 
         {/* ============================================================
@@ -513,7 +513,7 @@ export default function HomePage() {
                           >
                             {srv.idx}
                           </span>
-                          <span className="mr-mono-11">PLATE</span>
+                          <span className="mr-mono-11">PILLAR</span>
                         </div>
                         <h3 className="mr-h4" style={{ marginTop: 14, marginBottom: 10 }} data-swb-kind="text">
                           {srv.title}
@@ -603,7 +603,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <ColourBarLine label="Proof 03: C M Y K" />
+            <ColourBarLine label="Inrank: SEO · WEB · ADS · CRO" />
           </SheetMotion>
         </section>
 
@@ -696,7 +696,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <ColourBarLine label="Solid: 100 K" />
+            <ColourBarLine label="Inrank: Engineering Standard" />
           </SheetMotion>
         </section>
 
@@ -805,7 +805,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <ColourBarLine label="Proof 03: C M Y K" />
+            <ColourBarLine label="Inrank: SEO · WEB · ADS · CRO" />
           </SheetMotion>
         </section>
 
@@ -897,7 +897,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <ColourBarLine label="Proof 03: C M Y K" />
+            <ColourBarLine label="Inrank: SEO · WEB · ADS · CRO" />
           </SheetMotion>
         </section>
 
@@ -977,7 +977,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <ColourBarLine label="Solid: 100 K" />
+            <ColourBarLine label="Inrank: Engineering Standard" />
           </SheetMotion>
         </section>
 
@@ -1048,7 +1048,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <ColourBarLine label="Proof 03: C M Y K" />
+            <ColourBarLine label="Inrank: SEO · WEB · ADS · CRO" />
           </SheetMotion>
         </section>
 
@@ -1108,7 +1108,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <ColourBarLine label="Proof 03: C M Y K" />
+            <ColourBarLine label="Inrank: SEO · WEB · ADS · CRO" />
           </SheetMotion>
         </section>
 
@@ -1223,7 +1223,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <ColourBarLine label="Proof 03: C M Y K" />
+            <ColourBarLine label="Inrank: SEO · WEB · ADS · CRO" />
           </SheetMotion>
         </section>
 
@@ -1282,7 +1282,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <ColourBarLine label="Proof 03: C M Y K" />
+            <ColourBarLine label="Inrank: SEO · WEB · ADS · CRO" />
           </SheetMotion>
         </section>
 
@@ -1317,7 +1317,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <ColourBarLine label="Proof 03: C M Y K" />
+            <ColourBarLine label="Inrank: SEO · WEB · ADS · CRO" />
           </SheetMotion>
         </section>
 
@@ -1442,7 +1442,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <ColourBarLine label="Proof 03: C M Y K" />
+            <ColourBarLine label="Inrank: SEO · WEB · ADS · CRO" />
           </SheetMotion>
         </section>
       </main>
