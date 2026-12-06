@@ -277,11 +277,11 @@ export default function HomePage() {
                 autoFit={false}
                 fontSizeCss="clamp(36px, 5.5cqw, 78px)"
                 blend="Print"
-                plateA="#38bdf8"
-                plateB="#4f46e5"
-                plateC="#00bf5d"
-                rest={12}
-                drift={26}
+                plateA="#0c0c0c"
+                plateB="#00bf5d"
+                plateC="#38bdf8"
+                rest={16}
+                drift={34}
                 intro
                 leading={0.96}
               />
