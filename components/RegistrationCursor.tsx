@@ -91,23 +91,12 @@ export default function RegistrationCursor() {
 
   return (
     <div ref={cursorRef} className="mr-reg-cursor" aria-hidden="true">
-      <svg viewBox="0 0 28 28" width="28" height="28" fill="none">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
         <g className="mr-reg-cursor-spin">
-          <circle
-            cx="14"
-            cy="14"
-            r="10.5"
-            stroke="currentColor"
-            strokeWidth="1.5"
-            strokeDasharray="12 5 4 5"
-            strokeLinecap="round"
-          />
-          <line x1="14" y1="1.5" x2="14" y2="5.5" stroke="currentColor" strokeWidth="1.5" />
-          <line x1="14" y1="22.5" x2="14" y2="26.5" stroke="currentColor" strokeWidth="1.5" />
-          <line x1="1.5" y1="14" x2="5.5" y2="14" stroke="currentColor" strokeWidth="1.5" />
-          <line x1="22.5" y1="14" x2="26.5" y2="14" stroke="currentColor" strokeWidth="1.5" />
+          <circle cx="12" cy="12" r="7" stroke="currentColor" strokeWidth="1.5" />
+          <line x1="12" y1="1.5" x2="12" y2="22.5" stroke="currentColor" strokeWidth="1.5" />
+          <line x1="1.5" y1="12" x2="22.5" y2="12" stroke="currentColor" strokeWidth="1.5" />
         </g>
-        <circle cx="14" cy="14" r="2" fill="currentColor" />
       </svg>
     </div>
   );
