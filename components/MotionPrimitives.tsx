@@ -12,32 +12,13 @@ const MAKEREADY_EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
  * Rotates continuously 360deg in the top nav (14s linear infinite).
  */
 export function RegTarget({
-  spin = false,
-  className = ""
+  spin: _spin = false,
+  className: _className = ""
 }: {
   spin?: boolean;
   className?: string;
 }) {
-  const inner = (
-    <span className={`mr-regmark ${className}`} aria-hidden="true">
-      <span className="mr-regmark-circle" />
-      <span className="mr-regmark-h" />
-      <span className="mr-regmark-v" />
-    </span>
-  );
-
-  if (!spin) return inner;
-
-  return (
-    <motion.span
-      style={{ display: "inline-flex", width: 17, height: 17, flexShrink: 0 }}
-      animate={{ rotate: 360 }}
-      transition={{ duration: 14, ease: "linear", repeat: Infinity }}
-      aria-hidden="true"
-    >
-      {inner}
-    </motion.span>
-  );
+  return null;
 }
 
 /**
@@ -178,7 +159,6 @@ export function MakereadyNav({ whatsappUrl }: { whatsappUrl: string }) {
     >
       <div className="mr-nav-bar">
         <Link href="/" className="mr-nav-logo" aria-label="Inrank Technologies Home">
-          <RegTarget spin />
           <img
             src="/img/inrank-dark-logo.svg"
             alt="Inrank Technologies"

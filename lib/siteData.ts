@@ -211,6 +211,10 @@ export const PROCESS_STAGES = [
 ];
 
 export const TECH_STACK_TOOLS = [
+  { name: "Next.js", src: "nextjs" },
+  { name: "React", src: "/tech-stack/react.svg" },
+  { name: "HTML5", src: "html5" },
+  { name: "Tailwind CSS", src: "/tech-stack/tailwind.png" },
   { name: "GA4 Analytics", src: "/tech-stack/google-analytics.webp" },
   { name: "Tag Manager", src: "/tech-stack/gtm.webp" },
   { name: "Search Console", src: "/tech-stack/google-search-console.webp" },
@@ -224,7 +228,6 @@ export const TECH_STACK_TOOLS = [
   { name: "HubSpot", src: "/tech-stack/hubspot.png" },
   { name: "Screaming Frog", src: "/tech-stack/screaming-frog.png" },
   { name: "Cloudflare", src: "/tech-stack/cloudflare.png" },
-  { name: "Tailwind CSS", src: "/tech-stack/tailwind.png" },
   { name: "Rank Math", src: "/tech-stack/rankmath.png" }
 ];
 

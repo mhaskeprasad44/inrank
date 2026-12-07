@@ -428,8 +428,8 @@ export default function AboutPage() {
 
                 {/* Trusted Client Logo Strip */}
                 <div className="mr-marquee-mask" style={{ marginTop: 12 }}>
-                  <div className="mr-marquee-track">
-                    {[...CLIENT_LOGOS, ...CLIENT_LOGOS].map((logo, i) => (
+                  <div className="mr-marquee-track mr-marquee-track--single">
+                    {CLIENT_LOGOS.map((logo, i) => (
                       <div key={`${logo.alt}-${i}`} className="mr-client-logo">
                         <img src={logo.src} alt={logo.alt} loading="lazy" />
                       </div>

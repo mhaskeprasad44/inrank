@@ -457,8 +457,8 @@ export default function HomePage() {
                 </div>
 
                 <div className="mr-marquee-mask">
-                  <div className="mr-marquee-track">
-                    {[...CLIENT_LOGOS, ...CLIENT_LOGOS].map((logo, i) => (
+                  <div className="mr-marquee-track mr-marquee-track--single">
+                    {CLIENT_LOGOS.map((logo, i) => (
                       <div key={`${logo.alt}-${i}`} className="mr-client-logo">
                         <img src={logo.src} alt={logo.alt} loading="lazy" />
                       </div>
@@ -791,15 +791,23 @@ export default function HomePage() {
                     />
                     <span>Growth Tech Stack:</span>
                   </div>
-                  <div className="mr-stack-marquee-mask">
-                    <div className="mr-stack-track">
-                      {[...TECH_STACK_TOOLS, ...TECH_STACK_TOOLS].map((tool, i) => (
-                        <div key={`${tool.name}-${i}`} className="mr-tool-pill">
-                          <img src={tool.src} alt={tool.name} width={16} height={16} />
-                          <span>{tool.name}</span>
-                        </div>
-                      ))}
-                    </div>
+                  <div className="mr-stack-grid">
+                    {TECH_STACK_TOOLS.map((tool) => (
+                      <div key={tool.name} className="mr-tool-pill">
+                        {tool.src === "nextjs" ? (
+                          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                            <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10a9.96 9.96 0 0 0 5.936-1.958L9.662 8.75v6.5h-1.4V7.25h1.68l8.842 12.063A9.963 9.963 0 0 0 22 12c0-5.523-4.477-10-10-10Zm2.65 11.45-1.35-1.84V7.25h1.35v6.2Z" />
+                          </svg>
+                        ) : tool.src === "html5" ? (
+                          <svg viewBox="0 0 24 24" width="16" height="16" fill="#e34f26" aria-hidden="true">
+                            <path d="M4 3l1.45 16.25L12 21l6.55-1.75L20 3H4Zm12.4 5.2H9.3l.2 2.2h6.7l-.55 5.95L12 17.4l-3.65-1.05-.25-2.8h2.1l.15 1.4 1.65.45 1.65-.45.2-2.25H7.7l-.55-6.1h9.45l-.2 1.6Z" />
+                          </svg>
+                        ) : (
+                          <img src={tool.src} alt="" width={16} height={16} aria-hidden="true" />
+                        )}
+                        <span>{tool.name}</span>
+                      </div>
+                    ))}
                   </div>
                 </div>
               </div>
