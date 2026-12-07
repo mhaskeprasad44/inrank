@@ -37,11 +37,11 @@ export default function OverprintHeadline({
   fontSizeCss,
   autoFit = true,
   blend = "Print",
-  plateA = "#0c0c0c",
-  plateB = "#00bf5d",
-  plateC = "#38bdf8",
-  rest = 16,
-  drift = 32,
+  plateA = "#00AEEF",
+  plateB = "#EC008C",
+  plateC = "#FFED00",
+  rest = 12,
+  drift = 26,
   intro = true,
   tag = "h2",
   align = "left",
@@ -264,18 +264,14 @@ export default function OverprintHeadline({
       {[0, 1, 2].map((idx) => {
         const isPrimary = idx === 0;
         const vec = PLATE_VECTORS[idx];
-        const isPrint = blend.toLowerCase() !== "screen";
-        const printPalette = ["#0c0c0c", "#00bf5d", "#38bdf8"];
         const layerStyle: React.CSSProperties = {
           ...sharedTypography,
           position: isPrimary ? "relative" : "absolute",
           top: 0,
           left: 0,
           width: "100%",
-          zIndex: isPrint ? (isPrimary ? 2 : 1) : undefined,
-          color: isPrint ? printPalette[idx] : plates[idx],
-          opacity: isPrint && !isPrimary ? 0.72 : 1,
-          mixBlendMode: isPrint && isPrimary ? "normal" : blendCss,
+          color: plates[idx],
+          mixBlendMode: blendCss,
           transform: `translate3d(${vec.rx * restEm}em, ${vec.ry * restEm}em, 0)`,
           willChange: "transform",
           pointerEvents: isPrimary ? "auto" : "none",
