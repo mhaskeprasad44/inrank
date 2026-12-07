@@ -3156,36 +3156,11 @@ a {
 }
 
 /* ============================================================
-   DEDUPLICATED CLIENT LOGOS & MAKEREADY TECH STACK GRID
+   MAKEREADY TECH STACK SCROLLING PILLS
    ============================================================ */
-.mr-marquee-track--single {
-  width: 100%;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 24px 36px;
-  animation: none !important;
-}
-.mr-stack-bar {
-  align-items: flex-start !important;
-  flex-direction: column !important;
-  gap: 14px !important;
-}
-.mr-stack-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  width: 100%;
-}
-.mr-stack-grid .mr-tool-pill {
+.mr-stack-track .mr-tool-pill {
   background: var(--mr-paper);
   border: 1.5px solid var(--mr-ink);
   padding: 7px 12px;
   box-shadow: 2px 2px 0 var(--mr-ink);
-  transition: transform 0.14s ease, box-shadow 0.14s ease;
-}
-.mr-stack-grid .mr-tool-pill:hover {
-  transform: translate(-1px, -1px);
-  box-shadow: 3px 3px 0 var(--mr-ink);
 }
