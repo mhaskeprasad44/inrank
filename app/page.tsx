@@ -1078,7 +1078,7 @@ export default function HomePage() {
                       THE INRANK DIFFERENCE
                     </span>
                     <h2 className="mr-h2" data-swb-kind="text">
-                      How Inrank outperforms legacy Pune agencies.
+                      How Inrank outperforms traditional agencies.
                     </h2>
                   </div>
                   <div className="mr-sheet-aside">
@@ -1332,11 +1332,11 @@ export default function HomePage() {
         </section>
 
         {/* ============================================================
-            SECTION 12/12: PRESS ROOM (2027 BLOGS) + DUAL CLOSING CARDS
+            SECTION 12/12: GROWTH JOURNAL (2027 BLOGS) + DUAL CLOSING CARDS
             ============================================================ */}
-        <section className="mr-sheet-block" id="journal" aria-label="Press room and closing CTAs">
+        <section className="mr-sheet-block" id="journal" aria-label="Growth journal and closing CTAs">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Section 12/12: Press room & next step" right="2027 playbooks & call booking" />
+            <SlugLine left="Section 12/12: Growth journal & next step" right="2027 playbooks & call booking" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -1344,10 +1344,10 @@ export default function HomePage() {
                 <div className="mr-sheet-header">
                   <div>
                     <span className="mr-mono-11" style={{ color: "var(--mr-magenta)", display: "block", marginBottom: 10 }}>
-                      PRESS ROOM · 2027 INSIGHTS
+                      GROWTH JOURNAL · 2027 INSIGHTS
                     </span>
                     <h2 className="mr-h2" data-swb-kind="text">
-                      Press room.
+                      Growth journal.
                     </h2>
                   </div>
                   <div className="mr-sheet-aside">
