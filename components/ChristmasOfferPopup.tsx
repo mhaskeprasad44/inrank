@@ -167,7 +167,7 @@ export default function ChristmasOfferPopup() {
           </h2>
 
           <p className="mr-xmas-value">
-            Worth <strong>₹6,999</strong> — included FREE on all builds booked before{" "}
+            Worth <strong>₹6,999</strong>, included FREE on all builds booked before{" "}
             <strong>31 Dec 2026</strong>.
           </p>
 

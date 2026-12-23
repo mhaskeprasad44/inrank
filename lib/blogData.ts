@@ -57,7 +57,7 @@ export const BLOG_ARTICLES: BlogArticleItem[] = [
     "slug": "healthcare-clinic-seo-pune-google-maps-patient-bookings",
     "category": "SEO & AI Search",
     "title": "Healthcare & Clinic SEO in Pune: How Doctors Rank #1 on Google Maps 3-Pack & Scale Patient Bookings",
-    "excerpt": "Practical local SEO and Google Business Profile playbook for Pune doctors, specialty clinics, and hospitals — backed by real #1 Map Pack results and 3,500+ patient inquiries.",
+    "excerpt": "Practical local SEO and Google Business Profile playbook for Pune doctors, specialty clinics, and hospitals, backed by real #1 Map Pack results and 3,500+ patient inquiries.",
     "readTime": "10 min read",
     "img": "/images/blog-covers/healthcare-clinic-seo-pune-google-maps-patient-bookings.webp",
     "href": "/blog/healthcare-clinic-seo-pune-google-maps-patient-bookings"

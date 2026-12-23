@@ -389,7 +389,7 @@ export default function GlobalOutsourcingPage() {
                   <p className="mr-lead" data-swb-kind="text">
                     Scale your agency’s delivery margins without hiring onshore overhead. Inrank
                     provides senior Next.js, React, WordPress, Shopify, Technical SEO &amp; GEO
-                    pods under strict NDA—built for teams in the USA, Australia, UK and UAE.
+                    pods under strict NDA, built for teams in the USA, Australia, UK and UAE.
                   </p>
 
                   <div className="mr-cover-actions">
