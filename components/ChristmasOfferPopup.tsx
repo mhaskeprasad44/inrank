@@ -2,10 +2,9 @@
 
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 const OFFER_EXPIRY_ISO = "2026-12-31T23:59:59+05:30";
-const STORAGE_KEY = "inrank_christmas_offer_2026_dismissed";
-const DISMISS_TTL_MS = 7 * 24 * 60 * 60 * 1000; // 7 days
 
 const CHRISTMAS_WA_TEXT =
   "Hi Inrank! I would like to claim the Christmas & Year-End Offer: FREE One-Time On-Page SEO (worth ₹6,999) with Website Development before 31 Dec.";
@@ -23,29 +22,22 @@ function getTimeLeft() {
 }
 
 export default function ChristmasOfferPopup() {
+  const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [timeLeft, setTimeLeft] = useState<{ days: number; hours: number; mins: number } | null>(
     null
   );
 
   useEffect(() => {
-    const now = Date.now();
-    const expiry = new Date(OFFER_EXPIRY_ISO).getTime();
-    if (now >= expiry) return;
+    if (Date.now() >= new Date(OFFER_EXPIRY_ISO).getTime()) return;
 
-    try {
-      const saved = window.localStorage.getItem(STORAGE_KEY);
-      if (saved) {
-        const dismissedAt = Number(saved);
-        if (Number.isFinite(dismissedAt) && now - dismissedAt < DISMISS_TTL_MS) {
-          return;
-        }
-      }
-    } catch {
-      // Ignore storage access errors
-    }
-
+    setOpen(false);
     setTimeLeft(getTimeLeft());
+
+    const timer = window.setTimeout(() => {
+      setOpen(true);
+    }, 5000);
+
     const countdown = window.setInterval(() => {
       const next = getTimeLeft();
       if (!next) {
@@ -56,47 +48,19 @@ export default function ChristmasOfferPopup() {
       }
     }, 60_000);
 
-    let shown = false;
-    const showPopup = () => {
-      if (shown) return;
-      shown = true;
-      setOpen(true);
-      window.clearTimeout(timer);
-      window.removeEventListener("scroll", onScroll);
-    };
-
-    const timer = window.setTimeout(showPopup, 7500);
-
-    const onScroll = () => {
-      const docH = document.documentElement.scrollHeight - window.innerHeight;
-      if (docH > 0 && window.scrollY / docH >= 0.32) {
-        showPopup();
-      }
-    };
-
-    window.addEventListener("scroll", onScroll, { passive: true });
-
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") dismiss();
+      if (e.key === "Escape") setOpen(false);
     };
     window.addEventListener("keydown", onKeyDown);
 
     return () => {
       window.clearTimeout(timer);
       window.clearInterval(countdown);
-      window.removeEventListener("scroll", onScroll);
       window.removeEventListener("keydown", onKeyDown);
     };
-  }, []);
+  }, [pathname]);
 
-  const dismiss = () => {
-    setOpen(false);
-    try {
-      window.localStorage.setItem(STORAGE_KEY, String(Date.now()));
-    } catch {
-      // Ignore storage access errors
-    }
-  };
+  const closePopup = () => setOpen(false);
 
   if (!open) return null;
 
@@ -107,21 +71,65 @@ export default function ChristmasOfferPopup() {
       aria-modal="true"
       aria-labelledby="mr-xmas-title"
       onClick={(e) => {
-        if (e.target === e.currentTarget) dismiss();
+        if (e.target === e.currentTarget) closePopup();
       }}
     >
       <div className="mr-xmas-modal">
+        {/* Festive Santa Hat perched on top of the popup */}
+        <svg
+          className="mr-xmas-santa-hat"
+          viewBox="0 0 140 110"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          {/* Red Hat Body */}
+          <path
+            d="M22 78 C24 32, 62 12, 114 24 C100 38, 98 54, 102 78 Z"
+            fill="#d61f3c"
+            stroke="#0c0c0c"
+            strokeWidth="3.5"
+            strokeLinejoin="round"
+          />
+          {/* Subtle shading fold */}
+          <path
+            d="M66 22 C84 22, 102 25, 114 24 C98 40, 96 54, 98 76 L72 76 C72 52, 68 35, 66 22 Z"
+            fill="#a9132b"
+            opacity="0.55"
+          />
+          {/* Fluffy White Pom-Pom */}
+          <circle
+            cx="119"
+            cy="27"
+            r="14"
+            fill="#ffffff"
+            stroke="#0c0c0c"
+            strokeWidth="3.5"
+          />
+          {/* Fluffy White Trim Band */}
+          <rect
+            x="14"
+            y="72"
+            width="96"
+            height="24"
+            rx="12"
+            fill="#ffffff"
+            stroke="#0c0c0c"
+            strokeWidth="3.5"
+          />
+        </svg>
+
         {/* Close Button */}
         <button
           type="button"
           className="mr-xmas-close"
-          onClick={dismiss}
+          onClick={closePopup}
           aria-label="Close Christmas offer popup"
         >
           ×
         </button>
 
-        {/* Left / Top Festive Visual */}
+        {/* Left / Top Realistic Christmas Tree Visual */}
         <div className="mr-xmas-visual">
           <img
             src="/images/christmas-offer-2026.webp"
@@ -189,7 +197,7 @@ export default function ChristmasOfferPopup() {
               target="_blank"
               rel="noopener noreferrer"
               className="mr-btn mr-xmas-cta-primary"
-              onClick={dismiss}
+              onClick={closePopup}
             >
               <span>Claim Free SEO on WhatsApp</span>
               <span aria-hidden="true">↗</span>
@@ -197,15 +205,15 @@ export default function ChristmasOfferPopup() {
             <Link
               href="/contact?plan=starter-christmas"
               className="mr-btn mr-btn--secondary mr-xmas-cta-sec"
-              onClick={dismiss}
+              onClick={closePopup}
             >
               <span>Get Website Quote</span>
               <span aria-hidden="true">→</span>
             </Link>
           </div>
 
-          <button type="button" className="mr-xmas-skip" onClick={dismiss}>
-            No thanks, maybe later
+          <button type="button" className="mr-xmas-skip" onClick={closePopup}>
+            Close
           </button>
         </div>
       </div>
