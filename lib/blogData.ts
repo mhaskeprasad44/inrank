@@ -23,6 +23,66 @@ export const BLOG_CATEGORIES = [
 
 export const BLOG_ARTICLES: BlogArticleItem[] = [
   {
+    "issueNo": "PLAYBOOK 38",
+    "slug": "website-development-cost-in-pune-2027-guide",
+    "category": "Web Development & Performance",
+    "title": "Website Development Cost in Pune (2027 Guide): WordPress vs. Custom Next.js vs. Shopify Pricing Breakdown",
+    "excerpt": "Complete 2027 breakdown of website development prices in Pune across WordPress, Custom Next.js, and Shopify, including hidden domain/hosting costs and agency vs. freelancer ROI.",
+    "readTime": "10 min read",
+    "img": "/images/blog-covers/website-development-cost-in-pune-2027-guide.webp",
+    "href": "/blog/website-development-cost-in-pune-2027-guide"
+  },
+  {
+    "issueNo": "PLAYBOOK 39",
+    "slug": "seo-services-cost-in-pune-2027-pricing-roi-roadmap",
+    "category": "SEO & AI Search",
+    "title": "How Much Do SEO Services Cost in Pune? (2027 Pricing & 90-Day ROI Roadmap)",
+    "excerpt": "2027 Pune SEO pricing guide covering Local Maps 3-Pack retainers, Growth SEO + GEO packages, red flags behind ₹3,000/month packages, and a realistic 90-day inquiry timeline.",
+    "readTime": "11 min read",
+    "img": "/images/blog-covers/seo-services-cost-in-pune-2027-pricing-roi-roadmap.webp",
+    "href": "/blog/seo-services-cost-in-pune-2027-pricing-roi-roadmap"
+  },
+  {
+    "issueNo": "PLAYBOOK 40",
+    "slug": "pcmc-bhosari-chakan-midc-b2b-manufacturing-web-seo",
+    "category": "SEO & AI Search",
+    "title": "B2B Web Portals & Export SEO for Manufacturing & MIDC Companies in PCMC, Bhosari & Chakan",
+    "excerpt": "How industrial manufacturers in Pimpri-Chinchwad, Bhosari, Chakan, and Talegaon MIDC win high-ticket domestic OEM and international export contracts beyond B2B trade directories.",
+    "readTime": "11 min read",
+    "img": "/images/blog-covers/pcmc-bhosari-chakan-midc-b2b-manufacturing-web-seo.webp",
+    "href": "/blog/pcmc-bhosari-chakan-midc-b2b-manufacturing-web-seo"
+  },
+  {
+    "issueNo": "PLAYBOOK 41",
+    "slug": "healthcare-clinic-seo-pune-google-maps-patient-bookings",
+    "category": "SEO & AI Search",
+    "title": "Healthcare & Clinic SEO in Pune: How Doctors Rank #1 on Google Maps 3-Pack & Scale Patient Bookings",
+    "excerpt": "Practical local SEO and Google Business Profile playbook for Pune doctors, specialty clinics, and hospitals — backed by real #1 Map Pack results and 3,500+ patient inquiries.",
+    "readTime": "10 min read",
+    "img": "/images/blog-covers/healthcare-clinic-seo-pune-google-maps-patient-bookings.webp",
+    "href": "/blog/healthcare-clinic-seo-pune-google-maps-patient-bookings"
+  },
+  {
+    "issueNo": "PLAYBOOK 42",
+    "slug": "white-label-web-development-seo-partner-india",
+    "category": "Strategic Growth & Inbound",
+    "title": "White-Label Web Development & Technical SEO Partner in India for US, UK & Australian Agencies",
+    "excerpt": "Complete agency guide to outsourcing Next.js, WordPress, Shopify, Technical SEO, and AI Search (GEO) fulfillment to a senior Indian engineering pod under ironclad NDA.",
+    "readTime": "11 min read",
+    "img": "/images/blog-covers/white-label-web-development-seo-partner-india.webp",
+    "href": "/blog/white-label-web-development-seo-partner-india"
+  },
+  {
+    "issueNo": "PLAYBOOK 43",
+    "slug": "website-redesign-migration-seo-checklist-2027",
+    "category": "Conversion Optimization",
+    "title": "Website Redesign Without Losing Google Rankings: The 2027 301 Redirect & Core Web Vitals Checklist",
+    "excerpt": "Step-by-step pre-launch, launch-day, and post-launch technical checklist for migrating URLs, preserving Schema.org authority, mapping 301 redirects, and accelerating Core Web Vitals.",
+    "readTime": "10 min read",
+    "img": "/images/blog-covers/website-redesign-migration-seo-checklist-2027.webp",
+    "href": "/blog/website-redesign-migration-seo-checklist-2027"
+  },
+  {
     "issueNo": "PLAYBOOK 00",
     "slug": "hostinger-referral-code-20-percent-discount-guide",
     "category": "Web Development & Performance",
@@ -401,65 +461,5 @@ export const BLOG_ARTICLES: BlogArticleItem[] = [
     "readTime": "11 min read",
     "img": "/images/blog-covers/top-digital-marketing-web-development-agencies-pune.webp",
     "href": "/blog/top-digital-marketing-web-development-agencies-pune"
-  },
-  {
-    "issueNo": "PLAYBOOK 38",
-    "slug": "website-development-cost-in-pune-2027-guide",
-    "category": "Web Development & Performance",
-    "title": "Website Development Cost in Pune (2027 Guide): WordPress vs. Custom Next.js vs. Shopify Pricing Breakdown",
-    "excerpt": "Complete 2027 breakdown of website development prices in Pune across WordPress, Custom Next.js, and Shopify, including hidden domain/hosting costs and agency vs. freelancer ROI.",
-    "readTime": "10 min read",
-    "img": "/images/blog-covers/website-development-cost-in-pune-2027-guide.webp",
-    "href": "/blog/website-development-cost-in-pune-2027-guide"
-  },
-  {
-    "issueNo": "PLAYBOOK 39",
-    "slug": "seo-services-cost-in-pune-2027-pricing-roi-roadmap",
-    "category": "SEO & AI Search",
-    "title": "How Much Do SEO Services Cost in Pune? (2027 Pricing & 90-Day ROI Roadmap)",
-    "excerpt": "2027 Pune SEO pricing guide covering Local Maps 3-Pack retainers, Growth SEO + GEO packages, red flags behind ₹3,000/month packages, and a realistic 90-day inquiry timeline.",
-    "readTime": "11 min read",
-    "img": "/images/blog-covers/seo-services-cost-in-pune-2027-pricing-roi-roadmap.webp",
-    "href": "/blog/seo-services-cost-in-pune-2027-pricing-roi-roadmap"
-  },
-  {
-    "issueNo": "PLAYBOOK 40",
-    "slug": "pcmc-bhosari-chakan-midc-b2b-manufacturing-web-seo",
-    "category": "SEO & AI Search",
-    "title": "B2B Web Portals & Export SEO for Manufacturing & MIDC Companies in PCMC, Bhosari & Chakan",
-    "excerpt": "How industrial manufacturers in Pimpri-Chinchwad, Bhosari, Chakan, and Talegaon MIDC win high-ticket domestic OEM and international export contracts beyond B2B trade directories.",
-    "readTime": "11 min read",
-    "img": "/images/blog-covers/pcmc-bhosari-chakan-midc-b2b-manufacturing-web-seo.webp",
-    "href": "/blog/pcmc-bhosari-chakan-midc-b2b-manufacturing-web-seo"
-  },
-  {
-    "issueNo": "PLAYBOOK 41",
-    "slug": "healthcare-clinic-seo-pune-google-maps-patient-bookings",
-    "category": "SEO & AI Search",
-    "title": "Healthcare & Clinic SEO in Pune: How Doctors Rank #1 on Google Maps 3-Pack & Scale Patient Bookings",
-    "excerpt": "Practical local SEO and Google Business Profile playbook for Pune doctors, specialty clinics, and hospitals — backed by real #1 Map Pack results and 3,500+ patient inquiries.",
-    "readTime": "10 min read",
-    "img": "/images/blog-covers/healthcare-clinic-seo-pune-google-maps-patient-bookings.webp",
-    "href": "/blog/healthcare-clinic-seo-pune-google-maps-patient-bookings"
-  },
-  {
-    "issueNo": "PLAYBOOK 42",
-    "slug": "white-label-web-development-seo-partner-india",
-    "category": "Strategic Growth & Inbound",
-    "title": "White-Label Web Development & Technical SEO Partner in India for US, UK & Australian Agencies",
-    "excerpt": "Complete agency guide to outsourcing Next.js, WordPress, Shopify, Technical SEO, and AI Search (GEO) fulfillment to a senior Indian engineering pod under ironclad NDA.",
-    "readTime": "11 min read",
-    "img": "/images/blog-covers/white-label-web-development-seo-partner-india.webp",
-    "href": "/blog/white-label-web-development-seo-partner-india"
-  },
-  {
-    "issueNo": "PLAYBOOK 43",
-    "slug": "website-redesign-migration-seo-checklist-2027",
-    "category": "Conversion Optimization",
-    "title": "Website Redesign Without Losing Google Rankings: The 2027 301 Redirect & Core Web Vitals Checklist",
-    "excerpt": "Step-by-step pre-launch, launch-day, and post-launch technical checklist for migrating URLs, preserving Schema.org authority, mapping 301 redirects, and accelerating Core Web Vitals.",
-    "readTime": "10 min read",
-    "img": "/images/blog-covers/website-redesign-migration-seo-checklist-2027.webp",
-    "href": "/blog/website-redesign-migration-seo-checklist-2027"
   }
 ];
