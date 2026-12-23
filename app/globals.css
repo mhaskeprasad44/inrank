@@ -3238,3 +3238,238 @@ a {
   color: var(--mr-green);
   font-weight: 800;
 }
+
+/* ============================================================
+   CHRISTMAS & YEAR-END OFFER POPUP (MAKEREADY STYLE)
+   ============================================================ */
+.mr-xmas-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 10050;
+  background: rgba(12, 12, 12, 0.72);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  animation: mrXmasFade 0.28s ease-out;
+}
+@keyframes mrXmasFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes mrXmasPop {
+  from { opacity: 0; transform: translateY(16px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.mr-xmas-modal {
+  position: relative;
+  width: 100%;
+  max-width: 780px;
+  display: grid;
+  grid-template-columns: 310px minmax(0, 1fr);
+  background: var(--mr-paper);
+  border: 2px solid var(--mr-ink);
+  box-shadow: 10px 10px 0 #0c0c0c;
+  overflow: hidden;
+  animation: mrXmasPop 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.mr-xmas-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 5;
+  width: 34px;
+  height: 34px;
+  border: 2px solid var(--mr-ink);
+  background: var(--mr-paper);
+  color: var(--mr-ink);
+  font-size: 22px;
+  line-height: 1;
+  font-weight: 700;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: transform 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+.mr-xmas-close:hover {
+  background: var(--mr-ink);
+  color: var(--mr-paper);
+  transform: scale(1.05);
+}
+.mr-xmas-visual {
+  position: relative;
+  background: #072219;
+  border-right: 2px solid var(--mr-ink);
+  min-height: 360px;
+}
+.mr-xmas-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.mr-xmas-visual-pill {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 14px;
+  background: rgba(12, 12, 12, 0.88);
+  border: 1.5px solid #f5b700;
+  color: #fde68a;
+  font-family: var(--font-plex-mono), monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-align: center;
+  padding: 8px 10px;
+}
+.mr-xmas-body {
+  padding: 28px 28px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.mr-xmas-kicker-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-right: 36px;
+}
+.mr-xmas-badge {
+  background: #c81e3a;
+  color: #ffffff;
+  font-family: var(--font-plex-mono), monospace;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 4px 9px;
+  text-transform: uppercase;
+}
+.mr-xmas-title {
+  font-family: var(--font-anton), "Anton", sans-serif;
+  font-size: clamp(28px, 3.6vw, 38px);
+  line-height: 1.03;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: var(--mr-ink);
+  margin: 0;
+}
+.mr-xmas-title span {
+  color: #009d49;
+}
+.mr-xmas-value {
+  font-family: var(--font-archivo), sans-serif;
+  font-size: 14.5px;
+  line-height: 1.45;
+  color: var(--mr-ink-muted);
+  margin: 0;
+}
+.mr-xmas-value strong {
+  color: var(--mr-ink);
+}
+.mr-xmas-list {
+  list-style: none;
+  margin: 2px 0;
+  padding: 10px 0 0;
+  border-top: 1px solid var(--mr-rule);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-family: var(--font-archivo), sans-serif;
+  font-size: 13.5px;
+  color: var(--mr-ink);
+}
+.mr-xmas-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.mr-xmas-list li span {
+  color: #009d49;
+  font-weight: 800;
+}
+.mr-xmas-countdown {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 12px;
+  background: #0c0c0c;
+  color: #ffffff;
+  border: 1.5px solid #0c0c0c;
+}
+.mr-xmas-cd-label {
+  font-family: var(--font-plex-mono), monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  color: #fde68a;
+}
+.mr-xmas-cd-boxes {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-plex-mono), monospace;
+  font-size: 12px;
+}
+.mr-xmas-cd-boxes strong {
+  color: #00e676;
+  font-size: 14px;
+  margin-right: 2px;
+}
+.mr-xmas-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-top: 4px;
+}
+.mr-xmas-cta-primary {
+  width: 100%;
+  justify-content: center;
+  background: #00bf5d;
+  color: #0c0c0c;
+  border: 2px solid #0c0c0c;
+  font-weight: 700;
+  box-shadow: 3px 3px 0 #0c0c0c;
+}
+.mr-xmas-cta-primary:hover {
+  background: #00d96a;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 #0c0c0c;
+}
+.mr-xmas-cta-sec {
+  width: 100%;
+  justify-content: center;
+}
+.mr-xmas-skip {
+  align-self: center;
+  background: none;
+  border: none;
+  color: var(--mr-ink-muted);
+  font-family: var(--font-plex-mono), monospace;
+  font-size: 11px;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 2px 6px;
+}
+.mr-xmas-skip:hover {
+  color: var(--mr-ink);
+}
+@media (max-width: 680px) {
+  .mr-xmas-modal {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    max-height: 92vh;
+    overflow-y: auto;
+    box-shadow: 6px 6px 0 #0c0c0c;
+  }
+  .mr-xmas-visual {
+    border-right: none;
+    border-bottom: 2px solid var(--mr-ink);
+    min-height: 185px;
+    height: 185px;
+  }
+  .mr-xmas-body {
+    padding: 20px 18px 18px;
+    gap: 10px;
+  }
+}
