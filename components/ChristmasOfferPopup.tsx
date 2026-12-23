@@ -136,6 +136,14 @@ export default function ChristmasOfferPopup() {
             alt="Inrank Technologies Christmas and Year-End Offer"
             className="mr-xmas-img"
           />
+          <div className="mr-xmas-logo-badge">
+            <img
+              src="/img/inrank-white-logo.svg"
+              alt="Inrank Technologies"
+              width={28}
+              height={28}
+            />
+          </div>
           <div className="mr-xmas-visual-pill">
             <span>VALID TILL 31 DEC 2026</span>
           </div>
