@@ -145,7 +145,7 @@ export default function BlogPage() {
             <div className="mr-sheet mr-sheet--cover">
               <div className="mr-cover-meta-row" data-swb-kind="text">
                 <span className="mr-mono-13">PERSPECTIVE &amp; BENCHMARKS</span>
-                <span className="mr-mono-11">35 TECHNICAL PLAYBOOKS · BANER, PUNE</span>
+                <span className="mr-mono-11">44 TECHNICAL PLAYBOOKS · BANER, PUNE</span>
               </div>
 
               <OverprintHeadline
@@ -172,7 +172,7 @@ export default function BlogPage() {
 
                   <div className="mr-cover-actions">
                     <a href="#playbooks" className="mr-btn mr-btn--primary">
-                      <span>Browse 35 Playbooks</span>
+                      <span>Browse 44 Playbooks</span>
                       <span aria-hidden="true">↓</span>
                     </a>
                     <Link href="/contact" className="mr-btn mr-btn--secondary">
@@ -188,7 +188,7 @@ export default function BlogPage() {
                   </div>
                   <div className="mr-ticket-row">
                     <span className="mr-mono-11">ARCHIVE</span>
-                    <span className="mr-mono-13">35 FIELD PLAYBOOKS</span>
+                    <span className="mr-mono-13">44 FIELD PLAYBOOKS</span>
                   </div>
                   <div className="mr-ticket-row">
                     <span className="mr-mono-11">TOPICS</span>
@@ -218,7 +218,7 @@ export default function BlogPage() {
             SECTION 02/03: PLAYBOOK ARCHIVE & FILTERS
             ============================================================ */}
         <section className="mr-sheet-block" id="playbooks" aria-label="Playbook Archive">
-          <SheetMotion className="mr-sheet-block">
+          <div className="mr-sheet-block">
             <SlugLine left="Section 02/03: Archive" right="8 Growth Disciplines" />
 
             <div className="mr-paper-wrap">
@@ -246,7 +246,7 @@ export default function BlogPage() {
             </div>
 
             <ColourBarLine label="Inrank: AI SEARCH · GEO · ROI" />
-          </SheetMotion>
+          </div>
         </section>
 
         {/* ============================================================

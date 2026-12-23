@@ -74,10 +74,10 @@ export function SheetMotion({
   return (
     <motion.div
       className={className}
-      initial={{ opacity: 0, y: 44 }}
+      initial={{ opacity: 0, y: 32 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.08 }}
-      transition={{ duration: 0.9, ease: MAKEREADY_EASE }}
+      viewport={{ once: true, amount: "some" }}
+      transition={{ duration: 0.75, ease: MAKEREADY_EASE }}
     >
       {children}
     </motion.div>

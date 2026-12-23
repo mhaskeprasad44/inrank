@@ -79,12 +79,12 @@ export default function BlogIndexGrid({
           </button>
         </div>
       ) : (
-        <div className="mr-blog-grid">
-          {filtered.map((item) => {
+        <div className="mr-blog-grid" data-swb-skip="true">
+          {filtered.map((item, idx) => {
             const cardInner = (
               <>
                 <div className="mr-blog-thumb">
-                  <img src={item.img} alt={item.title} loading="lazy" />
+                  <img src={item.img} alt={item.title} loading={idx < 6 ? "eager" : "lazy"} />
                 </div>
 
                 <div className="mr-blog-card-body">
@@ -111,7 +111,7 @@ export default function BlogIndexGrid({
             );
 
             return item.href.startsWith("/") ? (
-              <Link key={item.slug} href={item.href} className="mr-blog-card" data-swb-kind="box">
+              <Link key={item.slug} href={item.href} className="mr-blog-card">
                 {cardInner}
               </Link>
             ) : (
@@ -121,7 +121,6 @@ export default function BlogIndexGrid({
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mr-blog-card"
-                data-swb-kind="box"
               >
                 {cardInner}
               </a>
