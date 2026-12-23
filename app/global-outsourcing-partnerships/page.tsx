@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import React from "react";
-import Link from "next/link";
 import SwarmBuild from "@/components/SwarmBuild";
 import OverprintHeadline from "@/components/OverprintHeadline";
 import SiteFooter from "@/components/SiteFooter";
+import PartnerIntakeForm from "@/components/PartnerIntakeForm";
 import {
   CropMarks,
   MakereadyNav,
@@ -54,7 +54,7 @@ const GLOBAL_FAQS = [
   },
   {
     q: "What engagement models are available for outsourcing and business partnerships?",
-    a: "We offer three transparent models: Fixed-Scope Sprints (from $499 / ₹11,999+), White-Label Agency Retainers for recurring web/SEO/GEO delivery and Dedicated Senior Pods for ongoing product and growth engineering."
+    a: "We offer three transparent models: Fixed-Scope Sprints (from $499 USD), White-Label Agency Retainers for recurring web/SEO/GEO delivery and Dedicated Senior Pods for ongoing product and growth engineering."
   },
   {
     q: "Can Inrank help international businesses rank in ChatGPT, Perplexity and Google AI Overviews?",
@@ -167,6 +167,44 @@ function ColourBarLine({ label }: { label: string }) {
 }
 
 export default function GlobalOutsourcingPage() {
+  const proofStrip = [
+    { value: "40–60%", label: "Agency Margin Lift vs. Onshore" },
+    { value: "5–14 Days", label: "Fixed-Scope Build Sprints" },
+    { value: "100% NDA", label: "White-Label & Zero Poaching" },
+    { value: "200+ Builds", label: "4.9★ Verified Delivery Record" }
+  ];
+
+  const capabilities = [
+    {
+      code: "01",
+      accent: "var(--mr-cyan)",
+      title: "Next.js & React Engineering",
+      desc: "High-velocity marketing sites, SaaS frontends and custom API portals engineered for 90+ mobile Lighthouse scores and sub-1.2s LCP.",
+      tags: "Next.js · TypeScript · Tailwind · Edge Deploy"
+    },
+    {
+      code: "02",
+      accent: "var(--mr-magenta)",
+      title: "WordPress & Shopify Sprints",
+      desc: "Clean custom themes without bloated page builders, speed rescues, plugin pruning and conversion-focused e-commerce checkouts.",
+      tags: "Custom Themes · WooCommerce · Shopify Liquid"
+    },
+    {
+      code: "03",
+      accent: "var(--mr-yellow)",
+      title: "Technical SEO & Local 3-Pack",
+      desc: "Core Web Vitals fixes, programmatic local service-area pages, Google Business Profile dominance and schema architecture for US/AUS/UK niches.",
+      tags: "Technical Audits · Local SEO · Schema.org"
+    },
+    {
+      code: "04",
+      accent: "var(--mr-green)",
+      title: "AI Search & GEO Citations",
+      desc: "Entity knowledge graphs, /llms.txt manifests and structured answer blocks so ChatGPT, Perplexity and Google AI Overviews cite your clients.",
+      tags: "GEO · AEO · JSON-LD · Citation Engineering"
+    }
+  ];
+
   const models = [
     {
       kicker: "01 / FIXED-SCOPE SPRINT",
@@ -183,7 +221,7 @@ export default function GlobalOutsourcingPage() {
     {
       kicker: "02 / AGENCY WHITE-LABEL",
       title: "White-Label Partner Pod",
-      price: "Custom Partner Retainer",
+      price: "From $1,500 USD / Month",
       featured: true,
       desc: "Built for digital marketing, branding and PR agencies in USA, Australia & UK looking to scale fulfillment margins under strict NDA.",
       bullets: [
@@ -196,7 +234,7 @@ export default function GlobalOutsourcingPage() {
     {
       kicker: "03 / LONG-TERM POD",
       title: "Dedicated Growth & Tech Pod",
-      price: "Monthly Rolling Pod",
+      price: "Custom Monthly Retainer",
       desc: "Continuous engineering, CRO, AI Search (GEO) and paid acquisition management for high-growth SaaS, D2C and B2B brands.",
       bullets: [
         "Full-stack web + SEO + Google & Meta Ads pod",
@@ -265,6 +303,29 @@ export default function GlobalOutsourcingPage() {
     }
   ];
 
+  const onboardingSteps = [
+    {
+      num: "01",
+      title: "Mutual NDA & 20-Min Scoping",
+      desc: "We sign your NDA, align on your client stack and review target margins."
+    },
+    {
+      num: "02",
+      title: "Fixed USD Quote in 24 Hours",
+      desc: "Clear sprint breakdown, milestone schedule and wholesale partner pricing."
+    },
+    {
+      num: "03",
+      title: "Slack, GitHub & Figma Integration",
+      desc: "We plug into your existing workflow using your brand email or white-label handle."
+    },
+    {
+      num: "04",
+      title: "Weekly Staging & Loom Demos",
+      desc: "Clean PRs, Lighthouse 90+ QA checks and async Loom walkthroughs every sprint."
+    }
+  ];
+
   return (
     <>
       <script
@@ -291,12 +352,12 @@ export default function GlobalOutsourcingPage() {
 
       <main className="mr-board" id="top">
         {/* ============================================================
-            SECTION 01/04: GLOBAL OUTSOURCING & PARTNERSHIPS COVER
+            SECTION 01/05: GLOBAL OUTSOURCING & PARTNERSHIPS COVER
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Global Outsourcing and Partnerships">
           <SlugLine
             left="INRANK: GLOBAL OUTSOURCING & PARTNERSHIPS"
-            right="SECTION 01/04: USA · AUS · UK · INDIA"
+            right="SECTION 01/05: USA · AUS · UK · INDIA"
             showCenterTarget
           />
 
@@ -304,12 +365,12 @@ export default function GlobalOutsourcingPage() {
             <CropMarks />
             <div className="mr-sheet mr-sheet--cover">
               <div className="mr-cover-meta-row" data-swb-kind="text">
-                <span className="mr-mono-13">GLOBAL DELIVERY &amp; WHITE-LABEL PARTNER</span>
+                <span className="mr-mono-13">WHITE-LABEL WEB &amp; SEO PARTNER · PUNE, INDIA</span>
                 <span className="mr-mono-11">USA · AUSTRALIA · UK · UAE · PAN-INDIA</span>
               </div>
 
               <OverprintHeadline
-                text={"India Web & SEO Partner\nfor Global Teams."}
+                text={"India Web & SEO Partner\nfor Global Agencies."}
                 tag="h1"
                 autoFit={false}
                 fontSizeCss="clamp(34px, 5.1cqw, 72px)"
@@ -326,23 +387,23 @@ export default function GlobalOutsourcingPage() {
               <div className="mr-cover-bottom">
                 <div className="mr-cover-intro">
                   <p className="mr-lead" data-swb-kind="text">
-                    Senior Next.js, React, WordPress, Shopify, Technical SEO &amp; GEO engineering
-                    pod headquartered in Pune, India, helping businesses and partner agencies in
-                    the USA, Australia, UK, UAE and across India scale faster at 40–60% lower cost.
+                    Scale your agency’s delivery margins without hiring onshore overhead. Inrank
+                    provides senior Next.js, React, WordPress, Shopify, Technical SEO &amp; GEO
+                    pods under strict NDA—built for teams in the USA, Australia, UK and UAE.
                   </p>
 
                   <div className="mr-cover-actions">
-                    <Link href="/contact" className="mr-btn mr-btn--primary">
-                      <span>Discuss Outsourcing / Partnership</span>
-                      <span aria-hidden="true">↗</span>
-                    </Link>
+                    <a href="#partner-form" className="mr-btn mr-btn--primary">
+                      <span>Get White-Label Rates &amp; Deck</span>
+                      <span aria-hidden="true">↓</span>
+                    </a>
                     <a
                       href={WHATSAPP_URL}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="mr-btn mr-btn--secondary"
                     >
-                      <span>WhatsApp +91 87888 23182</span>
+                      <span>WhatsApp Founder (+91 87888 23182)</span>
                       <span aria-hidden="true">↗</span>
                     </a>
                   </div>
@@ -366,16 +427,52 @@ export default function GlobalOutsourcingPage() {
                     <span className="mr-mono-13">100% PARTNER-OWNED</span>
                   </div>
                   <div className="mr-ticket-row">
-                    <span className="mr-mono-11">AI MANIFEST</span>
-                    <a href="/llms.txt" className="mr-mono-13" style={{ textDecoration: "underline" }}>
-                      /LLMS.TXT VERIFIED
-                    </a>
+                    <span className="mr-mono-11">SPRINT RATE</span>
+                    <span className="mr-mono-13">FROM $499 USD</span>
                   </div>
                   <div className="mr-ticket-row mr-ticket-row--status">
                     <span className="mr-mono-11">PARTNERSHIPS</span>
-                    <span className="mr-mono-13">WHITE-LABEL &amp; PODS</span>
+                    <span className="mr-mono-13">ACCEPTING Q1 PODS</span>
                   </div>
                 </aside>
+              </div>
+
+              {/* 4-Column Proof Strip */}
+              <div
+                style={{
+                  display: "grid",
+                  gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))",
+                  gap: 14,
+                  marginTop: 28,
+                  paddingTop: 22,
+                  borderTop: "1px solid var(--mr-rule)"
+                }}
+              >
+                {proofStrip.map((item) => (
+                  <div
+                    key={item.value}
+                    style={{
+                      padding: "14px 16px",
+                      border: "1px solid var(--mr-rule)",
+                      backgroundColor: "rgba(255,255,255,0.55)"
+                    }}
+                  >
+                    <div
+                      style={{
+                        fontFamily: "var(--font-archivo), sans-serif",
+                        fontSize: 26,
+                        fontWeight: 700,
+                        color: "var(--mr-ink)",
+                        lineHeight: 1.1
+                      }}
+                    >
+                      {item.value}
+                    </div>
+                    <div className="mr-mono-11" style={{ marginTop: 6, color: "var(--mr-ink-muted)" }}>
+                      {item.label}
+                    </div>
+                  </div>
+                ))}
               </div>
             </div>
           </div>
@@ -384,11 +481,107 @@ export default function GlobalOutsourcingPage() {
         </section>
 
         {/* ============================================================
-            SECTION 02/04: ENGAGEMENT MODELS & COMPARISON
+            SECTION 02/05: WHITE-LABEL CAPABILITIES MATRIX
+            ============================================================ */}
+        <section className="mr-sheet-block" aria-label="White-Label Capabilities">
+          <SheetMotion className="mr-sheet-block">
+            <SlugLine left="Section 02/05: Core Capabilities" right="Full-Stack Fulfillment" />
+
+            <div className="mr-paper-wrap">
+              <CropMarks />
+              <div className="mr-sheet">
+                <div className="mr-sheet-header">
+                  <div>
+                    <span className="mr-mono-11" style={{ display: "block", marginBottom: 14 }}>
+                      WHAT WE DELIVER UNDER YOUR BRAND
+                    </span>
+                    <h2 className="mr-h2" data-swb-kind="text">
+                      Four Senior Capabilities Built for Agency Margins.
+                    </h2>
+                  </div>
+                  <div className="mr-sheet-aside">
+                    <p className="mr-body" data-swb-kind="text">
+                      Stop turning away technical builds or losing retainers to slow contractors.
+                      Plug our Pune engineering &amp; SEO pod straight into your agency pipeline.
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  style={{
+                    display: "grid",
+                    gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
+                    gap: 18
+                  }}
+                >
+                  {capabilities.map((cap) => (
+                    <div
+                      key={cap.code}
+                      style={{
+                        border: "1px solid var(--mr-ink)",
+                        padding: 24,
+                        backgroundColor: "var(--mr-paper)",
+                        display: "flex",
+                        flexDirection: "column",
+                        justifyContent: "space-between",
+                        gap: 14
+                      }}
+                      data-swb-kind="box"
+                    >
+                      <div>
+                        <div
+                          style={{
+                            display: "flex",
+                            alignItems: "center",
+                            justifyContent: "space-between",
+                            marginBottom: 14
+                          }}
+                        >
+                          <span
+                            className="mr-mono-11"
+                            style={{
+                              padding: "4px 8px",
+                              backgroundColor: cap.accent,
+                              color:
+                                cap.code === "02" || cap.code === "04"
+                                  ? "var(--mr-paper)"
+                                  : "var(--mr-ink)"
+                            }}
+                          >
+                            CAPABILITY {cap.code}
+                          </span>
+                        </div>
+                        <h3 className="mr-h3" style={{ fontSize: 22, marginBottom: 10 }}>
+                          {cap.title}
+                        </h3>
+                        <p className="mr-body">{cap.desc}</p>
+                      </div>
+                      <div
+                        className="mr-mono-11"
+                        style={{
+                          paddingTop: 12,
+                          borderTop: "1px solid var(--mr-rule)",
+                          color: "var(--mr-ink-muted)"
+                        }}
+                      >
+                        {cap.tags}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            <ColourBarLine label="Inrank: Next.js · WordPress · Shopify · SEO" />
+          </SheetMotion>
+        </section>
+
+        {/* ============================================================
+            SECTION 03/05: ENGAGEMENT MODELS & COMPARISON
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Global Engagement Models">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Section 02/04: Engagement Models" right="Fixed Sprints & Retainers" />
+            <SlugLine left="Section 03/05: Engagement Models" right="Fixed Sprints & Retainers" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -404,8 +597,8 @@ export default function GlobalOutsourcingPage() {
                   </div>
                   <div className="mr-sheet-aside">
                     <p className="mr-body" data-swb-kind="text">
-                      Whether you need a high-speed Next.js build, ongoing white-label fulfillment,
-                      or AI Search (GEO) visibility across US and Australian markets.
+                      Transparent USD pricing designed so your agency keeps healthy 40–60% gross
+                      margins while shipping world-class work.
                     </p>
                   </div>
                 </div>
@@ -463,13 +656,13 @@ export default function GlobalOutsourcingPage() {
                         ))}
                       </ul>
 
-                      <Link
-                        href="/contact"
+                      <a
+                        href="#partner-form"
                         className={`mr-btn ${m.featured ? "mr-btn--light" : "mr-btn--primary"}`}
                       >
-                        <span>Request Partnership Deck</span>
-                        <span aria-hidden="true">↗</span>
-                      </Link>
+                        <span>Request Wholesale Rates</span>
+                        <span aria-hidden="true">↓</span>
+                      </a>
                     </div>
                   ))}
                 </div>
@@ -511,11 +704,11 @@ export default function GlobalOutsourcingPage() {
         </section>
 
         {/* ============================================================
-            SECTION 03/04: DARK SHEET GUARANTEES
+            SECTION 04/05: DARK SHEET GUARANTEES & 48H ONBOARDING
             ============================================================ */}
         <section className="mr-sheet-block" aria-label="Global Delivery Standards">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Section 03/04: Delivery Standards" right="Zero Friction Collaboration" />
+            <SlugLine left="Section 04/05: Delivery & Onboarding" right="Zero Friction Collaboration" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
@@ -560,6 +753,88 @@ export default function GlobalOutsourcingPage() {
                     </div>
                   ))}
                 </div>
+
+                {/* 48-Hour Onboarding Strip + High-Contrast CTA Banner */}
+                <div
+                  style={{
+                    marginTop: 28,
+                    paddingTop: 26,
+                    borderTop: "1px solid rgba(255,255,255,0.16)"
+                  }}
+                >
+                  <span
+                    className="mr-mono-11"
+                    style={{ color: "var(--mr-cyan)", display: "block", marginBottom: 14 }}
+                  >
+                    HOW PARTNER ONBOARDING WORKS · LAUNCH IN 48 HOURS
+                  </span>
+                  <div
+                    style={{
+                      display: "grid",
+                      gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))",
+                      gap: 14
+                    }}
+                  >
+                    {onboardingSteps.map((step) => (
+                      <div
+                        key={step.num}
+                        style={{
+                          padding: 18,
+                          border: "1px solid rgba(255,255,255,0.18)",
+                          backgroundColor: "rgba(255,255,255,0.03)"
+                        }}
+                      >
+                        <span className="mr-mono-13" style={{ color: "var(--mr-yellow)" }}>
+                          STEP {step.num}
+                        </span>
+                        <h4
+                          className="mr-h3"
+                          style={{ color: "var(--mr-paper)", fontSize: 18, marginTop: 8 }}
+                        >
+                          {step.title}
+                        </h4>
+                        <p className="mr-body" style={{ color: "var(--mr-dark-muted)", marginTop: 6 }}>
+                          {step.desc}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+
+                  {/* Eye-Catching CTA Strip */}
+                  <div
+                    style={{
+                      marginTop: 22,
+                      padding: "22px 24px",
+                      backgroundColor: "var(--mr-yellow)",
+                      color: "var(--mr-ink)",
+                      display: "flex",
+                      flexWrap: "wrap",
+                      alignItems: "center",
+                      justifyContent: "space-between",
+                      gap: 16
+                    }}
+                  >
+                    <div>
+                      <span className="mr-mono-11" style={{ color: "var(--mr-ink)", display: "block" }}>
+                        HAVE AN ACTIVE CLIENT PROJECT THIS WEEK?
+                      </span>
+                      <div
+                        style={{
+                          fontFamily: "var(--font-archivo), sans-serif",
+                          fontSize: 22,
+                          fontWeight: 700,
+                          marginTop: 4
+                        }}
+                      >
+                        Send your brief &amp; get a fixed USD estimate within 4 hours.
+                      </div>
+                    </div>
+                    <a href="#partner-form" className="mr-btn mr-btn--primary">
+                      <span>Submit Partner Brief Now</span>
+                      <span aria-hidden="true">↓</span>
+                    </a>
+                  </div>
+                </div>
               </div>
             </div>
 
@@ -568,16 +843,91 @@ export default function GlobalOutsourcingPage() {
         </section>
 
         {/* ============================================================
-            SECTION 04/04: AEO FAQ & CLOSING CTA
+            SECTION 05/05: DEDICATED PARTNER FORM + FAQ
             ============================================================ */}
-        <section className="mr-sheet-block" aria-label="Global Outsourcing FAQ">
+        <section className="mr-sheet-block" aria-label="Partner Intake Form and FAQ">
           <SheetMotion className="mr-sheet-block">
-            <SlugLine left="Section 04/04: FAQ & Next Step" right="Partner With Inrank" />
+            <SlugLine left="Section 05/05: Partner Intake & FAQ" right="Direct Founder Access" />
 
             <div className="mr-paper-wrap">
               <CropMarks />
               <div className="mr-sheet">
-                <div>
+                <div className="mr-sheet-header">
+                  <div>
+                    <span className="mr-mono-11" style={{ display: "block", marginBottom: 14 }}>
+                      START A WHITE-LABEL OR OUTSOURCING CONVERSATION
+                    </span>
+                    <h2 className="mr-h2" data-swb-kind="text">
+                      Lock In Your Senior India Delivery Pod.
+                    </h2>
+                  </div>
+                  <div className="mr-sheet-aside">
+                    <p className="mr-body" data-swb-kind="text">
+                      Use the dedicated partner form below for USD sprint estimates, white-label
+                      rate cards, or to schedule a 15-minute discovery call in your timezone.
+                    </p>
+                  </div>
+                </div>
+
+                {/* Left: Partner Channels & Timezones | Right: Dedicated Partner Intake Form */}
+                <div className="mr-contact-grid">
+                  <div className="mr-contact-left">
+                    <div className="mr-contact-channels">
+                      <div className="mr-channel-card" data-swb-kind="box">
+                        <span className="mr-mono-11" style={{ color: "var(--mr-magenta)" }}>
+                          FOUNDER WHATSAPP &amp; DIRECT LINE
+                        </span>
+                        <a href="tel:+918788823182" className="mr-channel-val">
+                          +91 87888 23182
+                        </a>
+                        <p className="mr-body">
+                          Direct access to Prasad Mhaske for urgent client RFPs, white-label rate
+                          cards and sprint scoping.
+                        </p>
+                      </div>
+
+                      <div className="mr-channel-card" data-swb-kind="box">
+                        <span className="mr-mono-11" style={{ color: "var(--mr-cyan)" }}>
+                          PARTNERSHIPS EMAIL
+                        </span>
+                        <a href="mailto:contact@inranktech.com" className="mr-channel-val">
+                          contact@inranktech.com
+                        </a>
+                        <p className="mr-body">
+                          Send NDAs, Figma links, technical specs or client audit requests directly.
+                        </p>
+                      </div>
+
+                      <div className="mr-channel-card" data-swb-kind="box">
+                        <span className="mr-mono-11">LIVE TIMEZONE OVERLAP WINDOWS</span>
+                        <p className="mr-body" style={{ color: "var(--mr-ink)", fontWeight: 600 }}>
+                          USA East (EST): 8:30 AM – 1:30 PM EST
+                        </p>
+                        <p className="mr-body" style={{ color: "var(--mr-ink)", fontWeight: 600 }}>
+                          Australia (AEST): 1:00 PM – 6:00 PM AEST
+                        </p>
+                        <p className="mr-body" style={{ color: "var(--mr-ink)", fontWeight: 600 }}>
+                          UK / Europe (GMT): 9:00 AM – 3:00 PM GMT
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="mr-coverage-box" data-swb-kind="box">
+                      <span className="mr-mono-11" style={{ display: "block", marginBottom: 8 }}>
+                        STRICT AGENCY PROTECTION GUARANTEE
+                      </span>
+                      <p className="mr-body">
+                        We never contact your end clients directly, never add Inrank branding to
+                        white-label repositories, and transfer 100% IP &amp; source code on launch.
+                      </p>
+                    </div>
+                  </div>
+
+                  <PartnerIntakeForm />
+                </div>
+
+                {/* FAQ Accordion */}
+                <div style={{ marginTop: 42, paddingTop: 32, borderTop: "1px solid var(--mr-rule)" }}>
                   <span
                     className="mr-mono-11"
                     style={{ color: "var(--mr-magenta)", display: "block", marginBottom: 8 }}
@@ -588,75 +938,6 @@ export default function GlobalOutsourcingPage() {
                     Questions from International Founders &amp; Partner Agencies
                   </h2>
                   <PreflightAccordion items={GLOBAL_FAQS} />
-                </div>
-
-                <div className="mr-closing-grid">
-                  <div className="mr-close-card mr-close-card--dark" data-swb-kind="box">
-                    <div>
-                      <span
-                        className="mr-mono-11"
-                        style={{ color: "var(--mr-yellow)", display: "block", marginBottom: 14 }}
-                      >
-                        EXPLORE A PARTNERSHIP
-                      </span>
-                      <h3
-                        className="mr-h3"
-                        style={{ color: "var(--mr-paper)", fontSize: 34 }}
-                        data-swb-kind="text"
-                      >
-                        Looking for a reliable technical &amp; SEO partner in India?
-                      </h3>
-                      <p
-                        className="mr-body"
-                        style={{ color: "var(--mr-dark-muted)", marginTop: 14 }}
-                        data-swb-kind="text"
-                      >
-                        Book a 20-minute discovery call with Prasad Mhaske to review sample builds,
-                        white-label rates and sprint capacity.
-                      </p>
-                    </div>
-                    <Link
-                      href="/contact"
-                      className="mr-btn mr-btn--light"
-                      style={{ width: "fit-content" }}
-                    >
-                      <span>Schedule Partner Discovery Call</span>
-                      <span aria-hidden="true">↗</span>
-                    </Link>
-                  </div>
-
-                  <div className="mr-close-card mr-close-card--light" data-swb-kind="box">
-                    <div>
-                      <span
-                        className="mr-mono-11"
-                        style={{ color: "var(--mr-magenta)", display: "block", marginBottom: 14 }}
-                      >
-                        DIRECT FOUNDER LINE
-                      </span>
-                      <h3 className="mr-h3" style={{ fontSize: 34 }} data-swb-kind="text">
-                        Fast response across EST, PST, AEST &amp; IST.
-                      </h3>
-                      <p className="mr-body" style={{ marginTop: 14 }} data-swb-kind="text">
-                        Send your project brief or agency partnership inquiry directly on WhatsApp
-                        or email contact@inranktech.com.
-                      </p>
-                    </div>
-                    <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
-                      <a
-                        href={WHATSAPP_URL}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="mr-btn mr-btn--primary"
-                        style={{ width: "fit-content" }}
-                      >
-                        <span>Message on WhatsApp (+91 87888 23182)</span>
-                        <span aria-hidden="true">↗</span>
-                      </a>
-                      <a href="mailto:contact@inranktech.com" className="mr-mono-13">
-                        Email: contact@inranktech.com
-                      </a>
-                    </div>
-                  </div>
                 </div>
               </div>
             </div>
