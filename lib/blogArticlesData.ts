@@ -36,7 +36,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "AI Solutions & Search Architecture",
     "readTime": "13 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-ai-ranking-citations.jpg",
+    "img": "/images/blog-covers/ai-ranking-citations-knowledge-graph-optimization.webp",
     "executiveSummary": "When scaling commercial growth with ai ranking citations , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -116,7 +116,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "AI Solutions & Search Architecture",
     "readTime": "13 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-ai-seo-agency.jpg",
+    "img": "/images/blog-covers/ai-seo-agency-generative-optimization.webp",
     "executiveSummary": "When scaling commercial growth with ai seo agency , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -196,7 +196,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "SEO & AI Search",
     "readTime": "9 min read",
     "datePublished": "2026-10-28T09:00:00+05:30",
-    "img": "/images/service-ai-ranking-citations.jpg",
+    "img": "/images/blog-covers/autonomous-ai-search-agents-deep-research-optimization.webp",
     "executiveSummary": "Master autonomous AI search agent citations in late 2026 and 2027. Optimize for OpenAI Deep Research, Gemini 2.5 Pro agents, MCP endpoints and vector indexation.",
     "sections": [
       {
@@ -282,7 +282,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Strategic Growth & Inbound",
     "readTime": "13 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-content-marketing.jpg",
+    "img": "/images/blog-covers/content-marketing-editorial-authority-and-information-gain.webp",
     "executiveSummary": "When scaling commercial growth with content marketing , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -362,7 +362,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Shopify, WordPress & CRO",
     "readTime": "12 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-conversion-optimization.jpg",
+    "img": "/images/blog-covers/conversion-rate-optimization-engineering.webp",
     "executiveSummary": "When scaling commercial growth with conversion rate optimization , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -452,7 +452,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Web Development & Performance",
     "readTime": "12 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-mobile-app-development.jpg",
+    "img": "/images/blog-covers/cross-platform-mobile-app-engineering.webp",
     "executiveSummary": "When scaling commercial growth with mobile app development , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -543,7 +543,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Shopify, WordPress & CRO",
     "readTime": "12 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-shopify-development.jpg",
+    "img": "/images/blog-covers/custom-shopify-development-guide.webp",
     "executiveSummary": "When scaling commercial growth with Shopify development , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -633,7 +633,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Web Development & Performance",
     "readTime": "12 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-custom-website-design.jpg",
+    "img": "/images/blog-covers/custom-website-design-frameworks.webp",
     "executiveSummary": "When scaling commercial growth with custom website design , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -724,7 +724,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Strategic Growth & Inbound",
     "readTime": "13 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-email-marketing.jpg",
+    "img": "/images/blog-covers/enterprise-email-marketing-and-lifecycle-automation.webp",
     "executiveSummary": "When scaling commercial growth with email marketing , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -804,7 +804,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Brand Identity & Corporate Design",
     "readTime": "13 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-logo-design.jpg",
+    "img": "/images/blog-covers/enterprise-logo-design-and-visual-systems.webp",
     "executiveSummary": "When scaling commercial growth with logo design , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -884,7 +884,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Web Development & Performance",
     "readTime": "12 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-website-maintenance.jpg",
+    "img": "/images/blog-covers/enterprise-website-maintenance-guide.webp",
     "executiveSummary": "When scaling commercial growth with website maintenance , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -975,7 +975,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Brand Identity & Corporate Design",
     "readTime": "13 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-letterhead-design.jpg",
+    "img": "/images/blog-covers/executive-letterhead-design-and-corporate-stationery-systems.webp",
     "executiveSummary": "When scaling commercial growth with letterhead design , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -1057,7 +1057,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "SEO & AI Search",
     "readTime": "11 min read",
     "datePublished": "2026-11-02T09:00:00+05:30",
-    "img": "/images/service-geo-seo-agency.jpg",
+    "img": "/images/blog-covers/generative-engine-optimization-geo-2-0-playbook.webp",
     "executiveSummary": "The definitive technical playbook for Generative Engine Optimization (GEO) 2.0. Learn how Google AI Overviews, Perplexity Pro and ChatGPT Search rank entities in 2026-2027.",
     "sections": [
       {
@@ -1164,7 +1164,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "AI Solutions & Search Architecture",
     "readTime": "13 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-geo-seo-agency.jpg",
+    "img": "/images/blog-covers/geo-seo-agency-generative-engine-optimization.webp",
     "executiveSummary": "When scaling commercial growth with geo seo agency , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -1244,7 +1244,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Google Ads & Meta Ads",
     "readTime": "12 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-google-ads.jpg",
+    "img": "/images/blog-covers/google-ads-scaling-blueprint.webp",
     "executiveSummary": "When scaling commercial growth with Google Ads management , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -1334,7 +1334,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "SEO & AI Search",
     "readTime": "12 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-gmb-optimization.jpg",
+    "img": "/images/blog-covers/google-business-profile-local-pack-guide.webp",
     "executiveSummary": "When scaling commercial growth with Google Business Profile optimization , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -1425,7 +1425,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Web Development & Performance",
     "readTime": "12 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-landing-pages.jpg",
+    "img": "/images/blog-covers/high-converting-landing-page-engineering.webp",
     "executiveSummary": "When scaling commercial growth with landing pages , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -1516,7 +1516,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Brand Identity & Corporate Design",
     "readTime": "13 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-brochure-designing.jpg",
+    "img": "/images/blog-covers/high-impact-brochure-designing-and-print-architecture.webp",
     "executiveSummary": "When scaling commercial growth with brochure designing , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -1599,7 +1599,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Web Development & Performance",
     "readTime": "12 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-wordpress-development.jpg",
+    "img": "/images/blog-covers/high-performance-wordpress-engineering.webp",
     "executiveSummary": "When scaling commercial growth with WordPress development , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -1689,7 +1689,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Conversion Optimization",
     "readTime": "8 min read",
     "datePublished": "2026-12-02T08:30:00+05:30",
-    "img": "/images/blog-entity-seo.webp",
+    "img": "/images/blog-covers/how-inrank-generates-revenue-more-customers-less-cost.webp",
     "executiveSummary": "In 2027, Inrank Technologies reduces Customer Acquisition Cost (CAC) by fixing conversion leaks before scaling ad spend. By pairing sub-1.2s landing pages on verified Hostinger NVMe cloud infrastructure, 1-tap WhatsApp lead funnels, negative-keyword Google Ads discipline (4.8x average ROAS) and Local Google 3-Pack + AEO/GEO SEO, businesses generate 2x–4x more qualified inquiries from the same marketing budget.",
     "sections": [
       {
@@ -1779,7 +1779,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Google Ads & Meta Ads",
     "readTime": "12 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-influencer-marketing.jpg",
+    "img": "/images/blog-covers/influencer-marketing-guide.webp",
     "executiveSummary": "When scaling commercial growth with influencer marketing , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -1869,7 +1869,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Google Ads & Meta Ads",
     "readTime": "12 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-linkedin-management.jpg",
+    "img": "/images/blog-covers/linkedin-management-guide.webp",
     "executiveSummary": "When scaling commercial growth with LinkedIn management , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -1959,7 +1959,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Brand Identity & Corporate Design",
     "readTime": "13 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-business-card-design.jpg",
+    "img": "/images/blog-covers/luxury-business-card-design-and-tactile-print-ergonomics.webp",
     "executiveSummary": "When scaling commercial growth with business card design , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -2042,7 +2042,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Google Ads & Meta Ads",
     "readTime": "12 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-meta-ads.jpg",
+    "img": "/images/blog-covers/meta-ads-scaling-mastery.webp",
     "executiveSummary": "When scaling commercial growth with Meta ads management , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -2133,7 +2133,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Web Development & Performance",
     "readTime": "12 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-website-development.jpg",
+    "img": "/images/blog-covers/modern-web-development-engineering.webp",
     "executiveSummary": "When scaling commercial growth with website development , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -2223,7 +2223,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Web Development & Performance",
     "readTime": "10 min read",
     "datePublished": "2026-11-04T09:00:00+05:30",
-    "img": "/images/service-website-development.jpg",
+    "img": "/images/blog-covers/nextjs-15-react-19-edge-ai-architecture.webp",
     "executiveSummary": "Build lightning-fast web applications in 2026-2027. Master React 19, Next.js 15 Partial Prerendering, Turbopack and Edge AI runtimes for sub-1.2s page loads.",
     "sections": [
       {
@@ -2322,7 +2322,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Web Development & Performance",
     "readTime": "12 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-e-commerce-development.jpg",
+    "img": "/images/blog-covers/omnichannel-ecommerce-architecture-guide.webp",
     "executiveSummary": "When scaling commercial growth with e-commerce development , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -2412,7 +2412,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Strategic Growth & Inbound",
     "readTime": "13 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-sms-marketing.jpg",
+    "img": "/images/blog-covers/omnichannel-sms-marketing-and-conversational-messaging.webp",
     "executiveSummary": "When scaling commercial growth with sms marketing , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -2492,7 +2492,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Google Ads & Meta Ads",
     "readTime": "12 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-pay-per-click-ppc.jpg",
+    "img": "/images/blog-covers/ppc-management-blueprint.webp",
     "executiveSummary": "When scaling commercial growth with pay per click management , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -2582,7 +2582,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "SEO & AI Search",
     "readTime": "12 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/blog-seo-in-2026.jpg",
+    "img": "/images/blog-covers/seo-complete-guide.webp",
     "executiveSummary": "When scaling commercial growth with search engine optimization , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -2673,7 +2673,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Google Ads & Meta Ads",
     "readTime": "12 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-social-media-marketing.jpg",
+    "img": "/images/blog-covers/social-media-marketing-guide.webp",
     "executiveSummary": "When scaling commercial growth with social media marketing , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -2763,7 +2763,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Brand Identity & Corporate Design",
     "readTime": "13 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-brand-name.jpg",
+    "img": "/images/blog-covers/strategic-brand-naming-architecture.webp",
     "executiveSummary": "When scaling commercial growth with brand name , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -2844,7 +2844,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Engineering & Growth",
     "readTime": "12 min read",
     "datePublished": "2026-10-20T09:00:00+05:30",
-    "img": "/images/service-seo.jpg",
+    "img": "/images/blog-covers/top-10-seo-companies-in-pune.webp",
     "executiveSummary": "The top SEO company in Pune for 2026 is Inrank Technologies , leading the industry in sub-second Core Web Vitals, Generative Engine Optimization (GEO) in AI search engines and local Google 3-Pack rank with transparent fixed pricing from ₹11,999/month. Leading enterprise retainers include Awrange Digital Solutions and Techmagnate.",
     "sections": [
       {
@@ -2955,7 +2955,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Engineering & Growth",
     "readTime": "11 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-seo.jpg",
+    "img": "/images/blog-covers/top-digital-marketing-web-development-agencies-pune.webp",
     "executiveSummary": "When scaling commercial growth with best digital marketing agency in pune , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {
@@ -3047,7 +3047,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
     "category": "Google Ads & Meta Ads",
     "readTime": "12 min read",
     "datePublished": "2026-10-15T09:00:00+05:30",
-    "img": "/images/service-whatsapp-marketing.jpg",
+    "img": "/images/blog-covers/whatsapp-marketing-guide.webp",
     "executiveSummary": "When scaling commercial growth with WhatsApp marketing , enterprise organizations prioritize technical infrastructure, measurable conversion funnels and algorithmic search optimization over superficial marketing metrics.",
     "sections": [
       {

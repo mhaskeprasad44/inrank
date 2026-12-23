@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     authors: ["Prasad Mhaske"],
     images: [
       {
-        url: "/images/service-website-development.jpg",
+        url: "/images/blog-covers/hostinger-inrank-agency-partnership-pune-cloud-hosting.webp",
         alt: "Hostinger & Inrank Sub-1.2s Cloud Infrastructure"
       }
     ]
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
       "Hostinger & Inrank Agency Partnership: Sub-1.2s Cloud & WordPress Infrastructure",
     description:
       "Verified Hostinger NVMe LiteSpeed cloud hosting + bloat-free Next.js & WordPress engineering in Pune.",
-    images: ["/images/service-website-development.jpg"]
+    images: ["/images/blog-covers/hostinger-inrank-agency-partnership-pune-cloud-hosting.webp"]
   }
 };
 
@@ -85,7 +85,7 @@ const articleJsonLd = {
         "Hostinger & Inrank Agency Partnership: Sub-1.2s Cloud & WordPress Infrastructure for Pune Businesses",
       description:
         "Inrank Technologies is an official verified Hostinger Agency Partner delivering sub-1.2s Core Web Vitals, automated daily backups and 100% client ownership.",
-      image: ["https://inranktech.com/images/service-website-development.jpg"],
+      image: ["https://inranktech.com/images/blog-covers/hostinger-inrank-agency-partnership-pune-cloud-hosting.webp"],
       datePublished: "2026-12-02T09:00:00+05:30",
       dateModified: "2026-12-05T12:00:00+05:30",
       keywords: [
@@ -340,7 +340,7 @@ export default function HostingerPartnershipBlogPage() {
 
               <div className="mr-work-plate-hero" data-swb-kind="box">
                 <img
-                  src="/images/service-website-development.jpg"
+                  src="/images/blog-covers/hostinger-inrank-agency-partnership-pune-cloud-hosting.webp"
                   alt="Hostinger & Inrank Sub-1.2s Cloud and WordPress Infrastructure"
                 />
               </div>

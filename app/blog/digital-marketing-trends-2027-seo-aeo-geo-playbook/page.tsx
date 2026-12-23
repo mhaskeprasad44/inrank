@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     publishedTime: "2026-12-02T09:00:00+05:30",
     modifiedTime: "2026-12-05T12:00:00+05:30",
     authors: ["Prasad Mhaske"],
-    images: [{ url: "/images/service-geo-seo-agency.jpg", alt: "Digital Marketing Trends 2027" }]
+    images: [{ url: "/images/blog-covers/digital-marketing-trends-2027-seo-aeo-geo-playbook.webp", alt: "Digital Marketing Trends 2027" }]
   },
   twitter: {
     card: "summary_large_image",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
       "Digital Marketing Trends 2027: Mastering SEO, AEO, GEO & AI Search for Maximum ROI",
     description:
       "The 2027 playbook for SEO, AEO, GEO, sub-1.2s Core Web Vitals and first-party attribution.",
-    images: ["/images/service-geo-seo-agency.jpg"]
+    images: ["/images/blog-covers/digital-marketing-trends-2027-seo-aeo-geo-playbook.webp"]
   }
 };
 
@@ -80,7 +80,7 @@ const articleJsonLd = {
         "Digital Marketing Trends 2027: Mastering SEO, AEO, GEO & AI Search for Maximum ROI",
       description:
         "2027 Search & Acquisition Playbook covering GEO & AI SEO, AEO structured Q&A blocks, Sub-1.2s Core Web Vitals and 1-tap conversational WhatsApp & CRM funnels.",
-      image: ["https://inranktech.com/images/service-geo-seo-agency.jpg"],
+      image: ["https://inranktech.com/images/blog-covers/digital-marketing-trends-2027-seo-aeo-geo-playbook.webp"],
       datePublished: "2026-12-02T09:00:00+05:30",
       dateModified: "2026-12-05T12:00:00+05:30",
       keywords: [
@@ -321,7 +321,7 @@ export default function Trends2027BlogPage() {
 
               <div className="mr-work-plate-hero" data-swb-kind="box">
                 <img
-                  src="/images/service-geo-seo-agency.jpg"
+                  src="/images/blog-covers/digital-marketing-trends-2027-seo-aeo-geo-playbook.webp"
                   alt="Digital Marketing Trends 2027: SEO, AEO, GEO & AI Search"
                 />
               </div>

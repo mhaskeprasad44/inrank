@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     authors: ["Prasad Mhaske"],
     images: [
       {
-        url: "/images/service-website-development.jpg",
+        url: "/images/blog-covers/hostinger-referral-code-20-percent-discount-guide.webp",
         alt: "Hostinger 20% Off Referral Guide"
       }
     ]
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     title: "Hostinger 20% Off Referral Guide (Code: WGPTHEILLXDZ)",
     description:
       "Claim 20% off eligible 12-month+ Hostinger Web, WordPress, Cloud & VPS plans.",
-    images: ["/images/service-website-development.jpg"]
+    images: ["/images/blog-covers/hostinger-referral-code-20-percent-discount-guide.webp"]
   }
 };
 
@@ -83,7 +83,7 @@ const jsonLd = {
         "Hostinger 20% Off Referral Guide (Code: WGPTHEILLXDZ): Eligible Plans, Rules & Setup",
       description:
         "Complete guide to claiming Hostinger's 20% first-time referral discount on 12+ month hosting plans, including eligible services, exclusions and sub-1.2s setup.",
-      image: ["https://inranktech.com/images/service-website-development.jpg"],
+      image: ["https://inranktech.com/images/blog-covers/hostinger-referral-code-20-percent-discount-guide.webp"],
       datePublished: "2026-12-05T12:00:00+05:30",
       dateModified: "2026-12-05T18:00:00+05:30",
       keywords: [
