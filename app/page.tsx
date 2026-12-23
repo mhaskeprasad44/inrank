@@ -653,7 +653,7 @@ export default function HomePage() {
                       At Inrank, you collaborate directly with senior growth architects and
                       full-stack software engineers based at our Baner office. We measure success by
                       bottom-line commercial impact: qualified sales leads, inbound phone inquiries,
-                      Google 3-pack prominence and verified revenue growth.
+                      Google Business Profile (GMB) prominence and verified revenue growth.
                     </p>
                   </div>
 

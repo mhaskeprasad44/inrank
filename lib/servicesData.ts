@@ -979,10 +979,10 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "google-my-business-services",
-    "h1": "Google My Business Services in Pune Dominate the Local 3-Pack & Turn Nearby Searches Into Calls",
-    "description": "Dominate Google Maps and local 3-Pack rankings in Baner, Hinjewadi and Pune. Inrank optimizes Google Business Profiles for high phone call velocity and.",
+    "h1": "Google Business Profile & Google My Business (GMB) Optimization in Pune",
+    "description": "Google Business Profile (GMB) optimization in Baner, Hinjewadi and Pune. Rank top-3 on Google Maps to turn nearby searches into direct phone calls and visits.",
     "heroImg": "/images/service-website-development.jpg",
-    "executiveSummary": "Inrank provides Google My Business services in Pune designed to rank your location in Google's local 3-Pack, driving phone calls, foot traffic and high-intent inbound inquiries across Pune corridors.",
+    "executiveSummary": "Inrank provides Google Business Profile (formerly Google My Business / GMB) optimization in Pune designed to rank your business in Google's top-3 Map results, driving phone calls, directions and high-intent local inquiries across Baner, Hinjewadi, Wakad and PCMC.",
     "sections": [
       {
         "heading": "Every local call starts with prominence.",

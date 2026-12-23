@@ -79,12 +79,12 @@ export const CORE_SERVICES_8 = [
     href: "/services/ecommerce-website-development-company"
   },
   {
-    idx: "08 / LOCAL 3-PACK",
+    idx: "08 / GOOGLE BUSINESS PROFILE",
     badgeBg: "var(--mr-ink)",
     badgeColor: "var(--mr-paper)",
-    title: "Google 3-Pack & Local Pune Domination",
-    desc: "Hyperlocal Google Business Profile dominance across Baner, Hinjewadi, Shivaji Nagar and PCMC to capture 80% of local phone calls and direct visits.",
-    bullets: ["GMB Optimization", "Pune Citations", "Phone Call Velocity"],
+    title: "Google Business Profile & GMB Optimization",
+    desc: "Google My Business (GBP) optimization across Baner, Hinjewadi, Shivaji Nagar and PCMC to rank top-3 on Google Maps and capture 80% of local calls.",
+    bullets: ["Google Business Profile", "GMB Optimization", "Top-3 Map Ranking"],
     href: "/services/google-my-business-services"
   }
 ];
@@ -101,7 +101,7 @@ export const FOUR_PLATES = [
       { label: "SEO Services", href: "/services/seo-services" },
       { label: "AI SEO Services", href: "/services/ai-seo-services" },
       { label: "GEO Agency", href: "/services/geo-seo-agency" },
-      { label: "GMB 3-Pack", href: "/services/google-my-business-services" },
+      { label: "Google Business Profile (GMB)", href: "/services/google-my-business-services" },
       { label: "Link Building", href: "/services/link-building-services" },
       { label: "AI Citations", href: "/services/ai-ranking-citations" },
       { label: "Content Strategy", href: "/services/content-marketing-services" }
@@ -705,9 +705,9 @@ export const SERVICE_PILLARS_FULL: ServicePillarSection[] = [
       },
       {
         idx: "04 / 07",
-        title: "Google 3-Pack & Maps",
-        desc: "Dominate Google Maps and local 3-Pack rankings in Baner, Hinjewadi and Pune to drive direct phone calls, footfall and inquiries.",
-        tags: ["GMB Optimization", "Local 3-Pack", "Pune Citations"],
+        title: "Google Business Profile (GMB) Optimization",
+        desc: "Google Business Profile & Google My Business optimization in Baner, Hinjewadi and Pune to rank top-3 on Google Maps and drive phone calls and walk-ins.",
+        tags: ["Google Business Profile", "GMB Optimization", "Google Maps Ranking"],
         href: "/services/google-my-business-services"
       },
       {
