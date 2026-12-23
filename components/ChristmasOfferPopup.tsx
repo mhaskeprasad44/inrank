@@ -145,6 +145,7 @@ export default function ChristmasOfferPopup() {
         <div className="mr-xmas-body">
           <div className="mr-xmas-kicker-row">
             <span className="mr-xmas-badge">CHRISTMAS &amp; YEAR-END</span>
+            <span className="mr-xmas-offer-highlight">OFFER</span>
             <div className="mr-cmyk-bar" aria-hidden="true">
               <span className="mr-cmyk-sq" style={{ backgroundColor: "#c81e3a" }} />
               <span className="mr-cmyk-sq" style={{ backgroundColor: "#f5b700" }} />
@@ -161,18 +162,6 @@ export default function ChristmasOfferPopup() {
             Worth <strong>₹6,999</strong> — included FREE on all builds booked before{" "}
             <strong>31 Dec 2026</strong>.
           </p>
-
-          <ul className="mr-xmas-list">
-            <li>
-              <span aria-hidden="true">✓</span> Meta tags, H1/H2 hierarchy &amp; keyword mapping
-            </li>
-            <li>
-              <span aria-hidden="true">✓</span> Schema.org JSON-LD &amp; XML sitemap setup
-            </li>
-            <li>
-              <span aria-hidden="true">✓</span> Google Search Console &amp; Core Web Vitals tune-up
-            </li>
-          </ul>
 
           {timeLeft && (
             <div className="mr-xmas-countdown" aria-label="Offer countdown">

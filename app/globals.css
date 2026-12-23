@@ -3357,6 +3357,39 @@ a {
   padding: 4px 9px;
   text-transform: uppercase;
 }
+.mr-xmas-offer-highlight {
+  position: relative;
+  display: inline-block;
+  background: linear-gradient(110deg, #ffed00 0%, #ffed00 38%, #fffbe0 50%, #ffed00 62%, #00e676 100%);
+  background-size: 220% 100%;
+  color: #0c0c0c;
+  border: 1.5px solid #0c0c0c;
+  font-family: var(--font-plex-mono), monospace;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  padding: 3px 10px;
+  text-transform: uppercase;
+  box-shadow: 2px 2px 0 #0c0c0c;
+  animation: mrXmasOfferHighlight 2.2s ease-in-out infinite;
+}
+@keyframes mrXmasOfferHighlight {
+  0% {
+    background-position: 100% 0;
+    transform: scale(1);
+    box-shadow: 2px 2px 0 #0c0c0c;
+  }
+  50% {
+    background-position: 0% 0;
+    transform: scale(1.06);
+    box-shadow: 3px 3px 0 #00bf5d;
+  }
+  100% {
+    background-position: 100% 0;
+    transform: scale(1);
+    box-shadow: 2px 2px 0 #0c0c0c;
+  }
+}
 .mr-xmas-title {
   font-family: var(--font-anton), "Anton", sans-serif;
   font-size: clamp(28px, 3.6vw, 38px);
