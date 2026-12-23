@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     url: "https://inranktech.com/blog",
     title: "Engineering & Growth Playbooks | Inrank Technologies Blog",
     description:
-      "35 technical playbooks on Next.js, Core Web Vitals, Technical SEO, AEO, GEO and Performance Advertising.",
+      "44 technical playbooks on Next.js, Core Web Vitals, Technical SEO, AEO, GEO and Performance Advertising.",
     images: [{ url: "/images/blog-covers/digital-marketing-trends-2027-seo-aeo-geo-playbook.webp", alt: "Inrank Engineering Playbooks" }]
   }
 };
@@ -40,7 +40,7 @@ const blogJsonLd = {
       url: "https://inranktech.com/blog",
       name: "Engineering & Growth Intelligence | Inrank Technologies",
       description:
-        "35 technical playbooks on Next.js, Core Web Vitals, Technical SEO, AEO, GEO and Performance Advertising.",
+        "44 technical playbooks on Next.js, Core Web Vitals, Technical SEO, AEO, GEO and Performance Advertising.",
       publisher: {
         "@type": "Organization",
         name: "Inrank Technologies Pvt Ltd",

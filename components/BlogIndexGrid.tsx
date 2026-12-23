@@ -34,7 +34,7 @@ export default function BlogIndexGrid({
         <input
           type="search"
           className="mr-form-input mr-blog-search"
-          placeholder="Search 35 playbooks (e.g. SEO, GEO, Next.js, Google Ads, Shopify)..."
+          placeholder="Search 44 playbooks (e.g. SEO, GEO, Next.js, Google Ads, Shopify)..."
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           aria-label="Search blog playbooks"
