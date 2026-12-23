@@ -1094,15 +1094,17 @@ a {
   margin-bottom: 6px;
 }
 .mr-plan-features {
-  margin-top: 22px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
   display: flex;
   flex-direction: column;
 }
 .mr-plan-feat {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 10px;
-  padding: 10px 0;
+  padding: 11px 0;
   border-top: 1px solid var(--mr-border-subtle);
   font-family: var(--font-archivo), sans-serif;
   font-size: 15px;

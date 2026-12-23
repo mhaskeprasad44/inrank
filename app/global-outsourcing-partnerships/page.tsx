@@ -608,23 +608,28 @@ export default function GlobalOutsourcingPage() {
                     <div
                       key={m.title}
                       className={`mr-plan-card ${m.featured ? "mr-plan-card--featured" : ""}`}
+                      style={{
+                        boxShadow: m.featured ? "6px 6px 0 var(--mr-green)" : "4px 4px 0 var(--mr-ink)"
+                      }}
                       data-swb-kind="box"
                     >
                       <div>
-                        <span
-                          className="mr-mono-11"
-                          style={{
-                            color: m.featured ? "var(--mr-yellow)" : "var(--mr-magenta)",
-                            display: "block",
-                            marginBottom: 10
-                          }}
-                        >
-                          {m.kicker}
-                        </span>
+                        <div className="mr-plan-head">
+                          <span
+                            className="mr-mono-11"
+                            style={{
+                              color: m.featured ? "var(--mr-yellow)" : "var(--mr-magenta)"
+                            }}
+                          >
+                            {m.kicker}
+                          </span>
+                          {m.featured && <span className="mr-plan-badge">MOST POPULAR</span>}
+                        </div>
                         <h3
                           className="mr-h3"
                           style={{
                             fontSize: 28,
+                            lineHeight: 1.15,
                             color: m.featured ? "var(--mr-paper)" : "var(--mr-ink)"
                           }}
                         >
@@ -633,8 +638,10 @@ export default function GlobalOutsourcingPage() {
                         <p
                           className="mr-mono-13"
                           style={{
-                            marginTop: 10,
-                            color: m.featured ? "var(--mr-cyan)" : "var(--mr-ink)"
+                            marginTop: 12,
+                            fontSize: 16,
+                            fontWeight: 700,
+                            color: m.featured ? "var(--mr-cyan)" : "var(--mr-green)"
                           }}
                         >
                           {m.price}
@@ -648,17 +655,30 @@ export default function GlobalOutsourcingPage() {
                         >
                           {m.desc}
                         </p>
-                      </div>
 
-                      <ul className="mr-plan-features">
-                        {m.bullets.map((b) => (
-                          <li key={b}>{b}</li>
-                        ))}
-                      </ul>
+                        <ul className="mr-plan-features">
+                          {m.bullets.map((b) => (
+                            <li key={b} className="mr-plan-feat">
+                              <span
+                                aria-hidden="true"
+                                style={{
+                                  color: m.featured ? "var(--mr-yellow)" : "var(--mr-green)",
+                                  fontWeight: 800,
+                                  flexShrink: 0
+                                }}
+                              >
+                                ✓
+                              </span>
+                              <span>{b}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
 
                       <a
                         href="#partner-form"
                         className={`mr-btn ${m.featured ? "mr-btn--light" : "mr-btn--primary"}`}
+                        style={{ width: "100%", justifyContent: "center" }}
                       >
                         <span>Request Wholesale Rates</span>
                         <span aria-hidden="true">↓</span>
