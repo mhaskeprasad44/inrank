@@ -28,10 +28,12 @@ export default function WebsiteDesignPunePage() {
   return (
     <PuneHubTemplate
       data={PUNE_WEB_DESIGN_DATA}
-      kicker="WEBSITE DESIGN COMPANY IN PUNE"
+      kicker="BEST WEBSITE DESIGN COMPANY IN PUNE"
       heroImg="/images/service-website-development.jpg"
       siblingHref="/digital-marketing-agency-in-pune"
       siblingLabel="Digital Marketing Agency in Pune"
+      secondaryHref="/website-development-company-in-india"
+      secondaryLabel="Web Dev Company India"
     />
   );
 }

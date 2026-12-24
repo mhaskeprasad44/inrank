@@ -28,10 +28,12 @@ export default function DigitalMarketingPunePage() {
   return (
     <PuneHubTemplate
       data={PUNE_MARKETING_DATA}
-      kicker="DIGITAL MARKETING AGENCY IN PUNE"
+      kicker="BEST DIGITAL MARKETING AGENCY IN PUNE"
       heroImg="/images/service-geo-seo-agency.jpg"
       siblingHref="/website-design-company-in-pune"
       siblingLabel="Web Designing Company in Pune"
+      secondaryHref="/digital-marketing-agency-in-india"
+      secondaryLabel="Digital Marketing India"
     />
   );
 }

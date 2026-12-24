@@ -59,14 +59,21 @@ export default function PuneHubTemplate({
   kicker,
   heroImg,
   siblingHref,
-  siblingLabel
+  siblingLabel,
+  scope = "pune",
+  secondaryHref,
+  secondaryLabel
 }: {
   data: PuneLandingData;
   kicker: string;
   heroImg: string;
   siblingHref: string;
   siblingLabel: string;
+  scope?: "pune" | "india";
+  secondaryHref?: string;
+  secondaryLabel?: string;
 }) {
+  const isIndia = scope === "india";
   const canonical = `https://inranktech.com/${data.slug}`;
 
   const jsonLd = {
@@ -96,17 +103,29 @@ export default function PuneHubTemplate({
           longitude: 73.7868
         },
         openingHours: "Mo-Sa 09:30-19:30",
-        areaServed: [
-          "Pune",
-          "Baner",
-          "Hinjewadi",
-          "Aundh",
-          "Wakad",
-          "Kothrud",
-          "PCMC",
-          "Maharashtra",
-          "India"
-        ],
+        areaServed: isIndia
+          ? [
+              "India",
+              "Pune",
+              "Mumbai",
+              "Bengaluru",
+              "Delhi NCR",
+              "Hyderabad",
+              "Chennai",
+              "Ahmedabad",
+              "Maharashtra"
+            ]
+          : [
+              "Pune",
+              "Baner",
+              "Hinjewadi",
+              "Aundh",
+              "Wakad",
+              "Kothrud",
+              "PCMC",
+              "Maharashtra",
+              "India"
+            ],
         founder: {
           "@type": "Person",
           name: "Prasad Mhaske"
@@ -168,7 +187,7 @@ export default function PuneHubTemplate({
         <section className="mr-sheet-block" aria-label={data.h1}>
           <SlugLine
             left={`INRANK: ${kicker}`}
-            right="SECTION 01/03: PUNE & INDIA"
+            right={isIndia ? "SECTION 01/03: PAN-INDIA" : "SECTION 01/03: PUNE & INDIA"}
             showCenterTarget
           />
 
@@ -177,7 +196,11 @@ export default function PuneHubTemplate({
             <div className="mr-sheet mr-sheet--cover">
               <div className="mr-cover-meta-row" data-swb-kind="text">
                 <span className="mr-mono-13">{kicker}</span>
-                <span className="mr-mono-11">BANER, PUNE · MAHARASHTRA · PAN-INDIA</span>
+                <span className="mr-mono-11">
+                  {isIndia
+                    ? "MUMBAI · BENGALURU · DELHI NCR · PUNE · HYDERABAD"
+                    : "BANER, PUNE · MAHARASHTRA · PAN-INDIA"}
+                </span>
               </div>
 
               <OverprintHeadline
@@ -203,7 +226,9 @@ export default function PuneHubTemplate({
 
                   <div className="mr-cover-actions">
                     <Link href="/contact" className="mr-btn mr-btn--primary">
-                      <span>Book Free Pune Strategy Call</span>
+                      <span>
+                        {isIndia ? "Book Free India Strategy Call" : "Book Free Pune Strategy Call"}
+                      </span>
                       <span aria-hidden="true">↗</span>
                     </Link>
                     <Link href="/pricing" className="mr-btn mr-btn--secondary">
@@ -212,9 +237,15 @@ export default function PuneHubTemplate({
                   </div>
                 </div>
 
-                <aside className="mr-ticket" aria-label="Baner HQ Spec" data-swb-kind="box">
+                <aside
+                  className="mr-ticket"
+                  aria-label={isIndia ? "India Delivery Spec" : "Baner HQ Spec"}
+                  data-swb-kind="box"
+                >
                   <div className="mr-ticket-head">
-                    <span className="mr-mono-11">PUNE HQ · SPEC</span>
+                    <span className="mr-mono-11">
+                      {isIndia ? "INDIA HQ · SPEC" : "PUNE HQ · SPEC"}
+                    </span>
                     <CmykStrip />
                   </div>
                   <div className="mr-ticket-row">
@@ -222,8 +253,10 @@ export default function PuneHubTemplate({
                     <span className="mr-mono-13">BANER, PUNE 411045</span>
                   </div>
                   <div className="mr-ticket-row">
-                    <span className="mr-mono-11">CORRIDORS</span>
-                    <span className="mr-mono-13">BANER · HINJEWADI · PCMC</span>
+                    <span className="mr-mono-11">{isIndia ? "MARKETS" : "CORRIDORS"}</span>
+                    <span className="mr-mono-13">
+                      {isIndia ? "MUMBAI · BLR · DELHI · PUNE" : "BANER · HINJEWADI · PCMC"}
+                    </span>
                   </div>
                   <div className="mr-ticket-row">
                     <span className="mr-mono-11">SPEED SLA</span>
@@ -340,11 +373,12 @@ export default function PuneHubTemplate({
                 <div className="mr-addons-bar" data-swb-kind="box">
                   <div className="mr-addons-copy">
                     <span className="mr-mono-11" style={{ color: "var(--mr-magenta)" }}>
-                      EXPANDING BEYOND PUNE?
+                      {isIndia ? "GLOBAL & LOCAL HUBS" : "EXPANDING ACROSS INDIA & GLOBAL?"}
                     </span>
                     <p className="mr-body" style={{ marginTop: 6 }}>
-                      Explore our companion hub ({siblingLabel}) or our Global Outsourcing &amp;
-                      Agency Partnerships program for USA, Australia &amp; UK teams.
+                      {isIndia
+                        ? `Explore our companion hub (${siblingLabel}) or partner with our senior engineering pod from anywhere in India, USA, Australia & UK.`
+                        : `Explore our companion hub (${siblingLabel}) or our Pan-India & Global Outsourcing programs for high-growth teams.`}
                     </p>
                   </div>
                   <div className="mr-addons-actions">
@@ -352,10 +386,10 @@ export default function PuneHubTemplate({
                       <span>{siblingLabel} →</span>
                     </Link>
                     <Link
-                      href="/global-outsourcing-partnerships"
+                      href={secondaryHref ?? "/global-outsourcing-partnerships"}
                       className="mr-btn mr-btn--primary"
                     >
-                      <span>Global Partnerships</span>
+                      <span>{secondaryLabel ?? "Global Partnerships"}</span>
                       <span aria-hidden="true">→</span>
                     </Link>
                   </div>

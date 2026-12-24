@@ -26,9 +26,9 @@ export interface PuneLandingData {
 
 export const PUNE_WEB_DESIGN_DATA: PuneLandingData = {
   "slug": "website-design-company-in-pune",
-  "title": "Web Designing Company in Pune | Website Development Services | Inrank",
-  "desc": "Inrank is a leading web designing company in Pune offering custom business websites from ₹11,999, e-commerce stores and high-conversion landing pages with.",
-  "h1": "Web Designing Company in Pune That Turns Visitors Into Enquiries",
+  "title": "Best Website Design Company in Pune | Custom Web Dev | Inrank",
+  "desc": "Looking for the best website design company in Pune? Inrank builds sub-1.2s custom business websites from ₹11,999, Shopify stores & landing pages with full SEO.",
+  "h1": "Best Website Design Company in Pune That Turns Visitors Into Enquiries",
   "sections": [
     {
       "heading": "What makes Inrank the premier web designing company in Pune?",
@@ -162,9 +162,9 @@ export const PUNE_WEB_DESIGN_DATA: PuneLandingData = {
 
 export const PUNE_MARKETING_DATA: PuneLandingData = {
   "slug": "digital-marketing-agency-in-pune",
-  "title": "Digital Marketing Agency in Pune | Performance SEO & Ads | Inrank",
-  "desc": "Inrank is Pune's premier ROI digital marketing agency. Data-driven Local SEO, Google 3-Pack, high-ROAS ads and Generative Engine Optimization from ₹11,999/mo.",
-  "h1": "Digital Marketing Agency in Pune That Drives Verified Revenue",
+  "title": "Best Digital Marketing Agency in Pune | SEO, Ads & GEO | Inrank",
+  "desc": "Inrank is Pune's performance-first digital marketing agency. Google Maps 3-Pack SEO, 4.8x ROAS Google & Meta Ads and GEO AI Search retainers from ₹11,999/mo.",
+  "h1": "Best Digital Marketing Agency in Pune That Drives Verified Revenue",
   "sections": [
     {
       "heading": "What makes Inrank Technologies the leading digital marketing agency in Pune?",
@@ -295,9 +295,9 @@ export const PUNE_MARKETING_DATA: PuneLandingData = {
 
 export const PUNE_SEO_DATA: PuneLandingData = {
   slug: "seo-company-in-pune",
-  title: "SEO Company in Pune | Local 3-Pack, Technical SEO & GEO | Inrank Technologies",
-  desc: "Inrank Technologies is Pune's engineering-first SEO company in Baner. Sub-1.2s Core Web Vitals, Google Maps 3-Pack dominance across Baner, Hinjewadi & PCMC and AI Search (GEO).",
-  h1: "SEO Company in Pune Engineered to Turn Searches Into Revenue.",
+  title: "Best SEO Company in Pune | Technical SEO & Rankings | Inrank",
+  desc: "Inrank Technologies is a top-rated SEO company in Pune delivering sub-1.2s technical SEO, organic rankings, content clusters and revenue-focused retainers from ₹11,999/mo.",
+  h1: "Best SEO Company in Pune Engineered to Turn Searches Into Revenue.",
   sections: [
     {
       heading: "Every ranking surge starts with technical engineering.",
@@ -373,9 +373,9 @@ export const PUNE_SEO_DATA: PuneLandingData = {
 
 export const PUNE_SEO_SERVICES_DATA: PuneLandingData = {
   slug: "seo-services-pune",
-  title: "SEO & AI Search Services in Pune | Local 3-Pack & GEO | Inrank Technologies",
-  desc: "Get more local Pune enquiries from Google Search, Maps 3-Pack and AI Search (ChatGPT, Google AI Overviews & Perplexity). Engineering-first SEO services in Pune starting at ₹11,999/mo.",
-  h1: "SEO & AI Search Services in Pune Built to Win Local Leads & AI Recommendations.",
+  title: "AI Search (GEO) & Google Maps 3-Pack Pune | Inrank",
+  desc: "Win Google Maps 3-Pack calls and ChatGPT, Perplexity & AI Overviews citations in Pune. Specialized hyperlocal GBP and GEO optimization services from ₹11,999/mo.",
+  h1: "AI Search (GEO) & Google Maps 3-Pack Optimization in Pune.",
   sections: [
     {
       heading: "Win Google Search & AI Search Enquiries Across Pune",

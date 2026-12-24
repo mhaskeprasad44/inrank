@@ -15,9 +15,9 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://inranktech.com"),
-  title: "Inrank Technologies | Websites, SEO, GEO & Performance Ads in Pune",
+  title: "Inrank Technologies | Web Development, SEO & Ads in Pune & India",
   description:
-    "Inrank Technologies is a performance-first digital growth & web engineering partner in Baner, Pune. Sub-1.2s websites, SEO, AEO, GEO and 4.8x ROAS Google & Meta Ads.",
+    "Inrank Technologies is a performance-first web development, SEO & digital marketing agency in Pune & India. Sub-1.2s websites from ₹11,999, GEO and 4.8x ROAS ads.",
   robots: {
     index: true,
     follow: true,
@@ -47,9 +47,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://inranktech.com/",
-    title: "Inrank Technologies | Websites, SEO, GEO & Performance Ads in Pune",
+    title: "Inrank Technologies | Web Development, SEO & Ads in Pune & India",
     description:
-      "Conversion-engineered websites, sub-1.2s Core Web Vitals, Google 3-Pack SEO, GEO and 4.8x average ROAS in Baner, Pune.",
+      "Conversion-engineered websites, sub-1.2s Core Web Vitals, Google 3-Pack SEO, GEO and 4.8x average ROAS across Pune & India.",
     siteName: "Inrank Technologies",
     locale: "en_IN",
     images: [
@@ -63,9 +63,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Inrank Technologies | Websites, SEO, GEO & Performance Ads in Pune",
+    title: "Inrank Technologies | Web Development, SEO & Ads in Pune & India",
     description:
-      "Sub-1.2s websites, SEO, AEO, GEO and 4.8x average ROAS engineered by Prasad Mhaske & team in Baner, Pune."
+      "Sub-1.2s websites, SEO, AEO, GEO and 4.8x average ROAS engineered by Prasad Mhaske & team for brands in Pune & India."
   }
 };
 

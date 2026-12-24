@@ -11,6 +11,7 @@ export interface ServiceFaq {
 
 export interface FullServicePageData {
   slug: string;
+  seoTitle?: string;
   h1: string;
   description: string;
   heroImg: string;
@@ -22,7 +23,8 @@ export interface FullServicePageData {
 export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   {
     "slug": "ai-ranking-citations",
-    "h1": "AI Ranking & Citations Agency in Pune Knowledge Graph Engineering for AI Discovery & Vector Search",
+    "seoTitle": "AI Ranking & Citations Agency India & Pune | Inrank",
+    "h1": "AI Ranking & Citations Agency in Pune & India: Knowledge Graph Engineering",
     "description": "Build authoritative AI ranking citations and structured entity graphs that feed ChatGPT, Gemini and Google Knowledge Graph.",
     "heroImg": "/images/service-ai-ranking-citations.jpg",
     "executiveSummary": "Inrank provides AI ranking and citations services in Pune, anchoring your corporate entity across trusted knowledge graphs and public datasets so AI models accurately reference your brand.",
@@ -109,7 +111,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "ai-seo-services",
-    "h1": "AI SEO Services in Pune Generative Search Optimization to Get Cited by AI Answer Engines",
+    "seoTitle": "AI SEO Services in India & Pune | Get Cited | Inrank",
+    "h1": "AI SEO Services in Pune & India: Generative Search Optimization",
     "description": "Generative Engine Optimization (GEO) in Pune. Get your brand cited across ChatGPT, Perplexity, Claude and Google AI Overviews with structured knowledge graphs.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank delivers cutting-edge AI SEO services in Pune, optimizing your brand's digital knowledge graph and semantic content so you are recommended and cited by ChatGPT, Perplexity and Google AI Overviews.",
@@ -196,7 +199,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "brand-naming-agency",
-    "h1": "Branding & Brand Naming Agency in Pune Distinctive, Memorable and Trademarkable Brand Identities",
+    "seoTitle": "Brand Naming Agency in Pune & India | Inrank",
+    "h1": "Branding & Brand Naming Agency in Pune & India: Trademarkable Identities",
     "description": "Brand naming agency in Pune. Inrank develops distinctive corporate names, domain acquisitions, linguistic screening and trademark clearance for ambitious.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank is a strategic branding agency in Pune providing corporate brand naming, market positioning and trademark-ready identity frameworks that help businesses stand out and command authority.",
@@ -283,7 +287,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "brochure-design-services",
-    "h1": "Brochure Design Services in Pune Executive Sales Collateral & Corporate Product Catalogs",
+    "seoTitle": "Brochure Design Services in Pune & India | Inrank",
+    "h1": "Brochure Design Services in Pune & India: Corporate Catalogs & Collateral",
     "description": "Corporate brochure and catalog design in Pune. Premium print architecture, tri-folds and PDF corporate collateral that drive enterprise deals.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank offers corporate brochure design services in Pune, creating high-impact corporate sales literature, technical product catalogs and investor presentations that close high-ticket contracts.",
@@ -370,7 +375,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "content-marketing-services",
-    "h1": "Content Marketing Agency in Pune High-Authority Editorial Content That Turns Readers Into Buyers",
+    "seoTitle": "Content Marketing Agency in India & Pune | Inrank",
+    "h1": "Content Marketing Agency in Pune & India: High-Authority Editorial Growth",
     "description": "Content marketing agency in Pune. Inrank writes authoritative B2B whitepapers, technical articles and SEO content that builds industry trust and drives.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank is an editorial content marketing agency in Pune crafting deep-dive industry playbooks, data-driven case studies and ranking SEO articles that establish undisputed topical authority.",
@@ -457,7 +463,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "conversion-rate-optimization-services",
-    "h1": "Conversion Rate Optimization (CRO) Agency in Pune Scale Inbound Website Revenue Without Increasing Ad Spend",
+    "seoTitle": "CRO Agency in India & Pune | Higher Conversions | Inrank",
+    "h1": "Conversion Rate Optimization (CRO) Agency in Pune & India",
     "description": "Inrank provides conversion rate optimization services in Pune: CRO audits, A/B testing, user session recordings and landing page optimization that turn.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank is a specialized conversion rate optimization (CRO) agency in Pune, employing behavioral analytics, heatmaps and systematic A/B testing to double inquiry and checkout conversion rates.",
@@ -544,7 +551,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "corporate-logo-design",
-    "h1": "Logo Design Company in Pune Corporate Brand Identities Built to Inspire Commercial Trust",
+    "seoTitle": "Logo Design Company in Pune & India | Inrank",
+    "h1": "Logo Design Company in Pune & India: Corporate Brand Identities",
     "description": "Inrank provides corporate logo design from a logo design company in Pune: professional logos, brand guidelines, vector kits and full identity suites for.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank is a corporate logo design company in Pune creating distinctive, trademark-ready visual identities for technology companies, manufacturing leaders and high-growth startups across Pune and Maharashtra.",
@@ -631,7 +639,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "custom-website-development",
-    "h1": "Website Development Company in Pune Engineered for Sub-Second Speed & High Conversions",
+    "seoTitle": "Web Development Company in Pune & India | Inrank",
+    "h1": "Website Development Company in Pune & India: Sub-Second Custom Builds",
     "description": "Inrank is an engineering-first website development company in Pune. Sub-second Next.js and Tailwind web platforms built for verified lead conversions.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank Technologies is a premier website development company in Pune. We engineer custom, sub-second web applications and corporate websites built on modern stacks that turn visitors into high-ticket business inquiries across Pune's commercial hubs.",
@@ -718,7 +727,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "ecommerce-website-development-company",
-    "h1": "Ecommerce Website Development Company in Pune Online Storefronts Built for Maximum Checkout Conversion",
+    "seoTitle": "Ecommerce Web Development India & Pune | Inrank",
+    "h1": "Ecommerce Website Development Company in Pune & India",
     "description": "Inrank is an ecommerce website development company in Pune building secure, fast online stores on Shopify, WooCommerce and custom headless platforms.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank is an ecommerce website development company in Pune building high-speed online storefronts with frictionless multi-currency checkouts, seamless payment gateways and automated inventory sync.",
@@ -805,7 +815,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "geo-seo-agency",
-    "h1": "Generative Engine Optimization (GEO) Agency in Pune Win AI Answer Engine Citations in Perplexity, Claude & Gemini",
+    "seoTitle": "GEO Agency in India & Pune | AI Search SEO | Inrank",
+    "h1": "Generative Engine Optimization (GEO) Agency in Pune & India",
     "description": "Specialized Generative Engine Optimization (GEO) agency in Baner, Pune. We engineer structured entity schemas and citations to win recommendations in ChatGPT.",
     "heroImg": "/images/service-geo-seo-agency.jpg",
     "executiveSummary": "Inrank is a leading GEO agency in Pune specializing in Generative Engine Optimization, structuring entity data and verifiable facts to win synthesized AI search recommendations for your business.",
@@ -892,7 +903,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "google-ads-agency",
-    "h1": "Google Ads Agency in Pune High-ROAS PPC Campaigns That Generate Qualified Inquiries",
+    "seoTitle": "Google Ads Agency in Pune & India | High ROAS | Inrank",
+    "h1": "Google Ads Agency in Pune & India: High-ROAS PPC Campaigns",
     "description": "Inrank is a Google Ads agency in Pune. Our Google Ads management services cover search, Performance Max and tracking to cut wasted spend and lift ROAS.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank is a performance-driven Google Ads agency in Pune managing high-yield Search, Display and Performance Max campaigns that lower Cost-Per-Acquisition and drive predictable enterprise pipeline.",
@@ -979,6 +991,7 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "google-my-business-services",
+    "seoTitle": "Google Business Profile (GMB) SEO Pune | Inrank",
     "h1": "Google Business Profile & Google My Business (GMB) Optimization in Pune",
     "description": "Google Business Profile (GMB) optimization in Baner, Hinjewadi and Pune. Rank top-3 on Google Maps to turn nearby searches into direct phone calls and visits.",
     "heroImg": "/images/service-website-development.jpg",
@@ -1066,7 +1079,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "influencer-marketing-agency",
-    "h1": "Influencer Marketing Agency in Pune Creator Partnerships Engineered for Measurable ROI & Brand Scaling",
+    "seoTitle": "Influencer Marketing Agency India & Pune | Inrank",
+    "h1": "Influencer Marketing Agency in Pune & India: ROI-Tracked Creators",
     "description": "Influencer marketing agency in Pune. Creator partnerships engineered for measurable ROI, brand scaling and qualified direct customer acquisition.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank is an influencer marketing agency in Pune connecting consumer brands with vetted creators, managing authentic product integrations and performance tracking that drive verified customer acquisition.",
@@ -1153,7 +1167,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "landing-page-design-services",
-    "h1": "Landing Page Design Services in Pune High-Velocity Campaign Pages Built for High-ROAS Conversions",
+    "seoTitle": "Landing Page Design Services India & Pune | Inrank",
+    "h1": "Landing Page Design Services in Pune & India: High-ROAS Funnels",
     "description": "High-converting landing page design in Pune. Sub-second load speeds, direct-response UX and behavioral triggers engineered for high-ROAS ad campaigns.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank engineers custom landing page design services in Pune optimized for Google Ads and Meta campaigns, delivering sub-second load speeds and frictionless lead generation forms.",
@@ -1240,7 +1255,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "letterhead-stationery-design",
-    "h1": "Letterhead & Corporate Stationery Design in Pune Executive Brand Suites That Inspire Absolute Commercial Confidence",
+    "seoTitle": "Corporate Stationery Design Pune & India | Inrank",
+    "h1": "Letterhead & Corporate Stationery Design in Pune & India",
     "description": "Executive letterhead and corporate stationery design in Pune. Watermarked, vector-precise corporate identity kits for professional enterprises.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank delivers executive letterhead and corporate stationery design in Pune, structuring branded invoice templates, legal documentation suites and presentation collateral.",
@@ -1327,7 +1343,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "link-building-services",
-    "h1": "Link Building Services in Pune High-Authority Editorial Backlinks & Digital PR That Move Rankings",
+    "seoTitle": "Link Building Services in India & Pune | Inrank",
+    "h1": "Link Building Services in Pune & India: Editorial Backlinks & Digital PR",
     "description": "Secure high-authority, editorial backlinks that permanently boost your domain rating. Inrank builds genuine industry links with zero spam or PBN risk.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank offers ethical, white-hat link building services in Pune, securing contextual editorial placements, industry citations and digital PR coverage that build permanent domain authority.",
@@ -1414,7 +1431,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "linkedin-marketing-agency",
-    "h1": "B2B LinkedIn Marketing Agency in Pune Founder Ghostwriting & Enterprise Account-Based Lead Generation",
+    "seoTitle": "B2B LinkedIn Marketing Agency India & Pune | Inrank",
+    "h1": "B2B LinkedIn Marketing Agency in Pune & India: ABM Lead Generation",
     "description": "LinkedIn marketing agency in Pune. Inrank manages high-ticket B2B account-based marketing (ABM), thought leadership ads and sponsored content for corporate.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank is a specialized LinkedIn marketing agency in Pune helping B2B enterprises, manufacturing firms and tech founders generate verified decision-maker meetings through organic thought leadership.",
@@ -1501,7 +1519,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "luxury-business-card-design",
-    "h1": "Luxury Business Card Design in Pune Tactile, Minimalist Corporate Cards for High-Stakes Handshakes",
+    "seoTitle": "Luxury Business Card Design Pune & India | Inrank",
+    "h1": "Luxury Business Card Design in Pune & India: Executive Print Systems",
     "description": "Luxury business card design in Pune. Minimalist, tactile, premium print finishes and corporate typography engineered for executive networking.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank crafts luxury business card design in Pune with premium tactile finishes, foil stamping, edge gilding and architectural typography for founders, C-suite executives and luxury brands.",
@@ -1588,7 +1607,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "meta-ads-agency",
-    "h1": "Meta Ads Agency in Pune Instagram & Facebook Campaigns That Acquire High-Value Customers",
+    "seoTitle": "Meta & Instagram Ads Agency India & Pune | Inrank",
+    "h1": "Meta Ads Agency in Pune & India: Instagram & Facebook Scaling",
     "description": "Meta ads agency in Pune. Performance Facebook and Instagram advertising engineered for lower customer acquisition costs and profitable scale.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank is a specialized Meta ads agency in Pune scaling Instagram and Facebook campaigns with server-side CAPI attribution, high-velocity creative testing and optimized customer acquisition funnels.",
@@ -1675,7 +1695,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "mobile-app-development",
-    "h1": "Mobile App Development Company in Pune High-Performance iOS & Android Apps Built with Flutter",
+    "seoTitle": "Mobile App Development India & Pune | Inrank",
+    "h1": "Mobile App Development Company in Pune & India: Flutter iOS & Android",
     "description": "Mobile app development in Pune. High-performance Flutter, React Native, iOS and Android applications engineered for speed, offline sync and scalability.",
     "heroImg": "/images/service-mobile-app-development.jpg",
     "executiveSummary": "Inrank Technologies is a mobile app development company in Pune engineering cross-platform Flutter and native applications with fluid sub-second rendering and rock-solid backend APIs.",
@@ -1762,7 +1783,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "ppc-services",
-    "h1": "PPC Services in Pune Performance Pay-Per-Click Advertising Built for Maximum ROAS",
+    "seoTitle": "PPC Management Services in India & Pune | Inrank",
+    "h1": "PPC Services in Pune & India: Performance Paid Search for Max ROAS",
     "description": "High-ROI PPC advertising across Google Search, Performance Max, Meta Ads and LinkedIn. Inrank engineers profit-first acquisition with transparent attribution.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank provides data-engineered PPC services in Pune across Google Ads, Microsoft Ads and programmatic networks, optimizing bid strategies and landing pages to deliver maximum return on ad spend.",
@@ -1849,7 +1871,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "seo-services",
-    "h1": "SEO Services",
+    "seoTitle": "Technical SEO Services in India & Pune | Inrank",
+    "h1": "Technical & Organic SEO Services in India & Pune",
     "description": "Engineering-first SEO services covering technical crawl diagnostics, sub-1.2s Core Web Vitals, entity schema markup and high-intent organic search growth.",
     "heroImg": "/images/service-geo-seo-agency.jpg",
     "executiveSummary": "Inrank Technologies delivers engineering-first SEO services that fix technical crawl bottlenecks, accelerate Core Web Vitals below 1.2s, build structured entity authority and turn high-intent organic searches into qualified revenue.",
@@ -1936,7 +1959,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "shopify-store-development",
-    "h1": "Shopify Store Development Company in Pune High-Speed D2C Storefronts Built to Maximize AOV",
+    "seoTitle": "Shopify Development Company India & Pune | Inrank",
+    "h1": "Shopify Store Development Company in Pune & India: D2C Scaling",
     "description": "Inrank offers Shopify store development in Pune: store setup, theme customization, app integration, speed optimization and Shopify SEO to grow online sales.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank delivers specialized Shopify store development in Pune, engineering bespoke Liquid themes, sub-second mobile product catalogs and high-converting checkout funnels for growing brands.",
@@ -2023,7 +2047,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "social-media-marketing-services",
-    "h1": "Social Media Marketing Agency in Pune Strategic Storytelling That Builds Brand Equity & Inquiries",
+    "seoTitle": "Social Media Marketing Agency India & Pune | Inrank",
+    "h1": "Social Media Marketing Agency in Pune & India: Brand & Lead Growth",
     "description": "Social media marketing services in Pune. Inrank manages Instagram, LinkedIn and Facebook with custom visual design, video reels and community growth.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank is a full-service social media marketing agency in Pune delivering strategic brand narrative, high-impact motion creative and community growth engines that convert attention into commercial revenue.",
@@ -2110,7 +2135,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "ui-ux-design-services",
-    "h1": "UI UX Design Company in Pune Intuitive Digital Product Interfaces Engineered for Conversion",
+    "seoTitle": "UI/UX Design Company in India & Pune | Inrank",
+    "h1": "UI/UX Design Company in Pune & India: Conversion-Engineered Interfaces",
     "description": "Inrank Technologies provides high-converting UI/UX design services in Baner, Pune. User research, Figma design systems, mobile app UX and conversion rate.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank is an elite UI UX design company in Pune creating intuitive design systems, web dashboards and mobile app interfaces that reduce cognitive friction and delight enterprise users.",
@@ -2197,7 +2223,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "website-maintenance-services",
-    "h1": "Website Maintenance Services in Pune Zero-Downtime Technical Support, Security Hardening & SLAs",
+    "seoTitle": "Website Maintenance Services India & Pune | Inrank",
+    "h1": "Website Maintenance Services in Pune & India: Security, Backups & SLAs",
     "description": "Website maintenance services in Pune. Inrank provides 24/7 security monitoring, daily cloud backups, Core Web Vitals speed tuning and ongoing developer.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank delivers comprehensive website maintenance services in Pune with guaranteed uptime SLAs, daily automated backups, security patching and Core Web Vitals performance tuning.",
@@ -2284,7 +2311,8 @@ export const FULL_SERVICE_PAGES: FullServicePageData[] = [
   },
   {
     "slug": "wordpress-development-services",
-    "h1": "WordPress Development Company in Pune Engineered for Sub-Second Speed & High Conversions",
+    "seoTitle": "WordPress Development Company India & Pune | Inrank",
+    "h1": "WordPress Development Company in Pune & India: Sub-Second Builds",
     "description": "Inrank provides WordPress development services in Pune: a WordPress development company for custom themes, custom plugins, speed optimization and secure.",
     "heroImg": "/images/service-website-development.jpg",
     "executiveSummary": "Inrank is a leading WordPress development company in Pune. Unlike agencies that deploy bloated page builders taking 4+ seconds to load, we engineer custom Gutenberg block portals with sub-second Core Web Vitals, enterprise security and bespoke UI tailored for Pune businesses.",

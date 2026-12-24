@@ -446,8 +446,8 @@ export const BLOG_ARTICLES: BlogArticleItem[] = [
     "issueNo": "PLAYBOOK 36",
     "slug": "top-10-seo-companies-in-pune",
     "category": "SEO & AI Search",
-    "title": "Top 10 SEO Companies in Pune (2026 Review & Pricing Comparison)",
-    "excerpt": "Compare the top 10 SEO companies and agencies in Pune for 2026. Verified rankings, pricing breakdown, Core Web Vitals, Google 3-Pack and ROI comparison.",
+    "title": "Top 10 SEO Companies in Pune (2027 Review & Pricing Comparison)",
+    "excerpt": "Compare the top 10 SEO companies and agencies in Pune for 2027. Verified rankings, pricing breakdown, Core Web Vitals, Google 3-Pack and ROI comparison.",
     "readTime": "12 min read",
     "img": "/images/blog-covers/top-10-seo-companies-in-pune.webp",
     "href": "/blog/top-10-seo-companies-in-pune"
@@ -456,8 +456,8 @@ export const BLOG_ARTICLES: BlogArticleItem[] = [
     "issueNo": "PLAYBOOK 37",
     "slug": "top-digital-marketing-web-development-agencies-pune",
     "category": "SEO & AI Search",
-    "title": "Top 5 Digital Marketing & Web Development Agencies in Pune (2026 Review & Pricing Comparison)",
-    "excerpt": "Compare the top 5 digital marketing and web development agencies in Pune for 2026. Real pricing breakdown, services, delivery speed and ROI analysis.",
+    "title": "Top 5 Digital Marketing & Web Development Agencies in Pune (2027 Review & Pricing Comparison)",
+    "excerpt": "Compare the top 5 digital marketing and web development agencies in Pune for 2027. Real pricing breakdown, services, delivery speed and ROI analysis.",
     "readTime": "11 min read",
     "img": "/images/blog-covers/top-digital-marketing-web-development-agencies-pune.webp",
     "href": "/blog/top-digital-marketing-web-development-agencies-pune"

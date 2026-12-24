@@ -31,20 +31,21 @@ export async function generateMetadata({
   }
 
   const canonical = `https://inranktech.com/services/${srv.slug}`;
+  const pageTitle = srv.seoTitle ?? `${srv.h1} | Inrank Technologies`;
   return {
-    title: `${srv.h1} | Inrank Technologies Pune`,
+    title: pageTitle,
     description: srv.description,
     alternates: { canonical },
     openGraph: {
       type: "website",
       url: canonical,
-      title: `${srv.h1} | Inrank Technologies Pune`,
+      title: pageTitle,
       description: srv.description,
       images: [{ url: srv.heroImg, alt: srv.h1 }]
     },
     twitter: {
       card: "summary_large_image",
-      title: `${srv.h1} | Inrank Technologies Pune`,
+      title: pageTitle,
       description: srv.description,
       images: [srv.heroImg]
     }

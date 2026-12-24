@@ -28,10 +28,12 @@ export default function SeoCompanyPunePage() {
   return (
     <PuneHubTemplate
       data={PUNE_SEO_DATA}
-      kicker="SEO COMPANY IN PUNE"
+      kicker="BEST SEO COMPANY IN PUNE"
       heroImg="/images/pune-tech-hub.jpg"
-      siblingHref="/digital-marketing-agency-in-pune"
-      siblingLabel="Digital Marketing Agency in Pune"
+      siblingHref="/seo-services-pune"
+      siblingLabel="AI Search & Maps 3-Pack Pune"
+      secondaryHref="/seo-agency-in-india"
+      secondaryLabel="SEO Agency in India"
     />
   );
 }

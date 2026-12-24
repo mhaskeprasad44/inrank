@@ -129,20 +129,27 @@ export default function SiteFooter() {
                 </div>
 
                 <div className="mr-col-block">
-                  <span className="mr-col-head">Pune &amp; Global Solutions</span>
+                  <span className="mr-col-head">Pune, India &amp; Global</span>
                   <Link
-                    href="/digital-marketing-agency-in-pune"
+                    href="/seo-agency-in-india"
                     className="mr-col-link"
-                    style={{ color: "var(--mr-yellow)" }}
+                    style={{ color: "var(--mr-cyan)" }}
                   >
-                    Digital Marketing Agency in Pune
+                    SEO Agency in India
                   </Link>
                   <Link
-                    href="/website-design-company-in-pune"
+                    href="/website-development-company-in-india"
                     className="mr-col-link"
-                    style={{ color: "var(--mr-yellow)" }}
+                    style={{ color: "var(--mr-cyan)" }}
                   >
-                    Web Designing Company in Pune
+                    Web Development Company in India
+                  </Link>
+                  <Link
+                    href="/digital-marketing-agency-in-india"
+                    className="mr-col-link"
+                    style={{ color: "var(--mr-cyan)" }}
+                  >
+                    Digital Marketing Agency in India
                   </Link>
                   <Link
                     href="/global-outsourcing-partnerships"
@@ -152,24 +159,32 @@ export default function SiteFooter() {
                     Global Outsourcing &amp; Partnerships
                   </Link>
                   <Link
-                    href="/seo-services-pune"
-                    className="mr-col-link"
-                    style={{ color: "var(--mr-yellow)" }}
-                  >
-                    SEO &amp; AI Search Services Pune
-                  </Link>
-                  <Link
                     href="/seo-company-in-pune"
                     className="mr-col-link"
                     style={{ color: "var(--mr-yellow)" }}
                   >
                     SEO Company in Pune
                   </Link>
-                  <Link href="/services/custom-website-development" className="mr-col-link">
-                    Custom Web Development
+                  <Link
+                    href="/website-design-company-in-pune"
+                    className="mr-col-link"
+                    style={{ color: "var(--mr-yellow)" }}
+                  >
+                    Website Design Company in Pune
                   </Link>
-                  <Link href="/services/google-ads-agency" className="mr-col-link">
-                    Google Ads &amp; PPC
+                  <Link
+                    href="/digital-marketing-agency-in-pune"
+                    className="mr-col-link"
+                    style={{ color: "var(--mr-yellow)" }}
+                  >
+                    Digital Marketing Agency in Pune
+                  </Link>
+                  <Link
+                    href="/seo-services-pune"
+                    className="mr-col-link"
+                    style={{ color: "var(--mr-yellow)" }}
+                  >
+                    AI Search &amp; Maps 3-Pack Pune
                   </Link>
                   <Link href="/services" className="mr-col-link">
                     All 27 Services

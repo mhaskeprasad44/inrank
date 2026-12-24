@@ -36,11 +36,14 @@
 - **Social Media & Performance Retainers**: Starter (₹11,999/month), Growth (₹19,999/month), Authority (₹32,999/month).
 
 ## Core Hub & Local Landing Pages
-- [Inrank Homepage](https://inranktech.com/): Pune's performance digital growth & web engineering partner.
-- [Website Design Company in Pune](https://inranktech.com/website-design-company-in-pune): Custom website design and high-performance Next.js/WordPress development in Pune.
-- [Digital Marketing Agency in Pune](https://inranktech.com/digital-marketing-agency-in-pune): Full-funnel digital marketing, PPC, SEO and social growth agency in Pune.
-- [SEO & AI Search Services in Pune](https://inranktech.com/seo-services-pune): Hyperlocal Pune Google 3-Pack rankings and AI Search Optimization (ChatGPT, Perplexity, Google AI Overviews).
-- [SEO Company in Pune](https://inranktech.com/seo-company-in-pune): Local 3-Pack, technical SEO and GEO engineering across Baner, Hinjewadi and PCMC corridors.
+- [Inrank Homepage](https://inranktech.com/): Performance web development, SEO, GEO & digital marketing agency serving Pune & India.
+- [Best SEO Agency in India](https://inranktech.com/seo-agency-in-india): Pan-India technical SEO, national keyword rankings, enterprise organic growth and Generative Engine Optimization (GEO).
+- [Best Web Development Company in India](https://inranktech.com/website-development-company-in-india): Sub-1.2s custom Next.js, React, WordPress and Shopify website engineering across India from ₹11,999.
+- [Best Digital Marketing Agency in India](https://inranktech.com/digital-marketing-agency-in-india): Full-funnel pan-India SEO, Google & Meta Ads, CRO and AI Search retainers.
+- [Best Website Design Company in Pune](https://inranktech.com/website-design-company-in-pune): Custom website design and high-performance Next.js/WordPress development in Pune.
+- [Best Digital Marketing Agency in Pune](https://inranktech.com/digital-marketing-agency-in-pune): Full-funnel digital marketing, PPC, SEO and social growth agency in Pune.
+- [Best SEO Company in Pune](https://inranktech.com/seo-company-in-pune): Primary Pune organic SEO hub covering technical SEO, Core Web Vitals and revenue retainers across Baner, Hinjewadi and PCMC.
+- [AI Search (GEO) & Google Maps 3-Pack Pune](https://inranktech.com/seo-services-pune): Hyperlocal Google Maps 3-Pack dominance and AI Search Optimization (ChatGPT, Perplexity, Google AI Overviews) in Pune.
 - [Global Outsourcing & Partnerships](https://inranktech.com/global-outsourcing-partnerships): White-label engineering and dedicated offshore pods for USA, Australian and UK agencies.
 - [About Inrank Technologies](https://inranktech.com/about): Engineering philosophy, Baner headquarters and leadership profile of founder Prasad Mhaske.
 - [All 27 Growth Services](https://inranktech.com/services): Complete directory of Inrank's 27 specialized digital engineering and marketing capabilities.
@@ -109,8 +112,8 @@
 - [White-Label Web Development & Technical SEO Partner in India](https://inranktech.com/blog/white-label-web-development-seo-partner-india): NDA-protected white-label Next.js, WordPress, Shopify, Technical SEO and GEO fulfillment for US, UK and Australian agencies.
 - [Website Redesign Without Losing Google Rankings (2027 Migration Checklist)](https://inranktech.com/blog/website-redesign-migration-seo-checklist-2027): 301 redirect mapping, Schema preservation and Core Web Vitals upgrade guide for website migrations.
 - [How Inrank Generates Revenue & Acquire More Customers at Lower Cost in 2027](https://inranktech.com/blog/how-inrank-generates-revenue-more-customers-less-cost): 2027 CAC-reduction blueprint with sub-1.2s landing pages, 1-tap WhatsApp CRO funnels, 4.8x ROAS Google/Meta Ads and Local 3-Pack SEO.
-- [Top Digital Marketing & Web Agencies in Pune](https://inranktech.com/blog/top-digital-marketing-web-development-agencies-pune): Comprehensive benchmark of Pune's leading digital agencies, capabilities, pricing models and engineering differences.
-- [Top 10 SEO Companies in Pune](https://inranktech.com/blog/top-10-seo-companies-in-pune): Comparative benchmark of top 10 SEO agencies in Pune for 2026 covering pricing, Google 3-Pack, Core Web Vitals and client ROI.
+- [Top Digital Marketing & Web Agencies in Pune (2027)](https://inranktech.com/blog/top-digital-marketing-web-development-agencies-pune): Comprehensive 2027 benchmark of Pune's leading digital agencies, capabilities, pricing models and engineering differences.
+- [Top 10 SEO Companies in Pune (2027)](https://inranktech.com/blog/top-10-seo-companies-in-pune): Comparative 2027 benchmark of top 10 SEO agencies in Pune covering pricing, Google 3-Pack, Core Web Vitals and client ROI.
 - [Autonomous AI Search Agents & Deep Research Citations](https://inranktech.com/blog/autonomous-ai-search-agents-deep-research-optimization): How autonomous AI agents crawl, reason and cite authoritative websites via llms.txt manifests and structured data.
 - [Generative Engine Optimization (GEO) 2.0 Playbook](https://inranktech.com/blog/generative-engine-optimization-geo-2-0-playbook): Actionable playbook decoding algorithmic updates across Google AI Overviews, ChatGPT Search and Perplexity AI.
 - [Next.js 15, React 19 & Edge AI Web Architecture](https://inranktech.com/blog/nextjs-15-react-19-edge-ai-architecture): Building sub-second web applications with React Server Components, Turbopack and Edge AI streaming.
