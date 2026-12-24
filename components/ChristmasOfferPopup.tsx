@@ -111,7 +111,7 @@ export default function ChristmasOfferPopup() {
       }}
     >
       {/* ============================================================
-          DESKTOP POPUP (>= 768px)
+          DESKTOP POPUP (>= 768px) — Full 16:9 Studio Tree + Makeready Card
           ============================================================ */}
       <div className="mr-xmas-modal mr-xmas-modal--desktop">
         <SantaHatSvg className="mr-xmas-santa-hat" />
@@ -131,11 +131,11 @@ export default function ChristmasOfferPopup() {
             alt="Inrank Technologies Christmas and Year-End Offer"
             className="mr-xmas-img"
           />
-          <div className="mr-xmas-logo-badge">
-            <img src="/img/inrank-white-logo.svg" alt="Inrank Technologies" width={28} height={28} />
-          </div>
           <div className="mr-xmas-visual-pill">
             <span>VALID TILL 31 DEC 2026</span>
+          </div>
+          <div className="mr-xmas-logo-badge">
+            <img src="/img/inrank-white-logo.svg" alt="Inrank Technologies" width={26} height={26} />
           </div>
         </div>
 
@@ -197,15 +197,11 @@ export default function ChristmasOfferPopup() {
               <span aria-hidden="true">→</span>
             </Link>
           </div>
-
-          <button type="button" className="mr-xmas-skip" onClick={closePopup}>
-            Close
-          </button>
         </div>
       </div>
 
       {/* ============================================================
-          MOBILE POPUP (< 768px) — Dedicated Compact Layout & Wide Image
+          MOBILE POPUP (< 768px) — Dedicated 16:9 Mobile Card
           ============================================================ */}
       <div className="mr-xmas-modal mr-xmas-modal--mobile">
         <SantaHatSvg className="mr-xmas-santa-hat mr-xmas-santa-hat--mobile" />
@@ -225,11 +221,10 @@ export default function ChristmasOfferPopup() {
             alt="Inrank Technologies Christmas and Year-End Offer"
             className="mr-xmas-mob-img"
           />
-          <div className="mr-xmas-mob-scrim" aria-hidden="true" />
-          <div className="mr-xmas-logo-badge mr-xmas-logo-badge--mobile">
-            <img src="/img/inrank-white-logo.svg" alt="Inrank Technologies" width={24} height={24} />
-          </div>
           <div className="mr-xmas-mob-date">TILL 31 DEC 2026</div>
+          <div className="mr-xmas-logo-badge mr-xmas-logo-badge--mobile">
+            <img src="/img/inrank-white-logo.svg" alt="Inrank Technologies" width={22} height={22} />
+          </div>
         </div>
 
         <div className="mr-xmas-mob-body">
