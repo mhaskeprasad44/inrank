@@ -3517,33 +3517,126 @@ a {
 .mr-xmas-skip:hover {
   color: var(--mr-ink);
 }
-@media (max-width: 680px) {
+@media (max-width: 767px) {
+  .mr-xmas-modal--desktop {
+    display: none;
+  }
   .mr-xmas-backdrop {
-    padding: 40px 14px 16px;
-    align-items: flex-start;
+    padding: 44px 14px 18px;
+    align-items: center;
     overflow-y: auto;
   }
-  .mr-xmas-modal {
-    grid-template-columns: 1fr;
-    max-width: 420px;
-    overflow: visible;
+  .mr-xmas-modal--mobile {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 390px;
+    background: var(--mr-paper);
+    border: 2px solid var(--mr-ink);
     box-shadow: 6px 6px 0 #0c0c0c;
-    margin-top: 8px;
+    overflow: visible;
   }
-  .mr-xmas-santa-hat {
-    top: -42px;
-    left: -14px;
-    width: 86px;
-    height: 68px;
+  .mr-xmas-santa-hat--mobile {
+    top: -38px;
+    left: -12px;
+    width: 82px;
+    height: 64px;
   }
-  .mr-xmas-visual {
-    border-right: none;
+  .mr-xmas-close--mobile {
+    top: 10px;
+    right: 10px;
+    width: 32px;
+    height: 32px;
+    font-size: 20px;
+  }
+  .mr-xmas-mob-banner {
+    position: relative;
+    width: 100%;
+    height: 158px;
+    overflow: hidden;
     border-bottom: 2px solid var(--mr-ink);
-    min-height: 195px;
-    height: 195px;
+    background: #072219;
   }
-  .mr-xmas-body {
-    padding: 20px 18px 18px;
+  .mr-xmas-mob-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .mr-xmas-mob-scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(12, 12, 12, 0.72) 0%, rgba(12, 12, 12, 0.08) 60%);
+  }
+  .mr-xmas-logo-badge--mobile {
+    top: 10px;
+    right: 52px;
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+  }
+  .mr-xmas-logo-badge--mobile img {
+    width: 22px;
+    height: 22px;
+  }
+  .mr-xmas-mob-date {
+    position: absolute;
+    left: 12px;
+    bottom: 10px;
+    background: rgba(12, 12, 12, 0.88);
+    border: 1px solid #f5b700;
+    color: #fde68a;
+    font-family: var(--font-plex-mono), monospace;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    padding: 4px 8px;
+  }
+  .mr-xmas-mob-body {
+    padding: 16px 16px 18px;
+    display: flex;
+    flex-direction: column;
     gap: 10px;
+  }
+  .mr-xmas-mob-badges {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .mr-xmas-mob-title {
+    font-family: var(--font-anton), "Anton", sans-serif;
+    font-size: 26px;
+    line-height: 1.05;
+    text-transform: uppercase;
+    color: var(--mr-ink);
+    margin: 0;
+  }
+  .mr-xmas-mob-title span {
+    color: #009d49;
+  }
+  .mr-xmas-mob-sub {
+    font-family: var(--font-archivo), sans-serif;
+    font-size: 13.5px;
+    line-height: 1.4;
+    color: var(--mr-ink-muted);
+    margin: 0;
+  }
+  .mr-xmas-mob-sub strong {
+    color: var(--mr-ink);
+  }
+  .mr-xmas-countdown--mobile {
+    padding: 8px 10px;
+  }
+  .mr-xmas-mob-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 2px;
+  }
+}
+@media (min-width: 768px) {
+  .mr-xmas-modal--mobile {
+    display: none;
   }
 }
