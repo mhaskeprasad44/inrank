@@ -33,7 +33,7 @@ export const PUNE_WEB_DESIGN_DATA: PuneLandingData = {
     {
       "heading": "What makes Inrank the premier web designing company in Pune?",
       "paragraphs": [
-        "Unlike traditional agencies that hide pricing and take 6 to 8 weeks, Inrank Technologies delivers conversion-optimized, responsive websites in 5 to 7 days starting from ₹11,999 . Every site includes modern HTML5/Vite/React architecture, 95+ PageSpeed scores, Schema.org rich snippets, Google Business Profile integration and 365 days of ongoing technical support."
+        "Unlike traditional agencies that hide pricing and take 6 to 8 weeks, Inrank Technologies delivers conversion-optimized, responsive websites in 5 to 7 days starting from ₹11,999 . Every site includes modern HTML5/Vite/React architecture, 95+ PageSpeed scores, Schema.org rich snippets, Google Business Profile integration and 30 days of ongoing technical support."
       ],
       "bullets": []
     },
@@ -86,7 +86,7 @@ export const PUNE_WEB_DESIGN_DATA: PuneLandingData = {
         "Free Business Email (Google Workspace compatible)",
         "Direct Click-to-WhatsApp Integration",
         "Google Search Console & Maps Indexing",
-        "365 Days Extended Support",
+        "30 Days Extended Support",
         "Up to 10 Richly Designed Pages",
         "Content Management System (CMS)"
       ]
@@ -114,7 +114,7 @@ export const PUNE_WEB_DESIGN_DATA: PuneLandingData = {
       ],
       [
         "Technical Post-Launch Support",
-        "365 Days Included Free",
+        "30 Days Included Free",
         "30 Days (Then Monthly Retainer)",
         "Often Unavailable"
       ],
@@ -135,7 +135,7 @@ export const PUNE_WEB_DESIGN_DATA: PuneLandingData = {
   "faqs": [
     {
       "q": "How much does a website design cost in Pune?",
-      "a": "At Inrank Technologies, website design packages start at ₹11,999 for a 5-page responsive Starter business site. Complete Business Growth websites with CMS and Schema are ₹16,999 and full-featured E-Commerce stores are ₹21,999 with zero hidden charges and 365 days of technical support."
+      "a": "At Inrank Technologies, website design packages start at ₹11,999 for a 5-page responsive Starter business site. Complete Business Growth websites with CMS and Schema are ₹16,999 and full-featured E-Commerce stores are ₹21,999 with zero hidden charges and 30 days of technical support."
     },
     {
       "q": "How long does it take to develop a business website in Pune?",

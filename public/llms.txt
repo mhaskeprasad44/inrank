@@ -29,7 +29,7 @@
 ## Fixed Packages & Pricing Architecture
 - **Starter Website Package (₹11,999 one-time)**: Up to 10 mobile-first pages, free 1st-year NVMe Cloud Hosting, SSL, 2 business email addresses, Google Maps 3-Pack sync, WhatsApp 1-tap conversion funnels. 5-7 days turnaround.
 - **Business Scale Website (₹24,999 one-time)**: Up to 25 custom pages, sub-second LCP optimization, advanced dynamic lead funnels, WhatsApp CRM sync, 10-14 days turnaround.
-- **Custom Enterprise Web Architecture (₹49,999 one-time)**: Unlimited custom pages, bespoke headless React/Next.js or high-performance custom WordPress, interactive quotation calculators, 365 days of post-launch SLA support.
+- **Custom Enterprise Web Architecture (₹49,999 one-time)**: Unlimited custom pages, bespoke headless React/Next.js or high-performance custom WordPress, interactive quotation calculators, 30 days of post-launch SLA support.
 - **Local SEO & Google Business Profile (GMB) Optimization (₹11,999/month)**: Google My Business optimization, top-3 Google Maps ranking, localized Schema entity markup, monthly technical audit and citation building across Pune.
 - **Growth Scale SEO Retainer (₹18,999/month)**: High-competition commercial keyword ranking, Generative Engine Optimization (GEO) for AI Search, monthly content marketing and authoritative link acquisition.
 - **Market Domination SEO (₹34,999/month)**: Full category search monopoly across Maharashtra and India with competitive displacement strategies.

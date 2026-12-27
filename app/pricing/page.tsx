@@ -251,7 +251,7 @@ export default function PricingPage() {
                   <div className="mr-sheet-aside">
                     <p className="mr-body" data-swb-kind="text">
                       Every website includes free cloud hosting, SSL, domain, business emails and
-                      365 days of post-launch support. SEO and social media plans are simple monthly
+                      30 days of post-launch support. SEO and social media plans are simple monthly
                       retainers with zero lock-in contracts.
                     </p>
                   </div>

@@ -120,7 +120,7 @@ export const FOUR_PLATES = [
       { label: "E-Commerce", href: "/services/ecommerce-website-development-company" },
       { label: "Shopify", href: "/services/shopify-store-development" },
       { label: "Mobile Apps", href: "/services/mobile-app-development" },
-      { label: "365-Day SLA", href: "/services/website-maintenance-services" },
+      { label: "30-Day SLA", href: "/services/website-maintenance-services" },
       { label: "Landing Pages", href: "/services/landing-page-design-services" }
     ]
   },
@@ -459,7 +459,7 @@ export const PRICING_TAB_GROUPS: PricingTabGroup[] = [
           "Google Business Profile local map sync",
           "WhatsApp chat & click-to-call buttons",
           "Speed-optimized build (95+ PageSpeed)",
-          "365 Days of Post-Launch Support"
+          "30 Days of Post-Launch Support"
         ],
         ctaText: "Choose Starter Website",
         ctaHref: "https://inranktech.com/contact?plan=Starter-Website"
@@ -478,7 +478,7 @@ export const PRICING_TAB_GROUPS: PricingTabGroup[] = [
           "On-page Technical SEO & Pune Schema Markup",
           "Dynamic Blog / News management CMS",
           "Google Analytics 4 & Conversion Event tracking",
-          "365 Days Dedicated Senior Support"
+          "30 Days Dedicated Senior Support"
         ],
         ctaText: "Choose Growth Business ↗",
         ctaHref: "https://inranktech.com/contact?plan=Growth-Business"
@@ -496,7 +496,7 @@ export const PRICING_TAB_GROUPS: PricingTabGroup[] = [
           "E-commerce SEO Architecture & Product Schema",
           "Abandoned Cart recovery via WhatsApp",
           "Inventory Management & Invoicing setup",
-          "365 Days Post-Launch SLA Support"
+          "30 Days Post-Launch SLA Support"
         ],
         ctaText: "Choose Custom E-Commerce",
         ctaHref: "https://inranktech.com/contact?plan=Custom-Ecommerce"
@@ -636,7 +636,7 @@ export const FAQS: FaqItem[] = [
   },
   {
     q: "What is included in the ₹11,999 Starter Sprint?",
-    a: "It includes up to 10 custom mobile-first pages, free 1st-year NVMe Cloud Hosting & SSL, 2 business emails, 95+ PageSpeed build, complete technical on-page SEO tags, WhatsApp chat integration, Google Business Profile sync and 365 days of post-launch engineering support."
+    a: "It includes up to 10 custom mobile-first pages, free 1st-year NVMe Cloud Hosting & SSL, 2 business emails, 95+ PageSpeed build, complete technical on-page SEO tags, WhatsApp chat integration, Google Business Profile sync and 30 days of post-launch engineering support."
   },
   {
     q: "Can you manage our Google Ads and Meta campaigns too?",

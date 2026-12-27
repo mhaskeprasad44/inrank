@@ -2960,7 +2960,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
           "Here is our practical comparison of leading Pune digital agencies based on publicly listed pricing models, delivery approach and ideal client fit:"
         ],
         "bullets": [
-          "Inrank Technologies (Baner, Pune) : 100% Upfront Pricing (Starter Websites from ₹11,999; SEO Retainers from ₹11,999/mo), 5 to 7 day guaranteed website sprint, lightweight Next.js/React/WordPress stacks, direct WhatsApp access (+91 87888 23182) to senior engineers, and 365 days of included technical support. Ideal for SMEs, startups, healthcare clinics and manufacturers wanting fast, transparent ROI.",
+          "Inrank Technologies (Baner, Pune) : 100% Upfront Pricing (Starter Websites from ₹11,999; SEO Retainers from ₹11,999/mo), 5 to 7 day guaranteed website sprint, lightweight Next.js/React/WordPress stacks, direct WhatsApp access (+91 87888 23182) to senior engineers, and 30 days of included technical support. Ideal for SMEs, startups, healthcare clinics and manufacturers wanting fast, transparent ROI.",
           "Awrange Digital (Pune) : Custom quote after discovery audit (published Pune web guides cite ₹10,000 to ₹50,000 for informational sites and custom scopes for larger builds), suited for brands seeking audit-first digital marketing and corporate design.",
           "Webvantik (Pune) : Publicly listed fixed packages starting at ₹14,999 (Starter), ₹19,999 (Business) and ₹24,999 (E-commerce), with SEO retainers starting at ₹14,999/mo and annual hosting renewals after year one.",
           "Brainmine Web Solutions (Wakad, Pune) : Custom scope and quote-based software, web and multi-location digital marketing retainers (their site notes comprehensive Pune retainers typically span ₹25,000 to ₹1,50,000+/mo based on scope).",
@@ -2973,7 +2973,7 @@ export const FULL_BLOG_ARTICLES: FullBlogArticle[] = [
           "To help you make an informed decision, here is how these Pune options compare side-by-side based on publicly available models:"
         ],
         "bullets": [
-          "Inrank Technologies : Starting at ₹11,999 | 5-7 days turnaround | 365 days support included | Direct WhatsApp support with senior developers | Full Generative Engine Optimization (GEO).",
+          "Inrank Technologies : Starting at ₹11,999 | 5-7 days turnaround | 30 days support included | Direct WhatsApp support with senior developers | Full Generative Engine Optimization (GEO).",
           "Webvantik : Starting at ₹14,999 (Starter) / ₹14,999/mo SEO | Package-based delivery | Hosting renewal from year 2 | Standardized SMB templates.",
           "Awrange Digital : Custom Quote (Web guides: ₹10k-₹50k basic) | Audit-first timeline | Account manager model | Broad corporate digital services.",
           "Brainmine Web Solutions : Custom Quote (Guide: ₹25k-₹1.5L+/mo retainers) | Scope-based timeline | Custom software & multi-location digital teams.",

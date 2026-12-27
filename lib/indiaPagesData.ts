@@ -89,7 +89,7 @@ export const INDIA_WEB_DEV_DATA: PuneLandingData = {
         "Custom Next.js 15, React, Bloat-Free WordPress & Shopify Storefronts",
         "Sub-1.2s Core Web Vitals SLA & Mobile-First Conversion UX",
         "Technical SEO, JSON-LD Schema & /llms.txt Baked Into Every Launch",
-        "100% Code, Domain & Hosting Ownership + 365 Days Technical Support"
+        "100% Code, Domain & Hosting Ownership + 30 Days Technical Support"
       ]
     },
     {
