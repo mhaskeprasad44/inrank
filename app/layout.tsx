@@ -4,7 +4,6 @@ import "./globals.css";
 import RegistrationCursor from "@/components/RegistrationCursor";
 import FloatingContactButtons from "@/components/FloatingContactButtons";
 import CookieConsentBanner from "@/components/CookieConsentBanner";
-import ChristmasOfferPopup from "@/components/ChristmasOfferPopup";
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -176,7 +175,6 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         <RegistrationCursor />
         {children}
         <FloatingContactButtons />
-        <ChristmasOfferPopup />
         <CookieConsentBanner />
       </body>
     </html>
